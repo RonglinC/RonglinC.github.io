@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:40:31.559962+00:00",
+  "generatedAt": "2026-12-06T17:56:41.596612+00:00",
   "itemCount": 272,
   "sources": [
     {
@@ -517,6 +517,197 @@
   ],
   "items": [
     {
+      "id": "08e5df1a2db02564",
+      "title": "FBI urges automated defenses against AI-powered cyberattacks",
+      "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "category": "security",
+      "publishedAt": "2026-12-06T17:23:14+00:00",
+      "excerpt": "The FBI is warning that hackers are using artificial intelligence to automate cyberattacks against government agencies and private sector organizations worldwide, urging defenders to automate incident response to counter the speed of these attacks. [...]",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "c49cddc968e979b3",
+      "title": "Monash IVF data breach exposes fertility, patient data",
+      "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "category": "security",
+      "publishedAt": "2026-12-06T15:13:25+00:00",
+      "excerpt": "Australian healthcare company Monash IVF Group said hackers breached its network and stole health and fertility treatment information about some of its patients. [...]",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "e6ac075c8a27c696",
+      "title": "Chromium CVE-2026-87612: Type confusion in V8",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87612",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-06T09:28:00+00:00",
+      "excerpt": "Information published.",
+      "cves": [
+        "CVE-2026-87612"
+      ],
+      "vendors": [],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
+      "id": "f0be18c0e4be692f",
+      "title": "Chromium CVE-2026-87587: Use after free in V8",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87587",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-06T09:27:49+00:00",
+      "excerpt": "Information published.",
+      "cves": [
+        "CVE-2026-87587"
+      ],
+      "vendors": [],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
+      "id": "50bdb5e50bd8901c",
+      "title": "Chromium: CVE-2023-1531 Use after free in ANGLE",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-1531",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-06T09:24:38+00:00",
+      "excerpt": "Information published.",
+      "cves": [
+        "CVE-2023-1531"
+      ],
+      "vendors": [],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
+      "id": "f3ca06691b9a9555",
+      "title": "CVE-2021-24112 .NET Core Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-24112",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-06T09:18:01+00:00",
+      "excerpt": "Information published.",
+      "cves": [
+        "CVE-2021-24112"
+      ],
+      "vendors": [],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
+      "id": "1358eee4110bee8c",
+      "title": "Chromium: CVE-2025-6558 Incorrect validation of untrusted input in ANGLE and GPU",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-6558",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-06T09:14:34+00:00",
+      "excerpt": "Information published.",
+      "cves": [
+        "CVE-2025-6558"
+      ],
+      "vendors": [],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
+      "id": "5ed58284767210b3",
+      "title": "CVE-2024-21907 VulnCheck: CVE-2024-21907 Improper Handling of Exceptional Conditions in Newtonsoft.Json",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21907",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-06T09:10:11+00:00",
+      "excerpt": "Information published.",
+      "cves": [
+        "CVE-2024-21907"
+      ],
+      "vendors": [],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
+      "id": "bcc3e29bf9df03e0",
+      "title": "CVE-2024-21626 GitHub: CVE-2024-21626 Container breakout through process.cwd trickery and leaked fds",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-21626",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-06T09:10:05+00:00",
+      "excerpt": "Information published.",
+      "cves": [
+        "CVE-2024-21626"
+      ],
+      "vendors": [
+        "GitHub"
+      ],
+      "topics": [
+        "vuln",
+        "azure",
+        "cloud"
+      ]
+    },
+    {
+      "id": "b5185a607e5698f3",
+      "title": "CVE-2023-50387 MITRE: CVE-2023-50387 DNSSEC verification complexity can be exploited to exhaust CPU resources and stall DNS resolvers",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-50387",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-06T09:07:57+00:00",
+      "excerpt": "Information published.",
+      "cves": [
+        "CVE-2023-50387"
+      ],
+      "vendors": [],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
       "id": "24946c5d12f9ac82",
       "title": "Mixpanel discloses new security breach impacting customers",
       "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
@@ -693,82 +884,6 @@
       "topics": [
         "security",
         "vuln"
-      ]
-    },
-    {
-      "id": "1ee963cfe32e9ce6",
-      "title": "Chromium: CVE-2025-10502 Heap buffer overflow in ANGLE",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-10502",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-05T09:17:18+00:00",
-      "excerpt": "Information published.",
-      "cves": [
-        "CVE-2025-10502"
-      ],
-      "vendors": [],
-      "topics": [
-        "vuln",
-        "azure"
-      ]
-    },
-    {
-      "id": "f7dca79490d127e4",
-      "title": "Chromium: CVE-2024-7533 Use after free in Sharing",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-7532",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-05T09:17:09+00:00",
-      "excerpt": "Information published.",
-      "cves": [
-        "CVE-2024-7533"
-      ],
-      "vendors": [],
-      "topics": [
-        "vuln",
-        "azure"
-      ]
-    },
-    {
-      "id": "1358eee4110bee8c",
-      "title": "Chromium: CVE-2025-6558 Incorrect validation of untrusted input in ANGLE and GPU",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2025-6558",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-05T09:14:58+00:00",
-      "excerpt": "Information published.",
-      "cves": [
-        "CVE-2025-6558"
-      ],
-      "vendors": [],
-      "topics": [
-        "vuln",
-        "azure"
-      ]
-    },
-    {
-      "id": "50bdb5e50bd8901c",
-      "title": "Chromium: CVE-2023-1531 Use after free in ANGLE",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2023-1531",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-05T09:14:29+00:00",
-      "excerpt": "Information published.",
-      "cves": [
-        "CVE-2023-1531"
-      ],
-      "vendors": [],
-      "topics": [
-        "vuln",
-        "azure"
       ]
     },
     {
@@ -997,26 +1112,6 @@
       "topics": [
         "security",
         "ai"
-      ]
-    },
-    {
-      "id": "11abd00300a2801f",
-      "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
-      "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
-      "sourceId": "bleeping",
-      "source": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "category": "security",
-      "publishedAt": "2026-12-04T18:09:49+00:00",
-      "excerpt": "Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography. [...]",
-      "cves": [],
-      "vendors": [
-        "Google"
-      ],
-      "topics": [
-        "security",
-        "vuln",
-        "endpoint"
       ]
     },
     {
@@ -1269,24 +1364,6 @@
       "topics": [
         "security",
         "vuln"
-      ]
-    },
-    {
-      "id": "affc5735d3c87da5",
-      "title": "Vibe hacking: AI lowers the bar for tinkerers and attackers",
-      "url": "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
-      "sourceId": "bleeping",
-      "source": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "category": "security",
-      "publishedAt": "2026-12-04T15:00:10+00:00",
-      "excerpt": "AI-assisted \"vibe hacking\" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks. Gen Digital examines how AI is lowering the technical barriers to hacking and the importance of monitoring AI agent actions before they…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln",
-        "endpoint"
       ]
     },
     {
@@ -1956,22 +2033,6 @@
       ]
     },
     {
-      "id": "419a57496a3a0466",
-      "title": "What’s new with Google Data Cloud",
-      "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
-      "sourceId": "gcp-blog",
-      "source": "Google Cloud Blog",
-      "sourceHome": "https://cloud.google.com/blog/",
-      "category": "cloud",
-      "publishedAt": "2026-12-03T17:00:00+00:00",
-      "excerpt": "November 30 - December 4 Fine-Grained Access Control (FGAC) for Apache Iceberg tables managed by the Lakehouse runtime catalog in general availability: Bring robust Row-Level and Column-Level Security—including Dynamic Data Masking—directly to the BigQuery engine. This helps…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "cloud"
-      ]
-    },
-    {
       "id": "d017708ebebd2e67",
       "title": "How state health agencies can tackle complex workflows with Gemini",
       "url": "https://cloud.google.com/blog/topics/public-sector/how-state-health-agencies-can-tackle-complex-workflows-with-gemini/",
@@ -1988,87 +2049,21 @@
       ]
     },
     {
-      "id": "6f05b96155c9aad8",
-      "title": "CVE-2026-69515 Azure Portal Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69515",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-03T16:00:00+00:00",
-      "excerpt": "Improper input validation in Azure Portal allows an authorized attacker to elevate privileges over a network.",
-      "cves": [
-        "CVE-2026-69515"
-      ],
+      "id": "8af1bc489977a871",
+      "title": "Announcing GKE self-service scaling to 5,000 nodes, in five minutes or less",
+      "url": "https://cloud.google.com/blog/products/containers-kubernetes/fast-self-service-gke-scaling-to-5000-nodes/",
+      "sourceId": "gcp-blog",
+      "source": "Google Cloud Blog",
+      "sourceHome": "https://cloud.google.com/blog/",
+      "category": "cloud",
+      "publishedAt": "2026-12-03T17:00:00+00:00",
+      "excerpt": "Do you have a workload that needs a lot of nodes, stat? Good news! You can now scale a Google Kubernetes Engine (GKE) cluster to 5,000 nodes without putting in a support ticket, and scale to that level in under five minutes. Historically, achieving this kind of elite scale…",
+      "cves": [],
       "vendors": [
-        "Microsoft"
+        "Kubernetes"
       ],
       "topics": [
-        "vuln",
-        "azure"
-      ]
-    },
-    {
-      "id": "2a05bd2740195430",
-      "title": "CVE-2026-133300 Azure Center for SAP Solutions Remote Code Execution Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-133300",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-03T16:00:00+00:00",
-      "excerpt": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
-      "cves": [
-        "CVE-2026-133300"
-      ],
-      "vendors": [
-        "Microsoft"
-      ],
-      "topics": [
-        "vuln",
-        "azure"
-      ]
-    },
-    {
-      "id": "1b21782828d37e54",
-      "title": "CVE-2026-118743 Microsoft Copilot Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118743",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-03T16:00:00+00:00",
-      "excerpt": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.",
-      "cves": [
-        "CVE-2026-118743"
-      ],
-      "vendors": [
-        "Microsoft"
-      ],
-      "topics": [
-        "vuln",
-        "azure"
-      ]
-    },
-    {
-      "id": "2cfa8209f401a795",
-      "title": "CVE-2026-139934 Azure API Management Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-03T16:00:00+00:00",
-      "excerpt": "Incorrect authorization in Azure API Management allows an unauthorized attacker to elevate privileges over a network.",
-      "cves": [
-        "CVE-2026-139934"
-      ],
-      "vendors": [
-        "Microsoft"
-      ],
-      "topics": [
-        "vuln",
-        "azure"
+        "cloud"
       ]
     },
     {
@@ -2124,22 +2119,6 @@
       ]
     },
     {
-      "id": "7c1343f252116f14",
-      "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
-      "url": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
-      "sourceId": "tenable",
-      "source": "Tenable Blog",
-      "sourceHome": "https://www.tenable.com/blog",
-      "category": "vuln",
-      "publishedAt": "2026-12-03T14:00:00+00:00",
-      "excerpt": "AI-driven discovery is accelerating vulnerability disclosures, but the level of attention a disclosure garners does not indicate how likely it is that a threat actor may exploit it. That likelihood, not the headline, should drive response and remediation decisions.Key…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "vuln"
-      ]
-    },
-    {
       "id": "cbfbfb1134322ec8",
       "title": "Ransomware Attacks Hit Record Monthly High in November",
       "url": "https://www.infosecurity-magazine.com/news/ransomware-attacks-record-november/",
@@ -2155,6 +2134,22 @@
         "security",
         "finance",
         "ransomware"
+      ]
+    },
+    {
+      "id": "7c1343f252116f14",
+      "title": "A costly disconnect between marketed vulnerability disclosures and practical reality",
+      "url": "https://www.tenable.com/blog/marketed-vulnerability-disclosure-vs-reality",
+      "sourceId": "tenable",
+      "source": "Tenable Blog",
+      "sourceHome": "https://www.tenable.com/blog",
+      "category": "vuln",
+      "publishedAt": "2026-12-03T14:00:00+00:00",
+      "excerpt": "AI-driven discovery is accelerating vulnerability disclosures, but the level of attention a disclosure garners does not indicate how likely it is that a threat actor may exploit it. That likelihood, not the headline, should drive response and remediation decisions.Key…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "vuln"
       ]
     },
     {
@@ -4809,6 +4804,26 @@
       ]
     },
     {
+      "id": "32993aed5445bbbf",
+      "title": "Java4Shell: Remote Code Execution in OpenJDK (CVE-2026-114938)",
+      "url": "https://securitylabs.datadoghq.com/articles/java4shell-remote-code-execution-in-openjdk-cve-2026-114938/",
+      "sourceId": "datadog-sec",
+      "source": "Datadog Security Labs",
+      "sourceHome": "https://securitylabs.datadoghq.com/",
+      "category": "cloud",
+      "publishedAt": "2026-11-17T00:00:00+00:00",
+      "excerpt": "Learn how CVE-2026-114938 corrupts memory in OpenJDK’s AVX-512 Base64 decoder, which deployments are affected, and how to mitigate it.",
+      "cves": [
+        "CVE-2026-114938"
+      ],
+      "vendors": [],
+      "topics": [
+        "cloud",
+        "detection",
+        "vuln"
+      ]
+    },
+    {
       "id": "65a61673a908acb8",
       "title": "Java4Shell: Oracle Java Security Updates & OpenJDK Advisory (CVE-2026-114938)",
       "url": "https://sec.okta.com/articles/2026/11/oracle-java-security-updates-openjdk-advisory-cve-2026-114938/",
@@ -4827,26 +4842,6 @@
       "topics": [
         "cloud",
         "identity",
-        "vuln"
-      ]
-    },
-    {
-      "id": "32993aed5445bbbf",
-      "title": "Java4Shell: Remote Code Execution in OpenJDK (CVE-2026-114938)",
-      "url": "https://securitylabs.datadoghq.com/articles/java4shell-remote-code-execution-in-openjdk-cve-2026-114938/",
-      "sourceId": "datadog-sec",
-      "source": "Datadog Security Labs",
-      "sourceHome": "https://securitylabs.datadoghq.com/",
-      "category": "cloud",
-      "publishedAt": "2026-11-17T00:00:00+00:00",
-      "excerpt": "Learn how CVE-2026-114938 corrupts memory in OpenJDK’s AVX-512 Base64 decoder, which deployments are affected, and how to mitigate it.",
-      "cves": [
-        "CVE-2026-114938"
-      ],
-      "vendors": [],
-      "topics": [
-        "cloud",
-        "detection",
         "vuln"
       ]
     },
@@ -4966,25 +4961,6 @@
       ]
     },
     {
-      "id": "f4332efb3a5ec3d2",
-      "title": "Node.js Project: November 11 Security Releases",
-      "url": "https://sec.okta.com/articles/2026/11/node.js-project-november-11-security-releases/",
-      "sourceId": "okta-sec",
-      "source": "Okta Security",
-      "sourceHome": "https://sec.okta.com/",
-      "category": "cloud",
-      "publishedAt": "2026-11-11T00:00:00+00:00",
-      "excerpt": "On November 11, 2026, the Node.js project released security updates addressing multiple vulnerabilities across core modules. Read on for Okta's response and customer recommendations.",
-      "cves": [],
-      "vendors": [
-        "Okta"
-      ],
-      "topics": [
-        "cloud",
-        "identity"
-      ]
-    },
-    {
       "id": "0c63694e886afe68",
       "title": "CVE-2026-118383: Use-after-free vulnerability in MongoDB",
       "url": "https://securitylabs.datadoghq.com/articles/cve-2026-118383-mongodb-server-use-after-free/",
@@ -5002,6 +4978,25 @@
         "cloud",
         "detection",
         "vuln"
+      ]
+    },
+    {
+      "id": "f4332efb3a5ec3d2",
+      "title": "Node.js Project: November 11 Security Releases",
+      "url": "https://sec.okta.com/articles/2026/11/node.js-project-november-11-security-releases/",
+      "sourceId": "okta-sec",
+      "source": "Okta Security",
+      "sourceHome": "https://sec.okta.com/",
+      "category": "cloud",
+      "publishedAt": "2026-11-11T00:00:00+00:00",
+      "excerpt": "On November 11, 2026, the Node.js project released security updates addressing multiple vulnerabilities across core modules. Read on for Okta's response and customer recommendations.",
+      "cves": [],
+      "vendors": [
+        "Okta"
+      ],
+      "topics": [
+        "cloud",
+        "identity"
       ]
     },
     {
