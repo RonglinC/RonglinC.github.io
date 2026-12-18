@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T19:46:11.482503+00:00",
+  "generatedAt": "2026-12-18T00:39:53.517499+00:00",
   "itemCount": 272,
   "sources": [
     {
@@ -533,6 +533,186 @@
       ]
     },
     {
+      "id": "e7f7f42456fd06b3",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "sourceHome": "https://huggingface.co/blog",
+      "category": "ai",
+      "publishedAt": "2026-12-17T22:51:03+00:00",
+      "excerpt": "",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "419962cc3a2b88c0",
+      "title": "Abbott Suffers 14M+ Data Breach & Class 1 Device Recall",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "sourceId": "darkreading",
+      "source": "Dark Reading",
+      "sourceHome": "https://www.darkreading.com/",
+      "category": "security",
+      "publishedAt": "2026-12-17T22:35:32+00:00",
+      "excerpt": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "dd51a0e47fa31714",
+      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+      "sourceId": "ars-ai",
+      "source": "Ars Technica — AI",
+      "sourceHome": "https://arstechnica.com/ai/",
+      "category": "ai",
+      "publishedAt": "2026-12-17T21:45:45+00:00",
+      "excerpt": "OpenAI canceled plans to unveil the gadget this year.",
+      "cves": [],
+      "vendors": [
+        "OpenAI"
+      ],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "eb3f1a341870d8b1",
+      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+      "url": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "sourceId": "darkreading",
+      "source": "Dark Reading",
+      "sourceHome": "https://www.darkreading.com/",
+      "category": "security",
+      "publishedAt": "2026-12-17T21:30:07+00:00",
+      "excerpt": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+      "cves": [],
+      "vendors": [
+        "Microsoft"
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "33384af9bccd226f",
+      "title": "How Project Hyenas found a missing reference in ksmbd",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+      "sourceId": "ms-security",
+      "source": "Microsoft Security Blog",
+      "sourceHome": "https://www.microsoft.com/en-us/security/blog/",
+      "category": "azure",
+      "publishedAt": "2026-12-17T21:07:16+00:00",
+      "excerpt": "Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server. The post How Project Hyenas found a missing reference in ksmbd appeared first on Microsoft Security Blog.",
+      "cves": [],
+      "vendors": [
+        "Microsoft",
+        "Linux"
+      ],
+      "topics": [
+        "azure",
+        "endpoint",
+        "cloud"
+      ]
+    },
+    {
+      "id": "c5ba36941f5005fe",
+      "title": "To adapt an AI model to a small device, keep its training notes concise",
+      "url": "https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217",
+      "sourceId": "mit-ai",
+      "source": "MIT News — AI",
+      "sourceHome": "https://news.mit.edu/topic/artificial-intelligence2",
+      "category": "ai",
+      "publishedAt": "2026-12-17T21:00:00+00:00",
+      "excerpt": "AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "f67fa81b7407fd8a",
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "category": "security",
+      "publishedAt": "2026-12-17T20:19:23+00:00",
+      "excerpt": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint",
+        "identity"
+      ]
+    },
+    {
+      "id": "8c92b4f2129af019",
+      "title": "Build a data-residency-compliant AI assistant with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/security/build-a-data-residency-compliant-ai-assistant-with-amazon-bedrock-agentcore/",
+      "sourceId": "aws-sec",
+      "source": "AWS Security Blog",
+      "sourceHome": "https://aws.amazon.com/blogs/security/",
+      "category": "cloud",
+      "publishedAt": "2026-12-17T20:05:31+00:00",
+      "excerpt": "This post shows you how to build a natural language assistant that answers questions from a database while the services that process prompts, model output, and query results run in one AWS Region. Consider a national rooftop-solar subsidy program in India. Program analysts…",
+      "cves": [],
+      "vendors": [
+        "Amazon Web Services"
+      ],
+      "topics": [
+        "cloud",
+        "ai"
+      ]
+    },
+    {
+      "id": "3a9fbf60bb6ad87b",
+      "title": "CVE-2026-131524: Frequently asked questions about the Cisco Secure Firewall ASA and FTD VPN web server RCE vulnerability",
+      "url": "https://www.tenable.com/blog/cve-2026-131524-frequently-asked-questions-about-the-cisco-secure-firewall-asa-and-ftd-vpn-web",
+      "sourceId": "tenable",
+      "source": "Tenable Blog",
+      "sourceHome": "https://www.tenable.com/blog",
+      "category": "vuln",
+      "publishedAt": "2026-12-17T19:59:23+00:00",
+      "excerpt": "CVE-2026-131524, a maximum severity heap-based buffer overflow in the VPN web server of Cisco Secure Firewall ASA and FTD Software, could allow an unauthenticated attacker to execute code as root, and Cisco says it has been exploited in the wild.Key takeawaysCVE-2026-131524…",
+      "cves": [
+        "CVE-2026-131524"
+      ],
+      "vendors": [
+        "Cisco"
+      ],
+      "topics": [
+        "vuln"
+      ]
+    },
+    {
+      "id": "7fe0f8a49ddc6d04",
+      "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+      "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2026-12-17T19:48:21+00:00",
+      "excerpt": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln"
+      ]
+    },
+    {
       "id": "e4d1b74c2b5c9ffb",
       "title": "Manage time-bound access to customer accounts with AWS IAM Cross Organization Delegation and Access",
       "url": "https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/",
@@ -900,6 +1080,23 @@
       ]
     },
     {
+      "id": "894aa251b1d221ee",
+      "title": "Agentic telemetry is evolving; are your security detections keeping up?",
+      "url": "https://www.elastic.co/security-labs/threat-command/agentic-telemetry-security-detections",
+      "sourceId": "elastic-sec",
+      "source": "Elastic Security Labs",
+      "sourceHome": "https://www.elastic.co/security-labs/",
+      "category": "endpoint",
+      "publishedAt": "2026-12-17T16:39:46+00:00",
+      "excerpt": "Agentic telemetry grows faster than most SOCs notice, as AI vendors keep adding agent, MCP, and guardrail fields. Inventory those datasets by capability, close collection gaps, and strengthen the security detections you already enable.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "endpoint",
+        "detection"
+      ]
+    },
+    {
       "id": "3cf232a6a40dd0b4",
       "title": "PHP fixes two critical RCE flaws in Apache mod_php",
       "url": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
@@ -918,17 +1115,39 @@
       ]
     },
     {
-      "id": "50edb213db4ebdd0",
-      "title": "CVE-2026-109500 Microsoft Office Word Remote Code Execution Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109500",
+      "id": "9d3c26681a351392",
+      "title": "CVE-2026-109489 Microsoft Entra ID Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109489",
       "sourceId": "msrc",
       "source": "Microsoft Update Guide",
       "sourceHome": "https://msrc.microsoft.com/update-guide/",
       "category": "vuln",
       "publishedAt": "2026-12-17T16:00:00+00:00",
-      "excerpt": "Updated an acknowledgement. This is an informational change only.",
+      "excerpt": "Reliance on untrusted inputs in a security decision in Microsoft Entra ID allows an authorized attacker to elevate privileges over a network.",
       "cves": [
-        "CVE-2026-109500"
+        "CVE-2026-109489"
+      ],
+      "vendors": [
+        "Microsoft"
+      ],
+      "topics": [
+        "vuln",
+        "azure",
+        "identity"
+      ]
+    },
+    {
+      "id": "4d9ac16378d208a9",
+      "title": "CVE-2026-122186 Microsoft Dataverse Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122186",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-17T16:00:00+00:00",
+      "excerpt": "Improper neutralization of special elements used in an sql command ('sql injection') in Microsoft Dataverse allows an unauthorized attacker to elevate privileges over a network.",
+      "cves": [
+        "CVE-2026-122186"
       ],
       "vendors": [
         "Microsoft"
@@ -939,17 +1158,17 @@
       ]
     },
     {
-      "id": "c01672082ee43d8a",
-      "title": "CVE-2026-110054 Microsoft Office Word Remote Code Execution Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-110054",
+      "id": "6ff6940b6cea05e5",
+      "title": "CVE-2026-124115 M365 Copilot Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124115",
       "sourceId": "msrc",
       "source": "Microsoft Update Guide",
       "sourceHome": "https://msrc.microsoft.com/update-guide/",
       "category": "vuln",
       "publishedAt": "2026-12-17T16:00:00+00:00",
-      "excerpt": "Updated an acknowledgement. This is an informational change only.",
+      "excerpt": "Improper neutralization of special elements in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
       "cves": [
-        "CVE-2026-110054"
+        "CVE-2026-124115"
       ],
       "vendors": [
         "Microsoft"
@@ -960,17 +1179,17 @@
       ]
     },
     {
-      "id": "cee7c5f9cea734e2",
-      "title": "CVE-2026-112720 Microsoft Office Word Information Disclosure Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-112720",
+      "id": "56771584a7319521",
+      "title": "CVE-2026-124132 M365 Copilot Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124132",
       "sourceId": "msrc",
       "source": "Microsoft Update Guide",
       "sourceHome": "https://msrc.microsoft.com/update-guide/",
       "category": "vuln",
       "publishedAt": "2026-12-17T16:00:00+00:00",
-      "excerpt": "Updated an acknowledgement. This is an informational change only.",
+      "excerpt": "Improper neutralization of special elements used in a command ('command injection') in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
       "cves": [
-        "CVE-2026-112720"
+        "CVE-2026-124132"
       ],
       "vendors": [
         "Microsoft"
@@ -981,17 +1200,17 @@
       ]
     },
     {
-      "id": "ff1ce5d56e75ebf7",
-      "title": "CVE-2026-119987 Microsoft Windows App Store Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119987",
+      "id": "0e6531a1e81c2448",
+      "title": "CVE-2026-116716 Azure AI Foundry Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-116716",
       "sourceId": "msrc",
       "source": "Microsoft Update Guide",
       "sourceHome": "https://msrc.microsoft.com/update-guide/",
       "category": "vuln",
       "publishedAt": "2026-12-17T16:00:00+00:00",
-      "excerpt": "Updated an acknowledgement. This is an informational change only.",
+      "excerpt": "Missing authorization in Azure AI Foundry allows an unauthorized attacker to disclose information over a network.",
       "cves": [
-        "CVE-2026-119987"
+        "CVE-2026-116716"
       ],
       "vendors": [
         "Microsoft"
@@ -1002,17 +1221,59 @@
       ]
     },
     {
-      "id": "b304d32af9282ff8",
-      "title": "CVE-2026-118732 Microsoft Office Excel Remote Code Execution Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118732",
+      "id": "78111b7097ba78c8",
+      "title": "CVE-2026-125457 M365 Copilot Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125457",
       "sourceId": "msrc",
       "source": "Microsoft Update Guide",
       "sourceHome": "https://msrc.microsoft.com/update-guide/",
       "category": "vuln",
       "publishedAt": "2026-12-17T16:00:00+00:00",
-      "excerpt": "Updated an acknowledgement. This is an informational change only.",
+      "excerpt": "Exposure of sensitive information to an unauthorized actor in M365 Copilot allows an unauthorized attacker to disclose information over a network.",
       "cves": [
-        "CVE-2026-118732"
+        "CVE-2026-125457"
+      ],
+      "vendors": [
+        "Microsoft"
+      ],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
+      "id": "f5a30c95bc60903e",
+      "title": "CVE-2026-125148 Microsoft Purview Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125148",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-17T16:00:00+00:00",
+      "excerpt": "Authentication bypass by spoofing in Microsoft Purview allows an unauthorized attacker to elevate privileges over a network.",
+      "cves": [
+        "CVE-2026-125148"
+      ],
+      "vendors": [
+        "Microsoft"
+      ],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
+      "id": "6e4d99c7f4bbdc9e",
+      "title": "CVE-2026-139928 Microsoft Exchange Online Spoofing Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139928",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-17T16:00:00+00:00",
+      "excerpt": "Insufficient verification of data authenticity in Microsoft Exchange Online allows an unauthorized attacker to perform spoofing over a network.",
+      "cves": [
+        "CVE-2026-139928"
       ],
       "vendors": [
         "Microsoft"
@@ -1250,6 +1511,23 @@
       ]
     },
     {
+      "id": "3353edf2ca060758",
+      "title": "Your data, your models, your terms: Tenable’s commitment to AI sovereignty",
+      "url": "https://www.tenable.com/blog/tenable-commitment-to-ai-sovereignty",
+      "sourceId": "tenable",
+      "source": "Tenable Blog",
+      "sourceHome": "https://www.tenable.com/blog",
+      "category": "vuln",
+      "publishedAt": "2026-12-17T14:00:00+00:00",
+      "excerpt": "Mistral AI is now an additional model for use in Tenable Hexa AI. You can choose the AI behind your exposure analysis and stay within your approved providers. The agents and workflows stay the same when you switch. Here is why Tenable treats model independence as part of AI…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "vuln",
+        "ai"
+      ]
+    },
+    {
       "id": "d15a3dc7e8dbab6b",
       "title": "Redis Swaps Signing Key After Attack on Its Build Systems",
       "url": "https://www.infosecurity-magazine.com/news/redis-signing-key-build-systems/",
@@ -1266,23 +1544,6 @@
       "topics": [
         "security",
         "finance"
-      ]
-    },
-    {
-      "id": "3353edf2ca060758",
-      "title": "Your data, your models, your terms: Tenable’s commitment to AI sovereignty",
-      "url": "https://www.tenable.com/blog/tenable-commitment-to-ai-sovereignty",
-      "sourceId": "tenable",
-      "source": "Tenable Blog",
-      "sourceHome": "https://www.tenable.com/blog",
-      "category": "vuln",
-      "publishedAt": "2026-12-17T14:00:00+00:00",
-      "excerpt": "Mistral AI is now an additional model for use in Tenable Hexa AI. You can choose the AI behind your exposure analysis and stay within your approved providers. The agents and workflows stay the same when you switch. Here is why Tenable treats model independence as part of AI…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "vuln",
-        "ai"
       ]
     },
     {
@@ -1478,26 +1739,6 @@
       ]
     },
     {
-      "id": "7fa5dcf70380c94c",
-      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
-      "sourceId": "bleeping",
-      "source": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "category": "security",
-      "publishedAt": "2026-12-17T12:21:42+00:00",
-      "excerpt": "Microsoft says users may need to reinstall Windows to resolve a known issue that causes failures when installing the December 2026 security update. [...]",
-      "cves": [],
-      "vendors": [
-        "Microsoft"
-      ],
-      "topics": [
-        "security",
-        "vuln",
-        "endpoint"
-      ]
-    },
-    {
       "id": "ad97f18dab42c32e",
       "title": "Open models had a moment this year: Here's what you need to know about them.",
       "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
@@ -1604,6 +1845,27 @@
       ]
     },
     {
+      "id": "28bebd8282968ea9",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "sourceId": "cisa",
+      "source": "CISA Advisories",
+      "sourceHome": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+      "category": "vuln",
+      "publishedAt": "2026-12-17T12:00:00+00:00",
+      "excerpt": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS…",
+      "cves": [
+        "CVE-2026-133146",
+        "CVE-2026-151754"
+      ],
+      "vendors": [],
+      "topics": [
+        "vuln",
+        "security",
+        "identity"
+      ]
+    },
+    {
       "id": "7ce6c602ad8ebe21",
       "title": "Tozed Kangwei ZLT X300 5G CPE Router",
       "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
@@ -1631,26 +1893,6 @@
       "publishedAt": "2026-12-17T12:00:00+00:00",
       "excerpt": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon…",
       "cves": [],
-      "vendors": [],
-      "topics": [
-        "vuln",
-        "security"
-      ]
-    },
-    {
-      "id": "5312cd3ac6242db2",
-      "title": "OFFIS DCMTK",
-      "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
-      "sourceId": "cisa",
-      "source": "CISA Advisories",
-      "sourceHome": "https://www.cisa.gov/news-events/cybersecurity-advisories",
-      "category": "vuln",
-      "publishedAt": "2026-12-17T12:00:00+00:00",
-      "excerpt": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1 (CVE-2026-125131, CVE-2026-44031,…",
-      "cves": [
-        "CVE-2026-125131",
-        "CVE-2026-44031"
-      ],
       "vendors": [],
       "topics": [
         "vuln",
@@ -1693,22 +1935,6 @@
       "topics": [
         "endpoint",
         "vuln"
-      ]
-    },
-    {
-      "id": "8e76a858932c8b76",
-      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-      "url": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-17T11:30:39+00:00",
-      "excerpt": "Google has agreed to pay $1 billion to settle with the U.S. Federal Trade Commission (FTC) and allow parents and schools to use its online search engine without artificial intelligence (AI) mode. The FTC said the settlement is the largest amount ever obtained for a violation…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security"
       ]
     },
     {
@@ -1867,6 +2093,148 @@
       ]
     },
     {
+      "id": "be6305f7bbf69e40",
+      "title": "ZDI-26-1284: VMware Workstation vmware-authd Use of Untrusted Environment Variable Local Privilege Escalation Vulnerability",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1284/",
+      "sourceId": "zdi",
+      "source": "Zero Day Initiative",
+      "sourceHome": "https://www.zerodayinitiative.com/",
+      "category": "vuln",
+      "publishedAt": "2026-12-17T06:00:00+00:00",
+      "excerpt": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS…",
+      "cves": [],
+      "vendors": [
+        "VMware"
+      ],
+      "topics": [
+        "vuln"
+      ]
+    },
+    {
+      "id": "964fe3dfddcac33e",
+      "title": "ZDI-26-1283: VMware Workstation vmware-authd Link Following Local Privilege Escalation Vulnerability",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1283/",
+      "sourceId": "zdi",
+      "source": "Zero Day Initiative",
+      "sourceHome": "https://www.zerodayinitiative.com/",
+      "category": "vuln",
+      "publishedAt": "2026-12-17T06:00:00+00:00",
+      "excerpt": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation Pro. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a…",
+      "cves": [],
+      "vendors": [
+        "VMware"
+      ],
+      "topics": [
+        "vuln"
+      ]
+    },
+    {
+      "id": "f4c944bf50787c2e",
+      "title": "ZDI-26-1282: VMware Workstation HGFS Link Following Local Privilege Escalation Vulnerability",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1282/",
+      "sourceId": "zdi",
+      "source": "Zero Day Initiative",
+      "sourceHome": "https://www.zerodayinitiative.com/",
+      "category": "vuln",
+      "publishedAt": "2026-12-17T06:00:00+00:00",
+      "excerpt": "This vulnerability allows local attackers to escalate privileges on affected installations of VMware Workstation. An attacker must first obtain the ability to execute low-privileged code on the target guest system in order to exploit this vulnerability. The ZDI has assigned a…",
+      "cves": [],
+      "vendors": [
+        "VMware"
+      ],
+      "topics": [
+        "vuln"
+      ]
+    },
+    {
+      "id": "f1739d2fe23a6454",
+      "title": "ZDI-26-1281: Siemens SICAM FSI Manager Hard-Coded Credentials Authentication Bypass Vulnerability",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1281/",
+      "sourceId": "zdi",
+      "source": "Zero Day Initiative",
+      "sourceHome": "https://www.zerodayinitiative.com/",
+      "category": "vuln",
+      "publishedAt": "2026-12-17T06:00:00+00:00",
+      "excerpt": "This vulnerability allows remote attackers to bypass authentication on affected installations of Siemens SICAM FSI Manager. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are assigned: CVE-2026-121878.",
+      "cves": [
+        "CVE-2026-121878"
+      ],
+      "vendors": [],
+      "topics": [
+        "vuln"
+      ]
+    },
+    {
+      "id": "726f75e91a86d9cc",
+      "title": "ZDI-26-1280: Apple macOS USD File Parsing Integer Overflow Remote Code Execution Vulnerability",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1280/",
+      "sourceId": "zdi",
+      "source": "Zero Day Initiative",
+      "sourceHome": "https://www.zerodayinitiative.com/",
+      "category": "vuln",
+      "publishedAt": "2026-12-17T06:00:00+00:00",
+      "excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS…",
+      "cves": [],
+      "vendors": [
+        "Apple"
+      ],
+      "topics": [
+        "vuln"
+      ]
+    },
+    {
+      "id": "dd384601d8653a6c",
+      "title": "ZDI-26-1279: Apple macOS USD File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1279/",
+      "sourceId": "zdi",
+      "source": "Zero Day Initiative",
+      "sourceHome": "https://www.zerodayinitiative.com/",
+      "category": "vuln",
+      "publishedAt": "2026-12-17T06:00:00+00:00",
+      "excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS…",
+      "cves": [],
+      "vendors": [
+        "Apple"
+      ],
+      "topics": [
+        "vuln"
+      ]
+    },
+    {
+      "id": "970e373f0457f867",
+      "title": "ZDI-26-1278: Apple macOS PTX File Parsing Numeric Conversion Error Remote Code Execution Vulnerability",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1278/",
+      "sourceId": "zdi",
+      "source": "Zero Day Initiative",
+      "sourceHome": "https://www.zerodayinitiative.com/",
+      "category": "vuln",
+      "publishedAt": "2026-12-17T06:00:00+00:00",
+      "excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS…",
+      "cves": [],
+      "vendors": [
+        "Apple"
+      ],
+      "topics": [
+        "vuln"
+      ]
+    },
+    {
+      "id": "be456b89ec37ed26",
+      "title": "ZDI-26-1277: Clam AntiVirus UPX pefromupx Heap-based Buffer Overflow Remote Code Execution Vulnerability",
+      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1277/",
+      "sourceId": "zdi",
+      "source": "Zero Day Initiative",
+      "sourceHome": "https://www.zerodayinitiative.com/",
+      "category": "vuln",
+      "publishedAt": "2026-12-17T06:00:00+00:00",
+      "excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Clam AntiVirus. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "vuln"
+      ]
+    },
+    {
       "id": "94374ce5fcbdef03",
       "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
@@ -1880,120 +2248,6 @@
       "vendors": [],
       "topics": [
         "security"
-      ]
-    },
-    {
-      "id": "989e7ee5e7dad448",
-      "title": "ZDI-26-1275: (Pwn2Own) LiteLLM GOOGLE_EXTERNAL_ACCOUNT_ALLOW_EXECUTABLES Security Feature Bypass Vulnerability",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1275/",
-      "sourceId": "zdi",
-      "source": "Zero Day Initiative",
-      "sourceHome": "https://www.zerodayinitiative.com/",
-      "category": "vuln",
-      "publishedAt": "2026-12-17T06:00:00+00:00",
-      "excerpt": "This vulnerability allows remote attackers to bypass a security control on affected installations of LiteLLM. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 2.7.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "vuln"
-      ]
-    },
-    {
-      "id": "a7d17f611030fa49",
-      "title": "ZDI-26-1274: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1274/",
-      "sourceId": "zdi",
-      "source": "Zero Day Initiative",
-      "sourceHome": "https://www.zerodayinitiative.com/",
-      "category": "vuln",
-      "publishedAt": "2026-12-17T06:00:00+00:00",
-      "excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "vuln"
-      ]
-    },
-    {
-      "id": "66f2a175d292fe14",
-      "title": "ZDI-26-1273: Dassault Systèmes eDrawings EPRT File Parsing Improper Validation of Array Index Remote Code Execution Vulnerability",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1273/",
-      "sourceId": "zdi",
-      "source": "Zero Day Initiative",
-      "sourceHome": "https://www.zerodayinitiative.com/",
-      "category": "vuln",
-      "publishedAt": "2026-12-17T06:00:00+00:00",
-      "excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "vuln"
-      ]
-    },
-    {
-      "id": "a8d728435fe544b6",
-      "title": "ZDI-26-1272: Dassault Systèmes eDrawings EASM File Parsing Memory Corruption Remote Code Execution Vulnerability",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1272/",
-      "sourceId": "zdi",
-      "source": "Zero Day Initiative",
-      "sourceHome": "https://www.zerodayinitiative.com/",
-      "category": "vuln",
-      "publishedAt": "2026-12-17T06:00:00+00:00",
-      "excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "vuln"
-      ]
-    },
-    {
-      "id": "bf65b299bf1143e4",
-      "title": "ZDI-26-1271: Dassault Systèmes eDrawings EPRT File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1271/",
-      "sourceId": "zdi",
-      "source": "Zero Day Initiative",
-      "sourceHome": "https://www.zerodayinitiative.com/",
-      "category": "vuln",
-      "publishedAt": "2026-12-17T06:00:00+00:00",
-      "excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Dassault Syst��mes eDrawings. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "vuln"
-      ]
-    },
-    {
-      "id": "315bd66a81ba0509",
-      "title": "ZDI-26-1270: Cisco Snort file find_and_extract_vba Out-of-Bounds Read Information Disclosure Vulnerability",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1270/",
-      "sourceId": "zdi",
-      "source": "Zero Day Initiative",
-      "sourceHome": "https://www.zerodayinitiative.com/",
-      "category": "vuln",
-      "publishedAt": "2026-12-17T06:00:00+00:00",
-      "excerpt": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Cisco Snort. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 3.7.",
-      "cves": [],
-      "vendors": [
-        "Cisco"
-      ],
-      "topics": [
-        "vuln"
-      ]
-    },
-    {
-      "id": "9fd88a4ec8b3c4c2",
-      "title": "ZDI-26-1269: (0Day) Siemens SICAM FCM Configurator Directory Traversal Remote Code Execution Vulnerability",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1269/",
-      "sourceId": "zdi",
-      "source": "Zero Day Initiative",
-      "sourceHome": "https://www.zerodayinitiative.com/",
-      "category": "vuln",
-      "publishedAt": "2026-12-17T06:00:00+00:00",
-      "excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Siemens SICAM FCM Configurator. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are assigned:…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "vuln"
       ]
     },
     {
@@ -2052,6 +2306,25 @@
       ]
     },
     {
+      "id": "27ac6844662d0719",
+      "title": "December 2026 PHP Critical Security Updates (PHP 8.2 - 8.6)",
+      "url": "https://sec.okta.com/articles/2026/12/december-2026-php-critical-security-updates/",
+      "sourceId": "okta-sec",
+      "source": "Okta Security",
+      "sourceHome": "https://sec.okta.com/",
+      "category": "cloud",
+      "publishedAt": "2026-12-17T00:00:00+00:00",
+      "excerpt": "On December 17, 2026, the PHP development team released security updates (PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1) addressing 15 industry-wide third-party vulnerabilities, including critical flaws. Read on for Okta's response.",
+      "cves": [],
+      "vendors": [
+        "Okta"
+      ],
+      "topics": [
+        "cloud",
+        "identity"
+      ]
+    },
+    {
       "id": "b2886173b9788347",
       "title": "Linux Kernel (“Dirty Wrap”) Security Update CVE-2026-145930",
       "url": "https://sec.okta.com/articles/2026/12/linux-kernel-dirty wrap-security-update-cve-2026-145930/",
@@ -2072,25 +2345,6 @@
         "cloud",
         "identity",
         "vuln"
-      ]
-    },
-    {
-      "id": "27ac6844662d0719",
-      "title": "December 2026 PHP Critical Security Updates (PHP 8.2 - 8.6)",
-      "url": "https://sec.okta.com/articles/2026/12/december-2026-php-critical-security-updates/",
-      "sourceId": "okta-sec",
-      "source": "Okta Security",
-      "sourceHome": "https://sec.okta.com/",
-      "category": "cloud",
-      "publishedAt": "2026-12-17T00:00:00+00:00",
-      "excerpt": "On December 17, 2026, the PHP development team released security updates (PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1) addressing 15 industry-wide third-party vulnerabilities, including critical flaws. Read on for Okta's response.",
-      "cves": [],
-      "vendors": [
-        "Okta"
-      ],
-      "topics": [
-        "cloud",
-        "identity"
       ]
     },
     {
@@ -2351,69 +2605,6 @@
       "topics": [
         "security",
         "finance"
-      ]
-    },
-    {
-      "id": "123eba9bf1df2816",
-      "title": "Chromium CVE-2026-134401: Improper input validation",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-134401",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-16T16:00:00+00:00",
-      "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-134401"
-      ],
-      "vendors": [
-        "Microsoft",
-        "Google"
-      ],
-      "topics": [
-        "vuln",
-        "azure"
-      ]
-    },
-    {
-      "id": "abf1aeece74a97b9",
-      "title": "Chromium CVE-2026-126882: Information leak",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126882",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-16T16:00:00+00:00",
-      "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-126882"
-      ],
-      "vendors": [
-        "Microsoft",
-        "Google"
-      ],
-      "topics": [
-        "vuln",
-        "azure"
-      ]
-    },
-    {
-      "id": "6b6d49dd15a30df4",
-      "title": "CVE-2026-118740 Aspire Security Feature Bypass Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-118740",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-16T16:00:00+00:00",
-      "excerpt": "Added Aspire Dashboard CLI 17.0.2 to the Security Updates table. Customers who use the Aspire Dashboard CLI should update to version 17.0.2 or later.",
-      "cves": [
-        "CVE-2026-118740"
-      ],
-      "vendors": [],
-      "topics": [
-        "vuln",
-        "azure"
       ]
     },
     {
@@ -2861,40 +3052,6 @@
       ]
     },
     {
-      "id": "ee26278d068c92d5",
-      "title": "Kryptos Logic's Ties to Intellexa Reveals Scope of Spyware Ecosystem",
-      "url": "https://www.darkreading.com/threat-intelligence/kryptos-logics-ties-intellexa-reveals-scope-spyware-ecosystem",
-      "sourceId": "darkreading",
-      "source": "Dark Reading",
-      "sourceHome": "https://www.darkreading.com/",
-      "category": "security",
-      "publishedAt": "2026-12-15T22:27:20+00:00",
-      "excerpt": "The cybersecurity firm that helped curb the WannaCry ransomware attacks was behind several dangerous spyware exploits like DarkSword, according to new research.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "ransomware"
-      ]
-    },
-    {
-      "id": "e9d8a136a53a5a82",
-      "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-      "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-      "sourceId": "darkreading",
-      "source": "Dark Reading",
-      "sourceHome": "https://www.darkreading.com/",
-      "category": "security",
-      "publishedAt": "2026-12-15T22:23:42+00:00",
-      "excerpt": "Recent warnings about AI-discovered cryptographic weaknesses prompted IBM to revise its post-quantum migration road map to accelerate work on identity, digital signatures, and public/private keys.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "identity"
-      ]
-    },
-    {
       "id": "173b6381434c17c6",
       "title": "Oracle December 2026 Critical Security Patch Update Addresses 281 CVEs",
       "url": "https://www.tenable.com/blog/oracle-december-2026-critical-security-patch-update-addresses-281-cves",
@@ -3000,22 +3157,6 @@
       ]
     },
     {
-      "id": "ecf9acf90925f777",
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "sourceId": "huggingface",
-      "source": "Hugging Face Blog",
-      "sourceHome": "https://huggingface.co/blog",
-      "category": "ai",
-      "publishedAt": "2026-12-15T18:00:53+00:00",
-      "excerpt": "",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
       "id": "4bfd3dbe325c36aa",
       "title": "Google announces Lyria 4 music AI with more \"creative control\"",
       "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
@@ -3025,22 +3166,6 @@
       "category": "ai",
       "publishedAt": "2026-12-15T18:00:31+00:00",
       "excerpt": "The DeepMind team believes Lyria 4 can be an element of your creative expression.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "215ea5ccbe08ff68",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "sourceId": "openai",
-      "source": "OpenAI News",
-      "sourceHome": "https://openai.com/news/",
-      "category": "ai",
-      "publishedAt": "2026-12-15T18:00:00+00:00",
-      "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
       "cves": [],
       "vendors": [],
       "topics": [
@@ -3061,6 +3186,22 @@
       "vendors": [
         "OpenAI"
       ],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "215ea5ccbe08ff68",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "sourceId": "openai",
+      "source": "OpenAI News",
+      "sourceHome": "https://openai.com/news/",
+      "category": "ai",
+      "publishedAt": "2026-12-15T18:00:00+00:00",
+      "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "cves": [],
+      "vendors": [],
       "topics": [
         "ai"
       ]
@@ -3264,24 +3405,6 @@
       ]
     },
     {
-      "id": "3e8194322bb1104f",
-      "title": "ZDI-26-1268: Oracle Database XML DB Authorization Parsing Integer Underflow Remote Code Execution Vulnerability",
-      "url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1268/",
-      "sourceId": "zdi",
-      "source": "Zero Day Initiative",
-      "sourceHome": "https://www.zerodayinitiative.com/",
-      "category": "vuln",
-      "publishedAt": "2026-12-15T06:00:00+00:00",
-      "excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Oracle Database. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.8. The following CVEs are assigned: CVE-2026-127507.",
-      "cves": [
-        "CVE-2026-127507"
-      ],
-      "vendors": [],
-      "topics": [
-        "vuln"
-      ]
-    },
-    {
       "id": "bc302e2ac143ed14",
       "title": "Apache HTTP Server Vulnerabilities (CVE-2026-130807 / 2.4.72 Advisory)",
       "url": "https://sec.okta.com/articles/2026/12/apache-http-server-vulnerabilities-cve-2026-130807-advisory/",
@@ -3445,25 +3568,6 @@
       "vendors": [],
       "topics": [
         "security"
-      ]
-    },
-    {
-      "id": "ad8ba4405269e8c0",
-      "title": "The free Gemini Agent begins rolling out in Gemini app today",
-      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-      "sourceId": "ars-ai",
-      "source": "Ars Technica — AI",
-      "sourceHome": "https://arstechnica.com/ai/",
-      "category": "ai",
-      "publishedAt": "2026-12-14T17:00:04+00:00",
-      "excerpt": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
-      "cves": [],
-      "vendors": [
-        "Microsoft",
-        "Apple"
-      ],
-      "topics": [
-        "ai"
       ]
     },
     {
@@ -3919,26 +4023,6 @@
         "security",
         "vuln",
         "endpoint"
-      ]
-    },
-    {
-      "id": "dc71d17bd67f2f0a",
-      "title": "CVE-2026-105519: Frequently asked questions about Microsoft IIS zero-day vulnerability patched out of band",
-      "url": "https://www.tenable.com/blog/cve-2026-105519-frequently-asked-questions-about-microsoft-iis-zero-day-vulnerability-patched",
-      "sourceId": "tenable",
-      "source": "Tenable Blog",
-      "sourceHome": "https://www.tenable.com/blog",
-      "category": "vuln",
-      "publishedAt": "2026-12-11T00:00:31+00:00",
-      "excerpt": "CVE-2026-105519 is a zero-day vulnerability in Microsoft Internet Information Services (IIS) that Microsoft says could let an unauthenticated attacker get around certain application access restrictions and, in the worst case, run code remotely.Change logUpdate December 15:…",
-      "cves": [
-        "CVE-2026-105519"
-      ],
-      "vendors": [
-        "Microsoft"
-      ],
-      "topics": [
-        "vuln"
       ]
     },
     {
@@ -4534,22 +4618,6 @@
       ]
     },
     {
-      "id": "fd5f54efb7273fb3",
-      "title": "Designing deep-learning models that require less memory and power when deployed",
-      "url": "https://news.mit.edu/2026/designing-deep-learning-models-require-less-memory-power-when-deployed-1209",
-      "sourceId": "mit-ai",
-      "source": "MIT News — AI",
-      "sourceHome": "https://news.mit.edu/topic/artificial-intelligence2",
-      "category": "ai",
-      "publishedAt": "2026-12-09T05:00:00+00:00",
-      "excerpt": "With a new technique, engineers could reduce the amount of time, money, and electricity required for AI training while developing models most suitable for their intended tasks.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
       "id": "dca3e929d4b72531",
       "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
       "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
@@ -4590,24 +4658,6 @@
       ]
     },
     {
-      "id": "5c342edb3cac17e8",
-      "title": "AWS Organizations adds one-time passcode verification for accepting organization invitations",
-      "url": "https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-code-to-organization-invitations/",
-      "sourceId": "aws-sec",
-      "source": "AWS Security Blog",
-      "sourceHome": "https://aws.amazon.com/blogs/security/",
-      "category": "cloud",
-      "publishedAt": "2026-12-08T21:36:32+00:00",
-      "excerpt": "Amazon Web Services (AWS) now supports one-time passcode (OTP) verification for accepting invitations in AWS Organizations. This helps protect your accounts from unauthorized transfers between organizations. When an invitation requires an OTP, Organizations sends it to the…",
-      "cves": [],
-      "vendors": [
-        "Amazon Web Services"
-      ],
-      "topics": [
-        "cloud"
-      ]
-    },
-    {
       "id": "254ee44ca423a87a",
       "title": "ClickFix campaign targets crypto users with AI coding agent",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
@@ -4625,26 +4675,6 @@
         "azure",
         "endpoint",
         "cloud"
-      ]
-    },
-    {
-      "id": "4f7b934260cb9995",
-      "title": "Machine learning threat detection in Elastic Security",
-      "url": "https://www.elastic.co/security-labs/blog/machine-learning-threat-detection",
-      "sourceId": "elastic-sec",
-      "source": "Elastic Security Labs",
-      "sourceHome": "https://www.elastic.co/security-labs/",
-      "category": "endpoint",
-      "publishedAt": "2026-12-08T09:59:15+00:00",
-      "excerpt": "Elastic Security has seven prebuilt integrations for machine learning threat detection, 60 detection rules behind them, and no training data for you to supply.",
-      "cves": [],
-      "vendors": [
-        "Elastic"
-      ],
-      "topics": [
-        "endpoint",
-        "detection",
-        "ai"
       ]
     },
     {
@@ -4778,27 +4808,6 @@
         "security",
         "vuln",
         "endpoint"
-      ]
-    },
-    {
-      "id": "d85b8af6b1fdbf1e",
-      "title": "What’s new in Microsoft Security: December 2026",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
-      "sourceId": "ms-security",
-      "source": "Microsoft Security Blog",
-      "sourceHome": "https://www.microsoft.com/en-us/security/blog/",
-      "category": "azure",
-      "publishedAt": "2026-12-03T17:00:00+00:00",
-      "excerpt": "This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams. The post What’s new in Microsoft Security: December 2026 appeared first on Microsoft Security Blog.",
-      "cves": [],
-      "vendors": [
-        "Microsoft"
-      ],
-      "topics": [
-        "azure",
-        "endpoint",
-        "cloud",
-        "identity"
       ]
     },
     {
