@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:19:44.541331+00:00",
+  "generatedAt": "2026-12-19T12:18:44.244398+00:00",
   "itemCount": 264,
   "sources": [
     {
@@ -546,6 +546,61 @@
       "vendors": [],
       "topics": [
         "cloud"
+      ]
+    },
+    {
+      "id": "c3683b562f675ee6",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2026-12-19T07:23:54+00:00",
+      "excerpt": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP…",
+      "cves": [],
+      "vendors": [
+        "Linux"
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "16b04f2d8ddfc68b",
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2026-12-19T06:57:04+00:00",
+      "excerpt": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content,…",
+      "cves": [],
+      "vendors": [
+        "Apple"
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "b01e913266b60980",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2026-12-19T06:49:06+00:00",
+      "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports…",
+      "cves": [],
+      "vendors": [
+        "Linux"
+      ],
+      "topics": [
+        "security",
+        "vuln"
       ]
     },
     {
@@ -1608,22 +1663,6 @@
       ]
     },
     {
-      "id": "387f0463670f4b18",
-      "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-      "url": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-18T11:13:35+00:00",
-      "excerpt": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security"
-      ]
-    },
-    {
       "id": "9542e960de6e07ab",
       "title": "Second Anthropic-Found Drupal Flaw Comes Under Attack",
       "url": "https://www.securityweek.com/second-anthropic-found-drupal-flaw-comes-under-attack/",
@@ -1734,23 +1773,6 @@
       ]
     },
     {
-      "id": "34a093357e1b29f5",
-      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-18T08:56:08+00:00",
-      "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "identity"
-      ]
-    },
-    {
       "id": "9b1956e65824647f",
       "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
       "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
@@ -1808,19 +1830,22 @@
       ]
     },
     {
-      "id": "6a21a99950eff77a",
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
-      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-18T06:04:58+00:00",
-      "excerpt": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no…",
+      "id": "7850705661f01c15",
+      "title": "Investigate AI Threats with Falcon Guardian and CrowdStrike MCP",
+      "url": "https://www.crowdstrike.com/en-us/blog/investigate-ai-threats-falcon-guardian-crowdstrike-mcp/",
+      "sourceId": "crowdstrike",
+      "source": "CrowdStrike Blog",
+      "sourceHome": "https://www.crowdstrike.com/en-us/blog/",
+      "category": "endpoint",
+      "publishedAt": "2026-12-18T06:00:00+00:00",
+      "excerpt": "",
       "cves": [],
-      "vendors": [],
+      "vendors": [
+        "CrowdStrike"
+      ],
       "topics": [
-        "security"
+        "endpoint",
+        "detection"
       ]
     },
     {
@@ -1875,6 +1900,22 @@
         "cloud",
         "detection",
         "vuln"
+      ]
+    },
+    {
+      "id": "635b5760177d6022",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "sourceHome": "https://huggingface.co/blog",
+      "category": "ai",
+      "publishedAt": "2026-12-18T00:00:00+00:00",
+      "excerpt": "",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
       ]
     },
     {
@@ -1944,22 +1985,6 @@
         "Linux",
         "OpenAI"
       ],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "635b5760177d6022",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "sourceId": "huggingface",
-      "source": "Hugging Face Blog",
-      "sourceHome": "https://huggingface.co/blog",
-      "category": "ai",
-      "publishedAt": "2026-12-18T00:00:00+00:00",
-      "excerpt": "",
-      "cves": [],
-      "vendors": [],
       "topics": [
         "ai"
       ]
@@ -3886,25 +3911,6 @@
       ]
     },
     {
-      "id": "e1478d506bf9e941",
-      "title": "Introducing Kangal: Open source macOS forensics for incident response and threat hunting",
-      "url": "https://securitylabs.datadoghq.com/articles/introducing-kangal-open-source-macos-forensics/",
-      "sourceId": "datadog-sec",
-      "source": "Datadog Security Labs",
-      "sourceHome": "https://securitylabs.datadoghq.com/",
-      "category": "cloud",
-      "publishedAt": "2026-12-14T00:00:00+00:00",
-      "excerpt": "We're open-sourcing Kangal, a complete macOS forensics collector that gets documented triage evidence to investigators in under a minute.",
-      "cves": [],
-      "vendors": [
-        "Apple"
-      ],
-      "topics": [
-        "cloud",
-        "detection"
-      ]
-    },
-    {
       "id": "680221fc5aed99cc",
       "title": "HashiCorp CI Compromise (HCSEC-2026-64)",
       "url": "https://sec.okta.com/articles/2026/12/hashicorp-ci-compromise-hcsec-2026-64/",
@@ -3922,6 +3928,25 @@
         "cloud",
         "identity",
         "vuln"
+      ]
+    },
+    {
+      "id": "e1478d506bf9e941",
+      "title": "Introducing Kangal: Open source macOS forensics for incident response and threat hunting",
+      "url": "https://securitylabs.datadoghq.com/articles/introducing-kangal-open-source-macos-forensics/",
+      "sourceId": "datadog-sec",
+      "source": "Datadog Security Labs",
+      "sourceHome": "https://securitylabs.datadoghq.com/",
+      "category": "cloud",
+      "publishedAt": "2026-12-14T00:00:00+00:00",
+      "excerpt": "We're open-sourcing Kangal, a complete macOS forensics collector that gets documented triage evidence to investigators in under a minute.",
+      "cves": [],
+      "vendors": [
+        "Apple"
+      ],
+      "topics": [
+        "cloud",
+        "detection"
       ]
     },
     {
@@ -4199,26 +4224,6 @@
       ]
     },
     {
-      "id": "009620d9de40e1f3",
-      "title": "NemesIIS (CVE-2026-142748): Remote code execution in IIS",
-      "url": "https://securitylabs.datadoghq.com/articles/nemesiis-exploitation-and-detection/",
-      "sourceId": "datadog-sec",
-      "source": "Datadog Security Labs",
-      "sourceHome": "https://securitylabs.datadoghq.com/",
-      "category": "cloud",
-      "publishedAt": "2026-12-11T00:00:00+00:00",
-      "excerpt": "We investigated CVE-2026-142748, a RCE vulnerability affecting systems running IIS and ASP.NET, and explain how to detect and remediate it.",
-      "cves": [
-        "CVE-2026-142748"
-      ],
-      "vendors": [],
-      "topics": [
-        "cloud",
-        "detection",
-        "vuln"
-      ]
-    },
-    {
       "id": "7189b7e323797106",
       "title": "Microsoft IIS Security Vulnerability (CVE-2026-105519)",
       "url": "https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519/",
@@ -4238,6 +4243,26 @@
       "topics": [
         "cloud",
         "identity",
+        "vuln"
+      ]
+    },
+    {
+      "id": "009620d9de40e1f3",
+      "title": "NemesIIS (CVE-2026-142748): Remote code execution in IIS",
+      "url": "https://securitylabs.datadoghq.com/articles/nemesiis-exploitation-and-detection/",
+      "sourceId": "datadog-sec",
+      "source": "Datadog Security Labs",
+      "sourceHome": "https://securitylabs.datadoghq.com/",
+      "category": "cloud",
+      "publishedAt": "2026-12-11T00:00:00+00:00",
+      "excerpt": "We investigated CVE-2026-142748, a RCE vulnerability affecting systems running IIS and ASP.NET, and explain how to detect and remediate it.",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "vendors": [],
+      "topics": [
+        "cloud",
+        "detection",
         "vuln"
       ]
     },
@@ -4688,25 +4713,6 @@
         "security",
         "vuln",
         "endpoint"
-      ]
-    },
-    {
-      "id": "df69da5ae8de936f",
-      "title": "CrowdStrike Partners with CMU's CyLab to Advance the Science of Autonomous Cyber Defense",
-      "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-and-carnegie-mellon-cylab-autonomous-cyber-defense/",
-      "sourceId": "crowdstrike",
-      "source": "CrowdStrike Blog",
-      "sourceHome": "https://www.crowdstrike.com/en-us/blog/",
-      "category": "endpoint",
-      "publishedAt": "2026-12-08T06:00:00+00:00",
-      "excerpt": "",
-      "cves": [],
-      "vendors": [
-        "CrowdStrike"
-      ],
-      "topics": [
-        "endpoint",
-        "detection"
       ]
     },
     {
