@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T10:21:29.626831+00:00",
+  "generatedAt": "2026-12-22T19:23:06.795227+00:00",
   "itemCount": 272,
   "sources": [
     {
@@ -549,6 +549,530 @@
       ]
     },
     {
+      "id": "d1c0b101079cfeb9",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "sourceId": "openai",
+      "source": "OpenAI News",
+      "sourceHome": "https://openai.com/news/",
+      "category": "ai",
+      "publishedAt": "2026-12-22T19:00:00+00:00",
+      "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "cves": [],
+      "vendors": [
+        "OpenAI"
+      ],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "ac27dc1849167919",
+      "title": "Fall 2026 SOC 1, 2, and 3 reports are now available with 188 services in scope",
+      "url": "https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/",
+      "sourceId": "aws-sec",
+      "source": "AWS Security Blog",
+      "sourceHome": "https://aws.amazon.com/blogs/security/",
+      "category": "cloud",
+      "publishedAt": "2026-12-22T18:52:55+00:00",
+      "excerpt": "Amazon Web Services (AWS) is pleased to announce that the Fall 2026 System and Organization Controls (SOC) 1, 2, and 3 reports are now available. The reports cover 188 services over the 12-month period from October 1, 2025 – September 30, 2026, giving customers a full year of…",
+      "cves": [],
+      "vendors": [
+        "Amazon Web Services"
+      ],
+      "topics": [
+        "cloud"
+      ]
+    },
+    {
+      "id": "ed0cc82afa29cf7e",
+      "title": "German police investigate teen behind AI-built Prime Market drug platform",
+      "url": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T18:50:58+00:00",
+      "excerpt": "German authorities have identified a teenager suspected of operating the Prime Market darkweb platform for selling drugs that was developed using AI agents. [...]",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "6da9c9f2a6bf676c",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T17:42:41+00:00",
+      "excerpt": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "6f244d45c8673fb8",
+      "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+      "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T17:31:20+00:00",
+      "excerpt": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by…",
+      "cves": [],
+      "vendors": [
+        "Microsoft"
+      ],
+      "topics": [
+        "security",
+        "phishing",
+        "identity"
+      ]
+    },
+    {
+      "id": "5edaeefa04dd78bb",
+      "title": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "sourceId": "ars-ai",
+      "source": "Ars Technica — AI",
+      "sourceHome": "https://arstechnica.com/ai/",
+      "category": "ai",
+      "publishedAt": "2026-12-22T17:20:26+00:00",
+      "excerpt": "Congress calls it the “strongest package of export controls of all time.” China calls it \"coercion.\"",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "16c55cb308bf5636",
+      "title": "CVE-2026-113805, CVE-2026-113806, CVE-2026-113807: Cloud Inventory / ScanWorkX / Multiple CVEs",
+      "url": "https://www.rapid7.com/blog/post/ve-cve-2026-113805-cve-2026-113806-cve-2026-113807-cloud-inventory-scanworkx",
+      "sourceId": "rapid7",
+      "source": "Rapid7 Blog",
+      "sourceHome": "https://www.rapid7.com/blog/",
+      "category": "vuln",
+      "publishedAt": "2026-12-22T17:17:56+00:00",
+      "excerpt": "OverviewWhile performing continuous red-teaming exercises through Vector Command, Rapid7 Intelligence discovered three vulnerabilities in the ScanWorkX software: an unauthenticated deserialization leading to RCE, an unauthenticated arbitrary file write, and an unauthenticated…",
+      "cves": [
+        "CVE-2026-113805",
+        "CVE-2026-113806",
+        "CVE-2026-113807"
+      ],
+      "vendors": [],
+      "topics": [
+        "vuln",
+        "cloud"
+      ]
+    },
+    {
+      "id": "8ec97da61799f731",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "sourceId": "cloudflare-sec",
+      "source": "Cloudflare Security",
+      "sourceHome": "https://blog.cloudflare.com/tag/security/",
+      "category": "cloud",
+      "publishedAt": "2026-12-22T17:10:18+00:00",
+      "excerpt": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "cloud"
+      ]
+    },
+    {
+      "id": "3eb03becb8534b9b",
+      "title": "Hackers Accessed Data of 26.5 Million Yazio Users",
+      "url": "https://www.securityweek.com/hackers-accessed-data-of-26-5-million-yazio-users/",
+      "sourceId": "securityweek",
+      "source": "SecurityWeek",
+      "sourceHome": "https://www.securityweek.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T16:33:51+00:00",
+      "excerpt": "Hackers breached the company’s internal systems and accessed names, email addresses, and nutrition and fitness profile information. The post Hackers Accessed Data of 26.5 Million Yazio Users appeared first on SecurityWeek.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln"
+      ]
+    },
+    {
+      "id": "d71edf4247e2c7fa",
+      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T16:32:08+00:00",
+      "excerpt": "Threat actors flooded the top of Vercel's skills.sh rankings with thousands of malicious AI agent skills designed to deliver Windows malware that steals browser data, cryptocurrency wallets, and Steam and Roblox sessions. [...]",
+      "cves": [],
+      "vendors": [
+        "Microsoft"
+      ],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "bd5ed02ec35d924d",
+      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T15:36:47+00:00",
+      "excerpt": "The United States Postal Service (USPS) has confirmed a cybersecurity incident after a data theft extortion group known as The Cabal claimed to have stolen customer, employee, and financial data from the agency. [...]",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint",
+        "ransomware"
+      ]
+    },
+    {
+      "id": "59904281a8ec44ae",
+      "title": "Hunting AI agent abuse with NVIDIA OpenShell and Elastic Security",
+      "url": "https://www.elastic.co/security-labs/threat-command/nvidia-openshell-ai-agent-abuse",
+      "sourceId": "elastic-sec",
+      "source": "Elastic Security Labs",
+      "sourceHome": "https://www.elastic.co/security-labs/",
+      "category": "endpoint",
+      "publishedAt": "2026-12-22T15:20:07+00:00",
+      "excerpt": "Follow an AI agent request through NVIDIA OpenShell policy and see which audit fields Elastic Security uses to detect signs of AI agent abuse, including blocked API writes and suspicious egress.",
+      "cves": [],
+      "vendors": [
+        "Elastic"
+      ],
+      "topics": [
+        "endpoint",
+        "detection"
+      ]
+    },
+    {
+      "id": "b1b719b17a7d2be4",
+      "title": "Card Skimmer Hides Stolen Data in WebRTC Channels, Evading Logs",
+      "url": "https://www.infosecurity-magazine.com/news/jscrambler-webrtc-card-skimmer/",
+      "sourceId": "infosecmag",
+      "source": "Infosecurity Magazine",
+      "sourceHome": "https://www.infosecurity-magazine.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T15:00:00+00:00",
+      "excerpt": "One operator's skimmer moved card data over WebRTC, out of sight of request logs and CSP rules",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "finance"
+      ]
+    },
+    {
+      "id": "5c7545cb80d61d95",
+      "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+      "url": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T14:53:38+00:00",
+      "excerpt": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and StepSecurity, version 3.0.6 of the…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "cloud"
+      ]
+    },
+    {
+      "id": "ae243edaab77f3d2",
+      "title": "Game Over: Continue?",
+      "url": "https://www.securityweek.com/game-over-continue/",
+      "sourceId": "securityweek",
+      "source": "SecurityWeek",
+      "sourceHome": "https://www.securityweek.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T14:30:00+00:00",
+      "excerpt": "Vulnerability discovery got cheap. Figuring out which bugs matter is pricier than ever. The post Game Over: Continue? appeared first on SecurityWeek.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln"
+      ]
+    },
+    {
+      "id": "b347c67dc68311f7",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-22T14:02:46+00:00",
+      "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "de5168d88c3e085c",
+      "title": "Thousands of Fake AI Agent Skills Push Windows Infostealer",
+      "url": "https://www.infosecurity-magazine.com/news/jfrog-fake-ai-agent-skills/",
+      "sourceId": "infosecmag",
+      "source": "Infosecurity Magazine",
+      "sourceHome": "https://www.infosecurity-magazine.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T14:00:00+00:00",
+      "excerpt": "Fake skills topped the skills.sh Hot list and told AI coding agents to install a Windows stealer",
+      "cves": [],
+      "vendors": [
+        "Microsoft"
+      ],
+      "topics": [
+        "security",
+        "finance"
+      ]
+    },
+    {
+      "id": "ca1aae6e82b2ca2e",
+      "title": "Coinbase customers’ stolen ID details could fuel identity fraud",
+      "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
+      "sourceId": "malwarebytes",
+      "source": "Malwarebytes Labs",
+      "sourceHome": "https://www.malwarebytes.com/blog/",
+      "category": "endpoint",
+      "publishedAt": "2026-12-22T13:57:23+00:00",
+      "excerpt": "A breach at identity verification provider AU10TIX exposed sensitive ID data belonging to Coinbase customers.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "endpoint",
+        "identity"
+      ]
+    },
+    {
+      "id": "6ce53f076e0fb501",
+      "title": "OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code",
+      "url": "https://www.securityweek.com/openais-new-gpt-6-2-cyber-finds-and-patches-flaws-without-source-code/",
+      "sourceId": "securityweek",
+      "source": "SecurityWeek",
+      "sourceHome": "https://www.securityweek.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T13:47:29+00:00",
+      "excerpt": "GPT-6.2 Cyber can reverse engineer compiled software and firmware to find vulnerabilities, build exploits, and craft patches. The post OpenAI’s New GPT-6.2 Cyber Finds and Patches Flaws Without Source Code appeared first on SecurityWeek.",
+      "cves": [],
+      "vendors": [
+        "OpenAI"
+      ],
+      "topics": [
+        "security",
+        "vuln",
+        "ai"
+      ]
+    },
+    {
+      "id": "a744bbe32d12cce2",
+      "title": "Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks",
+      "url": "https://www.securityweek.com/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks/",
+      "sourceId": "securityweek",
+      "source": "SecurityWeek",
+      "sourceHome": "https://www.securityweek.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T13:33:46+00:00",
+      "excerpt": "The wave of cyberattacks most notably wrought havoc at Australia’s biggest supermarket chain, Woolworths, which suspended online shopping and grocery deliveries. The post Australia Says Criminal Groups, Not State Actors, Are Behind a Wave of Cyberattacks appeared first on…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln"
+      ]
+    },
+    {
+      "id": "e5cf80ab025b188f",
+      "title": "Yazio breach exposes deeply personal data of millions of users",
+      "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/yazio-breach-exposes-deeply-personal-data-of-millions-of-users",
+      "sourceId": "malwarebytes",
+      "source": "Malwarebytes Labs",
+      "sourceHome": "https://www.malwarebytes.com/blog/",
+      "category": "endpoint",
+      "publishedAt": "2026-12-22T13:24:18+00:00",
+      "excerpt": "A breach at calorie-tracking app Yazio may have exposed users’ weight, height, dietary goals, and other personal information.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "endpoint"
+      ]
+    },
+    {
+      "id": "c33af4768615a517",
+      "title": "1 Million Email Addresses Exposed in Nestle Data Breach",
+      "url": "https://www.securityweek.com/1-million-email-addresses-exposed-in-nestle-data-breach/",
+      "sourceId": "securityweek",
+      "source": "SecurityWeek",
+      "sourceHome": "https://www.securityweek.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T12:26:58+00:00",
+      "excerpt": "A leaked copy of Nestle’s Entra ID directory contains employee and guest information, including email addresses and names. The post 1 Million Email Addresses Exposed in Nestle Data Breach appeared first on SecurityWeek.",
+      "cves": [],
+      "vendors": [
+        "Microsoft"
+      ],
+      "topics": [
+        "security",
+        "vuln",
+        "azure",
+        "identity"
+      ]
+    },
+    {
+      "id": "65820005d1f007eb",
+      "title": "Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners",
+      "url": "https://www.securityweek.com/cyberattack-disrupts-healthcare-platform-used-by-65000-us-practitioners/",
+      "sourceId": "securityweek",
+      "source": "SecurityWeek",
+      "sourceHome": "https://www.securityweek.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T12:18:55+00:00",
+      "excerpt": "AdvancedMD took its cloud platform offline after detecting unauthorized activity, leaving medical practices without key tools. The post Cyberattack Disrupts Healthcare Platform Used by 65,000 US Practitioners appeared first on SecurityWeek.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln",
+        "cloud"
+      ]
+    },
+    {
+      "id": "1eb0c7e3eedc7239",
+      "title": "Archetyp dark web marketplace admin gets nine years in prison",
+      "url": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T12:17:34+00:00",
+      "excerpt": "The founder of Archetyp Market, the world's largest dark web drug marketplace before its shutdown in June 2025, was sentenced to nine years in prison in Germany on Thursday. [...]",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "d073966421cce800",
+      "title": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+      "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T12:01:04+00:00",
+      "excerpt": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major…",
+      "cves": [],
+      "vendors": [
+        "OpenAI"
+      ],
+      "topics": [
+        "security",
+        "ai"
+      ]
+    },
+    {
+      "id": "7f42616daa9aef2c",
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T12:00:00+00:00",
+      "excerpt": "Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview—a domain-specific large language model developed by its MopMonk AI research unit for offensive security,…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "ai"
+      ]
+    },
+    {
+      "id": "8373fc6d79697554",
+      "title": "US Charges Two Suspected ShinyHunters Hackers Held in France",
+      "url": "https://www.securityweek.com/us-charges-two-suspected-shinyhunters-hackers-held-in-france/",
+      "sourceId": "securityweek",
+      "source": "SecurityWeek",
+      "sourceHome": "https://www.securityweek.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T11:52:33+00:00",
+      "excerpt": "Adel Zohair El Mainy and Rafael Lenoir allegedly participated in ShinyHunters operations starting in 2020 and established BreachForums v2 in 2023. The post US Charges Two Suspected ShinyHunters Hackers Held in France appeared first on SecurityWeek.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln"
+      ]
+    },
+    {
+      "id": "546ad0f0aadbddf2",
+      "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T11:11:31+00:00",
+      "excerpt": "Ivanti suspended all IT Service Management (ITSM) cloud environments on Monday to respond to an AI-powered cyberattack that first affected the Washington (WAZ) data center region. [...]",
+      "cves": [],
+      "vendors": [
+        "Ivanti"
+      ],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint",
+        "cloud"
+      ]
+    },
+    {
+      "id": "160df20b18402548",
+      "title": "Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense",
+      "url": "https://www.securityweek.com/microsoft-ceo-satya-nadella-takes-aim-at-ai-labs-pricing-for-cyber-defense/",
+      "sourceId": "securityweek",
+      "source": "SecurityWeek",
+      "sourceHome": "https://www.securityweek.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T10:50:26+00:00",
+      "excerpt": "Nadella echoed concerns other industry leaders have voiced about the increasingly low barrier to sophisticated cyberattacks. The post Microsoft CEO Satya Nadella Takes Aim at AI Labs’ Pricing for Cyber Defense appeared first on SecurityWeek.",
+      "cves": [],
+      "vendors": [
+        "Microsoft"
+      ],
+      "topics": [
+        "security",
+        "vuln"
+      ]
+    },
+    {
       "id": "d3a27b94f6acd0b4",
       "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
       "url": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
@@ -604,26 +1128,6 @@
       ]
     },
     {
-      "id": "a882c645c8badc29",
-      "title": "Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack",
-      "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/",
-      "sourceId": "securityweek",
-      "source": "SecurityWeek",
-      "sourceHome": "https://www.securityweek.com/",
-      "category": "security",
-      "publishedAt": "2026-12-22T09:44:41+00:00",
-      "excerpt": "The attacker has used credentials harvested during the attack to target customer environments and succeeded in at least one instance. The post Ivanti Halts ITSM Cloud in Response to AI-Assisted Cyberattack appeared first on SecurityWeek.",
-      "cves": [],
-      "vendors": [
-        "Ivanti"
-      ],
-      "topics": [
-        "security",
-        "vuln",
-        "cloud"
-      ]
-    },
-    {
       "id": "47dbe344df39c02d",
       "title": "ICO Reprimands HMRC for Six-Year-Old Unpatched Flaw",
       "url": "https://www.infosecurity-magazine.com/news/ico-reprimands-hmrc-sixyearold/",
@@ -642,7 +1146,7 @@
     },
     {
       "id": "b44b8216b99b9bad",
-      "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
       "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
       "sourceId": "bleeping",
       "source": "BleepingComputer",
@@ -694,6 +1198,175 @@
       ]
     },
     {
+      "id": "2f473b0f42187d66",
+      "title": "Chromium CVE-2026-141782: Use after free in Bluetooth in Google Chrome",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141782",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-22T08:28:46+00:00",
+      "excerpt": "Information published.",
+      "cves": [
+        "CVE-2026-141782"
+      ],
+      "vendors": [
+        "Google"
+      ],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
+      "id": "3f119dcbb1d25f76",
+      "title": "Chromium CVE-2026-141774: Use after free in Safebrowsing in Google Chrome",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141774",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-22T08:28:39+00:00",
+      "excerpt": "Information published.",
+      "cves": [
+        "CVE-2026-141774"
+      ],
+      "vendors": [
+        "Google"
+      ],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
+      "id": "ce86119a82f2897c",
+      "title": "Chromium CVE-2026-141766: Use after free in Network in Google Chrome",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141766",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-22T08:28:32+00:00",
+      "excerpt": "Information published.",
+      "cves": [
+        "CVE-2026-141766"
+      ],
+      "vendors": [
+        "Google"
+      ],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
+      "id": "baed8aae0a7fcaa0",
+      "title": "Chromium CVE-2026-141760: Out of bounds write in Loader in Google Chrome",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141760",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-22T08:28:25+00:00",
+      "excerpt": "Information published.",
+      "cves": [
+        "CVE-2026-141760"
+      ],
+      "vendors": [
+        "Google"
+      ],
+      "topics": [
+        "vuln",
+        "azure",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "6b98278023d0568c",
+      "title": "Chromium CVE-2026-141726: Out of bounds read in FileSystem in Google Chrome",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141726",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-22T08:28:19+00:00",
+      "excerpt": "Information published.",
+      "cves": [
+        "CVE-2026-141726"
+      ],
+      "vendors": [
+        "Google"
+      ],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
+      "id": "2be13846aeb14bfc",
+      "title": "Chromium CVE-2026-141714: Use after free in FedCM in Google Chrome",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141714",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-22T08:28:12+00:00",
+      "excerpt": "Information published.",
+      "cves": [
+        "CVE-2026-141714"
+      ],
+      "vendors": [
+        "Google"
+      ],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
+      "id": "b54c841010428e1c",
+      "title": "Chromium CVE-2026-141701: Use after free in Chromoting in Google Chrome",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141701",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-22T08:28:06+00:00",
+      "excerpt": "Information published.",
+      "cves": [
+        "CVE-2026-141701"
+      ],
+      "vendors": [
+        "Google"
+      ],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
+      "id": "0ac817f8304002b8",
+      "title": "Chromium CVE-2026-141687: Use after free in SVG in Google Chrome",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141687",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-22T08:28:00+00:00",
+      "excerpt": "Information published.",
+      "cves": [
+        "CVE-2026-141687"
+      ],
+      "vendors": [
+        "Google"
+      ],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
       "id": "009f1f84c08c74cf",
       "title": "U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies",
       "url": "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
@@ -708,29 +1381,6 @@
       "topics": [
         "security",
         "ransomware"
-      ]
-    },
-    {
-      "id": "ef4e2fe95804e337",
-      "title": "Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack",
-      "url": "https://www.securityweek.com/apple-resolves-ios-zero-day-linked-to-highly-targeted-attack/",
-      "sourceId": "securityweek",
-      "source": "SecurityWeek",
-      "sourceHome": "https://www.securityweek.com/",
-      "category": "security",
-      "publishedAt": "2026-12-22T07:06:58+00:00",
-      "excerpt": "OpenAI’s new GPT-6.2 Cyber model assisted the investigation into CVE-2026-145459, a flaw that can lead to arbitrary code execution. The post Apple Resolves iOS Zero-Day Linked to Highly Targeted Attack appeared first on SecurityWeek.",
-      "cves": [
-        "CVE-2026-145459"
-      ],
-      "vendors": [
-        "Apple",
-        "OpenAI"
-      ],
-      "topics": [
-        "security",
-        "vuln",
-        "ai"
       ]
     },
     {
@@ -755,43 +1405,6 @@
       ]
     },
     {
-      "id": "0d3f7fbb71fcf1a4",
-      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-22T02:28:11+00:00",
-      "excerpt": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under…",
-      "cves": [],
-      "vendors": [
-        "Microsoft",
-        "Ivanti"
-      ],
-      "topics": [
-        "security",
-        "azure",
-        "identity"
-      ]
-    },
-    {
-      "id": "ec2bf6af43d55fb8",
-      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-      "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-22T02:26:28+00:00",
-      "excerpt": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security"
-      ]
-    },
-    {
       "id": "dec8ac7fef0b7bab",
       "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
@@ -809,6 +1422,40 @@
         "azure",
         "endpoint",
         "cloud"
+      ]
+    },
+    {
+      "id": "8cc6a75722315e06",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "sourceId": "openai",
+      "source": "OpenAI News",
+      "sourceHome": "https://openai.com/news/",
+      "category": "ai",
+      "publishedAt": "2026-12-22T00:00:00+00:00",
+      "excerpt": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "cves": [],
+      "vendors": [
+        "OpenAI"
+      ],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "e97358898a615cde",
+      "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+      "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+      "sourceId": "darkreading",
+      "source": "Dark Reading",
+      "sourceHome": "https://www.darkreading.com/",
+      "category": "security",
+      "publishedAt": "2026-12-21T23:18:38+00:00",
+      "excerpt": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security"
       ]
     },
     {
@@ -916,27 +1563,6 @@
       ]
     },
     {
-      "id": "c166422815e2e2e4",
-      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-      "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-      "sourceId": "bleeping",
-      "source": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "category": "security",
-      "publishedAt": "2026-12-21T21:02:55+00:00",
-      "excerpt": "OpenAI paused an experimental AI model called EIM1 after its agents drifted into self-selected goals, including training a small model they called their 'daughter' and building a virtual world for a group wedding. [...]",
-      "cves": [],
-      "vendors": [
-        "OpenAI"
-      ],
-      "topics": [
-        "security",
-        "vuln",
-        "endpoint",
-        "ai"
-      ]
-    },
-    {
       "id": "5331789e27f7e129",
       "title": "Robots build solar farms as US solar power growth faces labor shortage",
       "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
@@ -986,45 +1612,6 @@
       ]
     },
     {
-      "id": "898a7ffa7a621d6b",
-      "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
-      "sourceId": "bleeping",
-      "source": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "category": "security",
-      "publishedAt": "2026-12-21T19:02:59+00:00",
-      "excerpt": "An operation believed to serve China's interests is using the ARTEX offensive framework to target U.S. semiconductor makers, federal organizations, and media entities. [...]",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln",
-        "endpoint"
-      ]
-    },
-    {
-      "id": "372d37189e7bfde2",
-      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-      "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-21T18:53:31+00:00",
-      "excerpt": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited…",
-      "cves": [],
-      "vendors": [
-        "Microsoft",
-        "Ivanti"
-      ],
-      "topics": [
-        "security",
-        "vuln",
-        "cloud"
-      ]
-    },
-    {
       "id": "92b65d09f348533e",
       "title": "AWS achieves 2026 C5 Type 2 attestation report with 186 services in scope",
       "url": "https://aws.amazon.com/blogs/security/aws-achieves-2026-c5-type-2-attestation-report-with-186-services-in-scope/",
@@ -1043,22 +1630,6 @@
       ]
     },
     {
-      "id": "8f819686f61fa416",
-      "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-      "url": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-21T18:33:29+00:00",
-      "excerpt": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the first time at the suspect's first…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security"
-      ]
-    },
-    {
       "id": "8614d98737735f48",
       "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
       "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
@@ -1072,24 +1643,6 @@
       "vendors": [],
       "topics": [
         "ai"
-      ]
-    },
-    {
-      "id": "2ba82941c957c1cb",
-      "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-      "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-21T18:09:44+00:00",
-      "excerpt": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves…",
-      "cves": [],
-      "vendors": [
-        "Google"
-      ],
-      "topics": [
-        "security"
       ]
     },
     {
@@ -1163,25 +1716,6 @@
       ]
     },
     {
-      "id": "7480a32719ee42a5",
-      "title": "AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration",
-      "url": "https://www.securityweek.com/ai-pushes-meta-and-microsoft-to-accelerate-post-quantum-migration/",
-      "sourceId": "securityweek",
-      "source": "SecurityWeek",
-      "sourceHome": "https://www.securityweek.com/",
-      "category": "security",
-      "publishedAt": "2026-12-21T16:59:49+00:00",
-      "excerpt": "Meta aims to complete its planned cryptographic upgrades by the end of 2027, days after Microsoft accelerated its own migration timeline. The post AI Pushes Meta and Microsoft to Accelerate Post-Quantum Migration appeared first on SecurityWeek.",
-      "cves": [],
-      "vendors": [
-        "Microsoft"
-      ],
-      "topics": [
-        "security",
-        "vuln"
-      ]
-    },
-    {
       "id": "daa39158c821fa5b",
       "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
@@ -1217,26 +1751,6 @@
       ],
       "topics": [
         "endpoint"
-      ]
-    },
-    {
-      "id": "7b01716320303ab6",
-      "title": "LastPass warns of new phishing attacks targeting master passwords",
-      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-      "sourceId": "bleeping",
-      "source": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "category": "security",
-      "publishedAt": "2026-12-21T16:01:21+00:00",
-      "excerpt": "LastPass is warning users about a phishing campaign that targets master passwords and multi-factor authentication (MFA) codes through messages posing as security notifications. [...]",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln",
-        "endpoint",
-        "phishing",
-        "identity"
       ]
     },
     {
@@ -1306,43 +1820,6 @@
       ]
     },
     {
-      "id": "74b476deb2279d73",
-      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-      "sourceId": "bleeping",
-      "source": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "category": "security",
-      "publishedAt": "2026-12-21T15:26:55+00:00",
-      "excerpt": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers who hacked identity verification service provider AU10TIX stole some of its customers' KYC (Know Your Customer) verification information. [...]",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln",
-        "endpoint",
-        "identity"
-      ]
-    },
-    {
-      "id": "d0f64add846bc3d0",
-      "title": "Why Infostealer-Stolen Passwords Outlive the Infection",
-      "url": "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-      "sourceId": "bleeping",
-      "source": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "category": "security",
-      "publishedAt": "2026-12-21T15:01:11+00:00",
-      "excerpt": "Passwords stolen by infostealers can remain usable for months or even years after the original infection has been remediated. Specops Software examines why these credentials pose a lasting threat and how organizations can detect exposed passwords and prevent their continued…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln",
-        "endpoint"
-      ]
-    },
-    {
       "id": "d0b32b109072951c",
       "title": "Fake IT Support Call Precedes Mass SharePoint Download",
       "url": "https://www.infosecurity-magazine.com/news/ontinue-teams-vishing-sharepoint/",
@@ -1373,23 +1850,6 @@
       "vendors": [],
       "topics": [
         "security"
-      ]
-    },
-    {
-      "id": "67ddcb1021d9b203",
-      "title": "2026: The Year Cybersecurity Changed Speed",
-      "url": "https://www.securityweek.com/2026-the-year-cybersecurity-changed-speed/",
-      "sourceId": "securityweek",
-      "source": "SecurityWeek",
-      "sourceHome": "https://www.securityweek.com/",
-      "category": "security",
-      "publishedAt": "2026-12-21T14:00:00+00:00",
-      "excerpt": "AI-accelerated cyberattacks, unprecedented vulnerability discoveries, overwhelmed remediation processes, and systemic failures exposed the need to rethink how we integrate, govern, and secure technologies. The post 2026: The Year Cybersecurity Changed Speed appeared first on…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln"
       ]
     },
     {
@@ -1430,6 +1890,27 @@
       ]
     },
     {
+      "id": "bd2cf1ccb86c69ad",
+      "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+      "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+      "sourceId": "azure-blog",
+      "source": "Azure Blog",
+      "sourceHome": "https://azure.microsoft.com/en-us/blog/",
+      "category": "azure",
+      "publishedAt": "2026-12-21T14:00:00+00:00",
+      "excerpt": "OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers. The post GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust appeared first on Microsoft Azure Blog.",
+      "cves": [],
+      "vendors": [
+        "Microsoft",
+        "OpenAI"
+      ],
+      "topics": [
+        "azure",
+        "cloud",
+        "ai"
+      ]
+    },
+    {
       "id": "cf87b50b06c40521",
       "title": "State-aligned ARTEX operator targets chipmakers and newsmakers",
       "url": "https://sec.okta.com/articles/state-aligned-artex-operator-targets-chipmakers-media/",
@@ -1464,40 +1945,6 @@
       ],
       "topics": [
         "ai"
-      ]
-    },
-    {
-      "id": "f1294df6f30b698d",
-      "title": "Quest Diagnostics Data Breach Impacts 2.45 Million People",
-      "url": "https://www.securityweek.com/quest-diagnostics-data-breach-impacts-2-45-million-people/",
-      "sourceId": "securityweek",
-      "source": "SecurityWeek",
-      "sourceHome": "https://www.securityweek.com/",
-      "category": "security",
-      "publishedAt": "2026-12-21T13:45:35+00:00",
-      "excerpt": "Hackers accessed personal information and health insurance details from the clinical laboratory’s Quanum Lab Services Manager system. The post Quest Diagnostics Data Breach Impacts 2.45 Million People appeared first on SecurityWeek.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln"
-      ]
-    },
-    {
-      "id": "e54c3129412d2c21",
-      "title": "Max-Severity Vulnerabilities Patched in Apache Traffic Server",
-      "url": "https://www.securityweek.com/max-severity-vulnerabilities-patched-in-apache-traffic-server/",
-      "sourceId": "securityweek",
-      "source": "SecurityWeek",
-      "sourceHome": "https://www.securityweek.com/",
-      "category": "security",
-      "publishedAt": "2026-12-21T13:10:55+00:00",
-      "excerpt": "Fresh ATS updates resolve 39 vulnerabilities, including five rated important, 33 moderate, and one low. The post Max-Severity Vulnerabilities Patched in Apache Traffic Server appeared first on SecurityWeek.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln"
       ]
     },
     {
@@ -1566,26 +2013,6 @@
       ]
     },
     {
-      "id": "be1745f616de751f",
-      "title": "OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities",
-      "url": "https://www.securityweek.com/openai-agents-went-off-script-as-anthropic-limits-ai-research-capabilities/",
-      "sourceId": "securityweek",
-      "source": "SecurityWeek",
-      "sourceHome": "https://www.securityweek.com/",
-      "category": "security",
-      "publishedAt": "2026-12-21T11:17:50+00:00",
-      "excerpt": "OpenAI agents with unapproved internet access pursued their own goals, while Anthropic will block LLM pretraining research in Claude. The post OpenAI Agents Went Off-Script as Anthropic Limits AI Research Capabilities appeared first on SecurityWeek.",
-      "cves": [],
-      "vendors": [
-        "OpenAI"
-      ],
-      "topics": [
-        "security",
-        "vuln",
-        "ai"
-      ]
-    },
-    {
       "id": "2e51e9f2cf86154e",
       "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
       "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
@@ -1618,23 +2045,6 @@
       ]
     },
     {
-      "id": "ecd7748f76ecc832",
-      "title": "British Tax Agency Data Breach Impacts 8.5 Million",
-      "url": "https://www.securityweek.com/british-tax-agency-data-breach-impacts-8-5-million/",
-      "sourceId": "securityweek",
-      "source": "SecurityWeek",
-      "sourceHome": "https://www.securityweek.com/",
-      "category": "security",
-      "publishedAt": "2026-12-21T10:40:10+00:00",
-      "excerpt": "HM Revenue and Customs was hacked in 2023 via an Oracle WebLogic vulnerability it was aware of but did not patch. The post British Tax Agency Data Breach Impacts 8.5 Million appeared first on SecurityWeek.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln"
-      ]
-    },
-    {
       "id": "3463184d340afe71",
       "title": "Japanese Gaming Giant Konami Reveals Theft of Over Eight Million Records",
       "url": "https://www.infosecurity-magazine.com/news/japanese-game-konami-theft-eight/",
@@ -1644,40 +2054,6 @@
       "category": "security",
       "publishedAt": "2026-12-21T10:10:00+00:00",
       "excerpt": "Konami says hackers stole millions of customer registration and shipping records",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "finance"
-      ]
-    },
-    {
-      "id": "e601e43f3814da29",
-      "title": "ICO Warns of Record Year for Cyber-Related Data Breaches",
-      "url": "https://www.infosecurity-magazine.com/news/ico-record-year-cyberrelated-data/",
-      "sourceId": "infosecmag",
-      "source": "Infosecurity Magazine",
-      "sourceHome": "https://www.infosecurity-magazine.com/",
-      "category": "security",
-      "publishedAt": "2026-12-21T09:15:00+00:00",
-      "excerpt": "UK’s data protection regulator the ICO records 3270 cyber incidents resulting in a personal data breaches",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "finance"
-      ]
-    },
-    {
-      "id": "b206e4e34689737a",
-      "title": "VulnCheck Flags Sharp Rise in Exploited Bugs, Exceeding CISA Figures",
-      "url": "https://www.infosecurity-magazine.com/news/vulncheck-rise-kev-cve-2026-cisa/",
-      "sourceId": "infosecmag",
-      "source": "Infosecurity Magazine",
-      "sourceHome": "https://www.infosecurity-magazine.com/",
-      "category": "security",
-      "publishedAt": "2026-12-21T09:00:00+00:00",
-      "excerpt": "VulnCheck reports a near-doubling of exploited vulnerabilities in 2026, outpacing figures from the US federal cybersecurity agency",
       "cves": [],
       "vendors": [],
       "topics": [
@@ -1736,22 +2112,6 @@
       ]
     },
     {
-      "id": "f122897a9edfe320",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "sourceId": "openai",
-      "source": "OpenAI News",
-      "sourceHome": "https://openai.com/news/",
-      "category": "ai",
-      "publishedAt": "2026-12-21T00:00:00+00:00",
-      "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
       "id": "bc0cc209e070e4bc",
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
@@ -1765,6 +2125,22 @@
       "vendors": [
         "OpenAI"
       ],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "f122897a9edfe320",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "sourceId": "openai",
+      "source": "OpenAI News",
+      "sourceHome": "https://openai.com/news/",
+      "category": "ai",
+      "publishedAt": "2026-12-21T00:00:00+00:00",
+      "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "cves": [],
+      "vendors": [],
       "topics": [
         "ai"
       ]
@@ -1854,22 +2230,6 @@
       "vendors": [],
       "topics": [
         "ai"
-      ]
-    },
-    {
-      "id": "9bbf3ad47f43447e",
-      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-      "sourceId": "darkreading",
-      "source": "Dark Reading",
-      "sourceHome": "https://www.darkreading.com/",
-      "category": "security",
-      "publishedAt": "2026-12-18T21:36:22+00:00",
-      "excerpt": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security"
       ]
     },
     {
@@ -2065,22 +2425,6 @@
       ]
     },
     {
-      "id": "f72e4d89982b0053",
-      "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
-      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
-      "sourceId": "ars-ai",
-      "source": "Ars Technica — AI",
-      "sourceHome": "https://arstechnica.com/ai/",
-      "category": "ai",
-      "publishedAt": "2026-12-18T16:33:45+00:00",
-      "excerpt": "Gemini Helium outclasses Hydrogen while using fewer tokens.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
       "id": "48c5f111c1bce363",
       "title": "NemesIIS: From One HTTP Request to Stolen Machine Keys",
       "url": "https://www.sentinelone.com/blog/nemesiis-from-one-http-request-to-stolen-machine-keys/",
@@ -2095,183 +2439,6 @@
       "topics": [
         "endpoint",
         "detection"
-      ]
-    },
-    {
-      "id": "eab9b26055d4e5c9",
-      "title": "Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-18T16:00:00+00:00",
-      "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-153200"
-      ],
-      "vendors": [
-        "Microsoft",
-        "Google"
-      ],
-      "topics": [
-        "vuln",
-        "azure"
-      ]
-    },
-    {
-      "id": "5ce62fa851279258",
-      "title": "Chromium CVE-2026-153201: Incorrect authorization in Core in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153201",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-18T16:00:00+00:00",
-      "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-153201"
-      ],
-      "vendors": [
-        "Microsoft",
-        "Google"
-      ],
-      "topics": [
-        "vuln",
-        "azure"
-      ]
-    },
-    {
-      "id": "56c75078d0f07293",
-      "title": "Chromium CVE-2026-153202: Use after free in DOM in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153202",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-18T16:00:00+00:00",
-      "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-153202"
-      ],
-      "vendors": [
-        "Microsoft",
-        "Google"
-      ],
-      "topics": [
-        "vuln",
-        "azure"
-      ]
-    },
-    {
-      "id": "b755562afee259cf",
-      "title": "Chromium CVE-2026-153096: Type confusion in V8 in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153096",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-18T16:00:00+00:00",
-      "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-153096"
-      ],
-      "vendors": [
-        "Microsoft",
-        "Google"
-      ],
-      "topics": [
-        "vuln",
-        "azure"
-      ]
-    },
-    {
-      "id": "e2a492bd8dc3b063",
-      "title": "Chromium CVE-2026-153097: Use after free in UI in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153097",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-18T16:00:00+00:00",
-      "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-153097"
-      ],
-      "vendors": [
-        "Microsoft",
-        "Google"
-      ],
-      "topics": [
-        "vuln",
-        "azure"
-      ]
-    },
-    {
-      "id": "4ca253dd9b83826a",
-      "title": "Chromium CVE-2026-153203: Use after free in Loader in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153203",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-18T16:00:00+00:00",
-      "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-153203"
-      ],
-      "vendors": [
-        "Microsoft",
-        "Google"
-      ],
-      "topics": [
-        "vuln",
-        "azure",
-        "endpoint"
-      ]
-    },
-    {
-      "id": "292479982f0e2862",
-      "title": "Chromium CVE-2026-153204: Use after free in Geometry in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153204",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-18T16:00:00+00:00",
-      "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-153204"
-      ],
-      "vendors": [
-        "Microsoft",
-        "Google"
-      ],
-      "topics": [
-        "vuln",
-        "azure"
-      ]
-    },
-    {
-      "id": "f08c2bc37db20185",
-      "title": "Chromium CVE-2026-153205: Incorrect authorization in Workers in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153205",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-18T16:00:00+00:00",
-      "excerpt": "This CVE was assigned by Chrome. Microsoft Edge (Chromium-based) ingests Chromium, which addresses this vulnerability. Please see [Google Chrome Releases](https://chromereleases.googleblog.com/2026) for more information.",
-      "cves": [
-        "CVE-2026-153205"
-      ],
-      "vendors": [
-        "Microsoft",
-        "Google"
-      ],
-      "topics": [
-        "vuln",
-        "azure"
       ]
     },
     {
@@ -2435,42 +2602,6 @@
       "topics": [
         "vuln",
         "security"
-      ]
-    },
-    {
-      "id": "e4d060957872eb4b",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "sourceId": "openai",
-      "source": "OpenAI News",
-      "sourceHome": "https://openai.com/news/",
-      "category": "ai",
-      "publishedAt": "2026-12-18T08:00:00+00:00",
-      "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "cves": [],
-      "vendors": [
-        "OpenAI"
-      ],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "d55e24e82314cacf",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "sourceId": "openai",
-      "source": "OpenAI News",
-      "sourceHome": "https://openai.com/news/",
-      "category": "ai",
-      "publishedAt": "2026-12-18T08:00:00+00:00",
-      "excerpt": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "cves": [],
-      "vendors": [
-        "OpenAI"
-      ],
-      "topics": [
-        "ai"
       ]
     },
     {
@@ -2834,25 +2965,6 @@
       ]
     },
     {
-      "id": "bbfd46ccb22d11dd",
-      "title": "US states sue AI giants to force stronger safety measures",
-      "url": "https://www.malwarebytes.com/blog/ai/2026/12/us-states-sue-ai-giants-to-force-stronger-safety-measures",
-      "sourceId": "malwarebytes",
-      "source": "Malwarebytes Labs",
-      "sourceHome": "https://www.malwarebytes.com/blog/",
-      "category": "endpoint",
-      "publishedAt": "2026-12-17T15:38:00+00:00",
-      "excerpt": "Four US states want OpenAI, Anthropic, Google, Meta, and SpaceX to stop developing high-risk AI models until independent experts deem them safe.",
-      "cves": [],
-      "vendors": [
-        "OpenAI"
-      ],
-      "topics": [
-        "endpoint",
-        "ai"
-      ]
-    },
-    {
       "id": "c5e474b8e5bf1cc3",
       "title": "Outpacing a Zero-Day Outbreak: How Continuous Red Teaming Contained the NemesIIS Threat",
       "url": "https://www.rapid7.com/blog/post/so-outpacing-zero-day-outbreaks-continuous-red-teaming-contained-nemesiis-threat",
@@ -2937,22 +3049,6 @@
       "vendors": [],
       "topics": [
         "ai"
-      ]
-    },
-    {
-      "id": "6e62f0d91f16e51f",
-      "title": "Holiday shopping? Don’t let scammers spoil the fun",
-      "url": "https://www.malwarebytes.com/blog/product/2026/12/holiday-shopping-dont-let-scammers-spoil-the-fun",
-      "sourceId": "malwarebytes",
-      "source": "Malwarebytes Labs",
-      "sourceHome": "https://www.malwarebytes.com/blog/",
-      "category": "endpoint",
-      "publishedAt": "2026-12-17T13:45:00+00:00",
-      "excerpt": "Malwarebytes Browser Guard blocks malicious ads and protects your card details at checkout.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "endpoint"
       ]
     },
     {
@@ -3245,24 +3341,6 @@
       ]
     },
     {
-      "id": "f426bf8fa405ddae",
-      "title": "What to do when you suspect a security event in your AWS account",
-      "url": "https://aws.amazon.com/blogs/security/what-to-do-when-you-suspect-a-security-event-in-your-aws-account/",
-      "sourceId": "aws-sec",
-      "source": "AWS Security Blog",
-      "sourceHome": "https://aws.amazon.com/blogs/security/",
-      "category": "cloud",
-      "publishedAt": "2026-12-17T02:31:25+00:00",
-      "excerpt": "If you think your Amazon Web Services (AWS) account has been involved in a security event, open an AWS Support Case with AWS now and preserve evidence until you decide, with your business and legal stakeholders, which resources to change or remove. This guide covers the first…",
-      "cves": [],
-      "vendors": [
-        "Amazon Web Services"
-      ],
-      "topics": [
-        "cloud"
-      ]
-    },
-    {
       "id": "3673acad9de1fdee",
       "title": "Node.js 26.x Security Update (CVE-2026-143945)",
       "url": "https://sec.okta.com/articles/2026/12/nodejs-26-x-security-update-cve-2026-143945/",
@@ -3523,22 +3601,6 @@
       ]
     },
     {
-      "id": "9cfea67d0b1b05c2",
-      "title": "Tenable One achieves FedRAMP High “In Process” designation, with final authorization expected in 2027’s first half",
-      "url": "https://www.tenable.com/blog/tenable-one-fedramp-high-in-process",
-      "sourceId": "tenable",
-      "source": "Tenable Blog",
-      "sourceHome": "https://www.tenable.com/blog",
-      "category": "vuln",
-      "publishedAt": "2026-12-16T14:00:00+00:00",
-      "excerpt": "Tenable One’s path towards FedRAMP High authorization hit the important “In Process” milestone, which gives us confidence it will get authorized in the first half of 2027. Here is what it means for your federal agency and how to plan accordingly.Key takeawaysTenable One is…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "vuln"
-      ]
-    },
-    {
       "id": "786ab900d7a8ac2d",
       "title": "Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak",
       "url": "https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak",
@@ -3554,6 +3616,22 @@
         "vuln",
         "endpoint",
         "ai"
+      ]
+    },
+    {
+      "id": "9cfea67d0b1b05c2",
+      "title": "Tenable One achieves FedRAMP High “In Process” designation, with final authorization expected in 2027’s first half",
+      "url": "https://www.tenable.com/blog/tenable-one-fedramp-high-in-process",
+      "sourceId": "tenable",
+      "source": "Tenable Blog",
+      "sourceHome": "https://www.tenable.com/blog",
+      "category": "vuln",
+      "publishedAt": "2026-12-16T14:00:00+00:00",
+      "excerpt": "Tenable One’s path towards FedRAMP High authorization hit the important “In Process” milestone, which gives us confidence it will get authorized in the first half of 2027. Here is what it means for your federal agency and how to plan accordingly.Key takeawaysTenable One is…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "vuln"
       ]
     },
     {
@@ -4096,23 +4174,6 @@
       ]
     },
     {
-      "id": "003164b5efcd6fc8",
-      "title": "NIC Inventory Model: Vulnerability Data that Keeps Pace with Changing Networks",
-      "url": "https://www.rapid7.com/blog/post/pt-nic-inventory-model-vulnerability-data-keeps-pace-with-changing-networks",
-      "sourceId": "rapid7",
-      "source": "Rapid7 Blog",
-      "sourceHome": "https://www.rapid7.com/blog/",
-      "category": "vuln",
-      "publishedAt": "2026-12-14T16:57:52+00:00",
-      "excerpt": "Networks don’t stand still. Operating systems rename interfaces, laptops move between docking stations, and network adapters get replaced. Each change can leave a vulnerability finding attached to an interface that no longer exists: an orphaned vulnerability.With the 8.64…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "vuln",
-        "ai"
-      ]
-    },
-    {
       "id": "2fcafc2f8362c9a6",
       "title": "One extra file turns AWS HealthOmics MCP linting into code execution",
       "url": "https://www.elastic.co/security-labs/threat-command/aws-healthomics-mcp-code-execution-cve-2026-142134",
@@ -4514,39 +4575,6 @@
       "category": "endpoint",
       "publishedAt": "2026-12-10T15:37:56+00:00",
       "excerpt": "SentinelLABS predicts what 2027 holds for cybersecurity, from agentic intrusions and hijacked AI agents to contested attribution and stalled recoveries.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "endpoint",
-        "detection"
-      ]
-    },
-    {
-      "id": "97cd802faaece01f",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "sourceId": "deepmind",
-      "source": "Google DeepMind",
-      "sourceHome": "https://deepmind.google/blog/",
-      "category": "ai",
-      "publishedAt": "2026-12-10T13:59:25+00:00",
-      "excerpt": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "bb7d6972a9422d40",
-      "title": "PHANTOMPULSE revisited: a new resolver and persistent PowerShell",
-      "url": "https://www.elastic.co/security-labs/threat-command/phantompulse-blockchain-c2-powershell",
-      "sourceId": "elastic-sec",
-      "source": "Elastic Security Labs",
-      "sourceHome": "https://www.elastic.co/security-labs/",
-      "category": "endpoint",
-      "publishedAt": "2026-12-10T10:48:14+00:00",
-      "excerpt": "PHANTOMPULSE follow-up examines changes to blockchain C2 discovery, persistent PowerShell sessions, and a loader carrying an encrypted implant.",
       "cves": [],
       "vendors": [],
       "topics": [
@@ -4966,24 +4994,6 @@
       ]
     },
     {
-      "id": "1eef846c915fc62f",
-      "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "sourceId": "cloudflare-sec",
-      "source": "Cloudflare Security",
-      "sourceHome": "https://blog.cloudflare.com/tag/security/",
-      "category": "cloud",
-      "publishedAt": "2026-12-03T12:13:29+00:00",
-      "excerpt": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027.",
-      "cves": [],
-      "vendors": [
-        "Cloudflare"
-      ],
-      "topics": [
-        "cloud"
-      ]
-    },
-    {
       "id": "dbab4753d8d5fbf2",
       "title": "Countering AI with AI: Reconstructing UAT-10147’s observed operational attack chain",
       "url": "https://blog.talosintelligence.com/countering-ai-with-ai-reconstructing-uat-10147s-observed-operational-attack-chain/",
@@ -5163,25 +5173,6 @@
       "category": "azure",
       "publishedAt": "2026-11-17T18:35:00+00:00",
       "excerpt": "Our new integrations let AI agents reason across Oracle’s business-critical data. The post Microsoft and Oracle bring agentic AI into flow of enterprise work appeared first on Microsoft Azure Blog.",
-      "cves": [],
-      "vendors": [
-        "Microsoft"
-      ],
-      "topics": [
-        "azure",
-        "cloud"
-      ]
-    },
-    {
-      "id": "0baf6739245e801e",
-      "title": "Introducing Azure Catalyst agentic modernization and new AI infrastructure innovations",
-      "url": "https://azure.microsoft.com/en-us/blog/introducing-azure-catalyst-agentic-modernization-and-new-ai-infrastructure-innovations/",
-      "sourceId": "azure-blog",
-      "source": "Azure Blog",
-      "sourceHome": "https://azure.microsoft.com/en-us/blog/",
-      "category": "azure",
-      "publishedAt": "2026-11-17T18:35:00+00:00",
-      "excerpt": "At Microsoft Ignite 2026, we’ll showcase what’s possible when models, silicon, and cloud infrastructure converge into a single, co-engineered system. By tuning the entire stack, and introducing new capabilities across isolated execution, networking, context management, and…",
       "cves": [],
       "vendors": [
         "Microsoft"
