@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:06:27.203090+00:00",
+  "generatedAt": "2026-12-22T02:42:22.908601+00:00",
   "itemCount": 272,
   "sources": [
     {
@@ -549,8 +549,112 @@
       ]
     },
     {
+      "id": "71f6da55e48a6dd2",
+      "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+      "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "sourceId": "krebs",
+      "source": "Krebs on Security",
+      "sourceHome": "https://krebsonsecurity.com/",
+      "category": "security",
+      "publishedAt": "2026-12-21T23:05:56+00:00",
+      "excerpt": "The Department of Justice (DOJ) today unsealed an indictment against two French nationals wanted for alleged involvement with ShinyHunters, a prolific data theft and cyber extortion group. Meanwhile, the alleged leader of the cybercrime gang faced murder-for-hire charges in a…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "finance",
+        "ransomware"
+      ]
+    },
+    {
+      "id": "edcc8937ad54a87c",
+      "title": "Yazio data breach exposes personal data of 26.5 million users",
+      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "category": "security",
+      "publishedAt": "2026-12-21T23:00:16+00:00",
+      "excerpt": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "be53427768de7d6b",
+      "title": "Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks",
+      "url": "https://unit42.paloaltonetworks.com/defense-against-agentic-offensive-frameworks/",
+      "sourceId": "unit42",
+      "source": "Palo Alto Unit 42",
+      "sourceHome": "https://unit42.paloaltonetworks.com/",
+      "category": "security",
+      "publishedAt": "2026-12-21T22:15:05+00:00",
+      "excerpt": "We explore how attackers use AOFs to boost attack speed and effectiveness, analyzing key platforms and sharing defender mitigation strategies. The post Breaking the Agentic Attack Lifecycle: Tactical Defense Against Agentic Offensive Frameworks appeared first on Unit 42.",
+      "cves": [],
+      "vendors": [
+        "Microsoft",
+        "Palo Alto Networks"
+      ],
+      "topics": [
+        "security",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "05bdb60e27028caf",
+      "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
+      "sourceId": "darkreading",
+      "source": "Dark Reading",
+      "sourceHome": "https://www.darkreading.com/",
+      "category": "security",
+      "publishedAt": "2026-12-21T21:48:37+00:00",
+      "excerpt": "A phony \"live coding challenge\" posed to a developer shows how attackers can jump from personal devices to the corporate network in just a few steps.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "ed8461ab0a350ac2",
+      "title": "Vibe coders take on Strava's $80 \"Year in Sport\" paywall",
+      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
+      "sourceId": "ars-ai",
+      "source": "Ars Technica — AI",
+      "sourceHome": "https://arstechnica.com/ai/",
+      "category": "ai",
+      "publishedAt": "2026-12-21T21:44:38+00:00",
+      "excerpt": "Developers are turning free data export into shareable cards.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "3e81784adc638aed",
+      "title": "When AI can outthink us, what still makes humans special?",
+      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
+      "sourceId": "ars-ai",
+      "source": "Ars Technica — AI",
+      "sourceHome": "https://arstechnica.com/ai/",
+      "category": "ai",
+      "publishedAt": "2026-12-21T21:08:03+00:00",
+      "excerpt": "A Catholic philosopher offers an alternative to Silicon Valley's moral vision.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
       "id": "c166422815e2e2e4",
-      "title": "OpenAI pauses EIM1 model after AI agents go off-task, plan wedding",
+      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
       "url": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
       "sourceId": "bleeping",
       "source": "BleepingComputer",
@@ -1106,9 +1210,11 @@
       "sourceHome": "https://sec.okta.com/",
       "category": "cloud",
       "publishedAt": "2026-12-21T14:00:00+00:00",
-      "excerpt": ".",
+      "excerpt": "Okta Threat Intelligence is tracking an active threat cluster we identify as O-UNC-103 that is using agentic offensive frameworks (AOFs), including ARTEX, to attack a large number of organizations concentrated in the US semiconductor and media industries. We assess that this…",
       "cves": [],
-      "vendors": [],
+      "vendors": [
+        "Okta"
+      ],
       "topics": [
         "cloud",
         "identity"
@@ -1527,22 +1633,19 @@
       ]
     },
     {
-      "id": "b15faa35a5700c83",
-      "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-      "sourceId": "bleeping",
-      "source": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "category": "security",
-      "publishedAt": "2026-12-21T03:53:54+00:00",
-      "excerpt": "A critical Keycloak authentication bypass vulnerability is reportedly being exploited in attacks, allowing threat actors to take over user accounts, including administrators' accounts, without knowing their passwords or completing multi-factor authentication (MFA). [...]",
+      "id": "f122897a9edfe320",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "sourceId": "openai",
+      "source": "OpenAI News",
+      "sourceHome": "https://openai.com/news/",
+      "category": "ai",
+      "publishedAt": "2026-12-21T00:00:00+00:00",
+      "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
       "cves": [],
       "vendors": [],
       "topics": [
-        "security",
-        "vuln",
-        "endpoint",
-        "identity"
+        "ai"
       ]
     },
     {
@@ -1696,22 +1799,6 @@
       "vendors": [],
       "topics": [
         "cloud"
-      ]
-    },
-    {
-      "id": "49e260032154334d",
-      "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
-      "url": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
-      "sourceId": "darkreading",
-      "source": "Dark Reading",
-      "sourceHome": "https://www.darkreading.com/",
-      "category": "security",
-      "publishedAt": "2026-12-18T20:11:56+00:00",
-      "excerpt": "Recent warnings about cryptographic weaknesses have security leaders accelerating their post-quantum cryptography migration plans, but moving faster without breaking things is hard.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security"
       ]
     },
     {
@@ -2394,43 +2481,6 @@
       ]
     },
     {
-      "id": "a63dbed594525782",
-      "title": "From better models to faster inference with Etched",
-      "url": "https://openai.com/index/faster-inference-with-etched",
-      "sourceId": "openai",
-      "source": "OpenAI News",
-      "sourceHome": "https://openai.com/news/",
-      "category": "ai",
-      "publishedAt": "2026-12-18T00:00:00+00:00",
-      "excerpt": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
-      "cves": [],
-      "vendors": [
-        "Linux",
-        "OpenAI"
-      ],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "dd51a0e47fa31714",
-      "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
-      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "sourceId": "ars-ai",
-      "source": "Ars Technica — AI",
-      "sourceHome": "https://arstechnica.com/ai/",
-      "category": "ai",
-      "publishedAt": "2026-12-17T21:45:45+00:00",
-      "excerpt": "OpenAI canceled plans to unveil the gadget this year.",
-      "cves": [],
-      "vendors": [
-        "OpenAI"
-      ],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
       "id": "33384af9bccd226f",
       "title": "How Project Hyenas found a missing reference in ksmbd",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
@@ -2535,22 +2585,6 @@
       "category": "ai",
       "publishedAt": "2026-12-17T19:24:18+00:00",
       "excerpt": "",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "d7a917ce81f60bba",
-      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-      "sourceId": "ars-ai",
-      "source": "Ars Technica — AI",
-      "sourceHome": "https://arstechnica.com/ai/",
-      "category": "ai",
-      "publishedAt": "2026-12-17T19:18:22+00:00",
-      "excerpt": "With AIbyME, the new monitors can have an area dedicated to a chatbot.",
       "cves": [],
       "vendors": [],
       "topics": [
@@ -3440,6 +3474,22 @@
       ]
     },
     {
+      "id": "9cfea67d0b1b05c2",
+      "title": "Tenable One achieves FedRAMP High “In Process” designation, with final authorization expected in 2027’s first half",
+      "url": "https://www.tenable.com/blog/tenable-one-fedramp-high-in-process",
+      "sourceId": "tenable",
+      "source": "Tenable Blog",
+      "sourceHome": "https://www.tenable.com/blog",
+      "category": "vuln",
+      "publishedAt": "2026-12-16T14:00:00+00:00",
+      "excerpt": "Tenable One’s path towards FedRAMP High authorization hit the important “In Process” milestone, which gives us confidence it will get authorized in the first half of 2027. Here is what it means for your federal agency and how to plan accordingly.Key takeawaysTenable One is…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "vuln"
+      ]
+    },
+    {
       "id": "786ab900d7a8ac2d",
       "title": "Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak",
       "url": "https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak",
@@ -3455,22 +3505,6 @@
         "vuln",
         "endpoint",
         "ai"
-      ]
-    },
-    {
-      "id": "9cfea67d0b1b05c2",
-      "title": "Tenable One achieves FedRAMP High “In Process” designation, with final authorization expected in 2027’s first half",
-      "url": "https://www.tenable.com/blog/tenable-one-fedramp-high-in-process",
-      "sourceId": "tenable",
-      "source": "Tenable Blog",
-      "sourceHome": "https://www.tenable.com/blog",
-      "category": "vuln",
-      "publishedAt": "2026-12-16T14:00:00+00:00",
-      "excerpt": "Tenable One’s path towards FedRAMP High authorization hit the important “In Process” milestone, which gives us confidence it will get authorized in the first half of 2027. Here is what it means for your federal agency and how to plan accordingly.Key takeawaysTenable One is…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "vuln"
       ]
     },
     {
@@ -4088,6 +4122,25 @@
       ]
     },
     {
+      "id": "e1478d506bf9e941",
+      "title": "Introducing Kangal: Open source macOS forensics for incident response and threat hunting",
+      "url": "https://securitylabs.datadoghq.com/articles/introducing-kangal-open-source-macos-forensics/",
+      "sourceId": "datadog-sec",
+      "source": "Datadog Security Labs",
+      "sourceHome": "https://securitylabs.datadoghq.com/",
+      "category": "cloud",
+      "publishedAt": "2026-12-14T00:00:00+00:00",
+      "excerpt": "We're open-sourcing Kangal, a complete macOS forensics collector that gets documented triage evidence to investigators in under a minute.",
+      "cves": [],
+      "vendors": [
+        "Apple"
+      ],
+      "topics": [
+        "cloud",
+        "detection"
+      ]
+    },
+    {
       "id": "680221fc5aed99cc",
       "title": "HashiCorp CI Compromise (HCSEC-2026-64)",
       "url": "https://sec.okta.com/articles/2026/12/hashicorp-ci-compromise-hcsec-2026-64/",
@@ -4105,25 +4158,6 @@
         "cloud",
         "identity",
         "vuln"
-      ]
-    },
-    {
-      "id": "e1478d506bf9e941",
-      "title": "Introducing Kangal: Open source macOS forensics for incident response and threat hunting",
-      "url": "https://securitylabs.datadoghq.com/articles/introducing-kangal-open-source-macos-forensics/",
-      "sourceId": "datadog-sec",
-      "source": "Datadog Security Labs",
-      "sourceHome": "https://securitylabs.datadoghq.com/",
-      "category": "cloud",
-      "publishedAt": "2026-12-14T00:00:00+00:00",
-      "excerpt": "We're open-sourcing Kangal, a complete macOS forensics collector that gets documented triage evidence to investigators in under a minute.",
-      "cves": [],
-      "vendors": [
-        "Apple"
-      ],
-      "topics": [
-        "cloud",
-        "detection"
       ]
     },
     {
@@ -4347,6 +4381,26 @@
       ]
     },
     {
+      "id": "009620d9de40e1f3",
+      "title": "NemesIIS (CVE-2026-142748): Remote code execution in IIS",
+      "url": "https://securitylabs.datadoghq.com/articles/nemesiis-exploitation-and-detection/",
+      "sourceId": "datadog-sec",
+      "source": "Datadog Security Labs",
+      "sourceHome": "https://securitylabs.datadoghq.com/",
+      "category": "cloud",
+      "publishedAt": "2026-12-11T00:00:00+00:00",
+      "excerpt": "We investigated CVE-2026-142748, a RCE vulnerability affecting systems running IIS and ASP.NET, and explain how to detect and remediate it.",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "vendors": [],
+      "topics": [
+        "cloud",
+        "detection",
+        "vuln"
+      ]
+    },
+    {
       "id": "7189b7e323797106",
       "title": "Microsoft IIS Security Vulnerability (CVE-2026-105519)",
       "url": "https://sec.okta.com/articles/2026/12/microsoft-iis-security-vulnerability-cve-2026-105519/",
@@ -4366,26 +4420,6 @@
       "topics": [
         "cloud",
         "identity",
-        "vuln"
-      ]
-    },
-    {
-      "id": "009620d9de40e1f3",
-      "title": "NemesIIS (CVE-2026-142748): Remote code execution in IIS",
-      "url": "https://securitylabs.datadoghq.com/articles/nemesiis-exploitation-and-detection/",
-      "sourceId": "datadog-sec",
-      "source": "Datadog Security Labs",
-      "sourceHome": "https://securitylabs.datadoghq.com/",
-      "category": "cloud",
-      "publishedAt": "2026-12-11T00:00:00+00:00",
-      "excerpt": "We investigated CVE-2026-142748, a RCE vulnerability affecting systems running IIS and ASP.NET, and explain how to detect and remediate it.",
-      "cves": [
-        "CVE-2026-142748"
-      ],
-      "vendors": [],
-      "topics": [
-        "cloud",
-        "detection",
         "vuln"
       ]
     },
@@ -4905,26 +4939,6 @@
       ]
     },
     {
-      "id": "c1b3f2cdd298bc01",
-      "title": "The Risk of Consumer-to-Corporate Re-Sent Emails",
-      "url": "https://unit42.paloaltonetworks.com/resent-email-phishing-bypass/",
-      "sourceId": "unit42",
-      "source": "Palo Alto Unit 42",
-      "sourceHome": "https://unit42.paloaltonetworks.com/",
-      "category": "security",
-      "publishedAt": "2026-12-03T23:00:13+00:00",
-      "excerpt": "Automated rules re-sending personal email to corporate inboxes can allow phishing messages to bypass secure email gateways. The post The Risk of Consumer-to-Corporate Re-Sent Emails appeared first on Unit 42.",
-      "cves": [],
-      "vendors": [
-        "Palo Alto Networks"
-      ],
-      "topics": [
-        "security",
-        "endpoint",
-        "phishing"
-      ]
-    },
-    {
       "id": "6adcda5e5c91f8ad",
       "title": "The Good Chocolate",
       "url": "https://blog.talosintelligence.com/the-good-chocolate/",
@@ -5221,26 +5235,6 @@
         "security",
         "finance",
         "ransomware"
-      ]
-    },
-    {
-      "id": "1dbd05d29995958b",
-      "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-      "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
-      "sourceId": "krebs",
-      "source": "Krebs on Security",
-      "sourceHome": "https://krebsonsecurity.com/",
-      "category": "security",
-      "publishedAt": "2026-11-10T21:55:03+00:00",
-      "excerpt": "Microsoft did another four-digit patch drop today, releasing updates to fix almost 1,100 security vulnerabilities in its Windows operating systems and supported software. This month's Patch Tuesday addresses 63 critical flaws -- including a zero-day in Microsoft Outlook --…",
-      "cves": [],
-      "vendors": [
-        "Microsoft"
-      ],
-      "topics": [
-        "security",
-        "finance",
-        "vuln"
       ]
     },
     {
