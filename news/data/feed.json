@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T19:23:06.795227+00:00",
+  "generatedAt": "2026-12-23T01:26:23.800761+00:00",
   "itemCount": 272,
   "sources": [
     {
@@ -549,6 +549,148 @@
       ]
     },
     {
+      "id": "70bf20647234d9af",
+      "title": "A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127",
+      "url": "https://unit42.paloaltonetworks.com/dnssec-insights-acm-ccs-2026/",
+      "sourceId": "unit42",
+      "source": "Palo Alto Unit 42",
+      "sourceHome": "https://unit42.paloaltonetworks.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T23:00:48+00:00",
+      "excerpt": "Analyzing DNSSEC RFCs together reveals hidden cache flaws that let attackers forge validated DNS answers, prompting fixes across major resolvers. The post A Valid Signature in the Wrong Zone: DNSSEC Insights From ACM CCS 2026, DNS-OARC 47 and IETF 127 appeared first on Unit 42.",
+      "cves": [],
+      "vendors": [
+        "Palo Alto Networks"
+      ],
+      "topics": [
+        "security",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "4763df92d8d54c28",
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "url": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T22:32:06+00:00",
+      "excerpt": "Sompo Japan Insurance said a cybersecurity incident disclosed earlier this month may have exposed up to 27.57 million customer data records. [...]",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "c87650eaa9311b6a",
+      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+      "sourceId": "darkreading",
+      "source": "Dark Reading",
+      "sourceHome": "https://www.darkreading.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T22:27:55+00:00",
+      "excerpt": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "ransomware"
+      ]
+    },
+    {
+      "id": "5a328b0e11e8e741",
+      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T21:25:12+00:00",
+      "excerpt": "Dicker Data, one of the largest technology distributors in Australia, confirmed that hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several tenancies. [...]",
+      "cves": [],
+      "vendors": [
+        "Microsoft"
+      ],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint",
+        "cloud"
+      ]
+    },
+    {
+      "id": "43ade22c67344d4e",
+      "title": "Inside the new architecture behind AWS Continuum for Penetration Testing",
+      "url": "https://aws.amazon.com/blogs/security/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing/",
+      "sourceId": "aws-sec",
+      "source": "AWS Security Blog",
+      "sourceHome": "https://aws.amazon.com/blogs/security/",
+      "category": "cloud",
+      "publishedAt": "2026-12-22T21:01:44+00:00",
+      "excerpt": "AWS Continuum for Penetration Testing helps you find security issues in your application at machine speed by testing it as an attacker would. It signs in with the roles you provide, maps the application, and tests hypotheses about how those roles could cross security…",
+      "cves": [],
+      "vendors": [
+        "Amazon Web Services"
+      ],
+      "topics": [
+        "cloud"
+      ]
+    },
+    {
+      "id": "2f0160d22a9e3244",
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "url": "https://blog.cloudflare.com/autonomous-waf/",
+      "sourceId": "cloudflare-sec",
+      "source": "Cloudflare Security",
+      "sourceHome": "https://blog.cloudflare.com/tag/security/",
+      "category": "cloud",
+      "publishedAt": "2026-12-22T20:50:57+00:00",
+      "excerpt": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "cloud"
+      ]
+    },
+    {
+      "id": "54d176b156d83f06",
+      "title": "MIT community members elected to the National Academy of Inventors for 2026",
+      "url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+      "sourceId": "mit-ai",
+      "source": "MIT News — AI",
+      "sourceHome": "https://news.mit.edu/topic/artificial-intelligence2",
+      "category": "ai",
+      "publishedAt": "2026-12-22T20:15:00+00:00",
+      "excerpt": "Professors Juejun Hu and Dina Katabi, plus 13 additional MIT alumni, are honored for highly impactful inventions.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "3e6ead6a706fa9be",
+      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+      "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+      "sourceId": "darkreading",
+      "source": "Dark Reading",
+      "sourceHome": "https://www.darkreading.com/",
+      "category": "security",
+      "publishedAt": "2026-12-22T19:22:06+00:00",
+      "excerpt": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln"
+      ]
+    },
+    {
       "id": "d1c0b101079cfeb9",
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
@@ -726,6 +868,44 @@
         "security",
         "vuln",
         "endpoint"
+      ]
+    },
+    {
+      "id": "89482b554569b4c8",
+      "title": "CVE-2026-96321 Remote Desktop Display Driver Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-96321",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-22T16:00:00+00:00",
+      "excerpt": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-96321"
+      ],
+      "vendors": [],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
+      "id": "18e6fb1ee75b19bf",
+      "title": "CVE-2026-105537 Mailslot File System Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-105537",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-22T16:00:00+00:00",
+      "excerpt": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-105537"
+      ],
+      "vendors": [],
+      "topics": [
+        "vuln",
+        "azure"
       ]
     },
     {
@@ -999,6 +1179,28 @@
       ]
     },
     {
+      "id": "685701ef231aa63b",
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "sourceId": "cisa",
+      "source": "CISA Advisories",
+      "sourceHome": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+      "category": "vuln",
+      "publishedAt": "2026-12-22T12:00:00+00:00",
+      "excerpt": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2026-138442 ServiceNow AI Platform Unsafe Reflection Vulnerability CVE-2026-145459 Apple iOS and iPadOS SQL Injection Vulnerability These…",
+      "cves": [
+        "CVE-2026-138442",
+        "CVE-2026-145459"
+      ],
+      "vendors": [
+        "Apple"
+      ],
+      "topics": [
+        "vuln",
+        "security"
+      ]
+    },
+    {
       "id": "7f42616daa9aef2c",
       "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
       "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
@@ -1012,6 +1214,24 @@
       "vendors": [],
       "topics": [
         "security",
+        "ai"
+      ]
+    },
+    {
+      "id": "9eadc90ce2950674",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "sourceId": "openai",
+      "source": "OpenAI News",
+      "sourceHome": "https://openai.com/news/",
+      "category": "ai",
+      "publishedAt": "2026-12-22T12:00:00+00:00",
+      "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "cves": [],
+      "vendors": [
+        "OpenAI"
+      ],
+      "topics": [
         "ai"
       ]
     },
@@ -1145,25 +1365,6 @@
       ]
     },
     {
-      "id": "b44b8216b99b9bad",
-      "title": "US charges ShinyHunters members with operating BreachForums hacker forum",
-      "url": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
-      "sourceId": "bleeping",
-      "source": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "category": "security",
-      "publishedAt": "2026-12-22T09:01:11+00:00",
-      "excerpt": "The US Department of Justice announced charges against two French nationals for their involvement in the ShinyHunters extortion group and for operating the BreachForums cybercrime forum. [...]",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln",
-        "endpoint",
-        "ransomware"
-      ]
-    },
-    {
       "id": "ea291fb6783838ba",
       "title": "OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access",
       "url": "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
@@ -1198,27 +1399,6 @@
       ]
     },
     {
-      "id": "2f473b0f42187d66",
-      "title": "Chromium CVE-2026-141782: Use after free in Bluetooth in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141782",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-22T08:28:46+00:00",
-      "excerpt": "Information published.",
-      "cves": [
-        "CVE-2026-141782"
-      ],
-      "vendors": [
-        "Google"
-      ],
-      "topics": [
-        "vuln",
-        "azure"
-      ]
-    },
-    {
       "id": "3f119dcbb1d25f76",
       "title": "Chromium CVE-2026-141774: Use after free in Safebrowsing in Google Chrome",
       "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141774",
@@ -1230,27 +1410,6 @@
       "excerpt": "Information published.",
       "cves": [
         "CVE-2026-141774"
-      ],
-      "vendors": [
-        "Google"
-      ],
-      "topics": [
-        "vuln",
-        "azure"
-      ]
-    },
-    {
-      "id": "ce86119a82f2897c",
-      "title": "Chromium CVE-2026-141766: Use after free in Network in Google Chrome",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-141766",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-22T08:28:32+00:00",
-      "excerpt": "Information published.",
-      "cves": [
-        "CVE-2026-141766"
       ],
       "vendors": [
         "Google"
@@ -1444,14 +1603,14 @@
     },
     {
       "id": "e97358898a615cde",
-      "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+      "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
       "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
       "sourceId": "darkreading",
       "source": "Dark Reading",
       "sourceHome": "https://www.darkreading.com/",
       "category": "security",
       "publishedAt": "2026-12-21T23:18:38+00:00",
-      "excerpt": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+      "excerpt": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
       "cves": [],
       "vendors": [],
       "topics": [
@@ -1474,24 +1633,6 @@
         "security",
         "finance",
         "ransomware"
-      ]
-    },
-    {
-      "id": "edcc8937ad54a87c",
-      "title": "Yazio data breach exposes personal data of 26.5 million users",
-      "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-      "sourceId": "bleeping",
-      "source": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "category": "security",
-      "publishedAt": "2026-12-21T23:00:16+00:00",
-      "excerpt": "Calorie-tracking app Yazio has suffered a data breach in an internal data analytics environment, exposing the personal information of more than 26 million users. [...]",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln",
-        "endpoint"
       ]
     },
     {
@@ -1890,27 +2031,6 @@
       ]
     },
     {
-      "id": "bd2cf1ccb86c69ad",
-      "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
-      "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
-      "sourceId": "azure-blog",
-      "source": "Azure Blog",
-      "sourceHome": "https://azure.microsoft.com/en-us/blog/",
-      "category": "azure",
-      "publishedAt": "2026-12-21T14:00:00+00:00",
-      "excerpt": "OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers. The post GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust appeared first on Microsoft Azure Blog.",
-      "cves": [],
-      "vendors": [
-        "Microsoft",
-        "OpenAI"
-      ],
-      "topics": [
-        "azure",
-        "cloud",
-        "ai"
-      ]
-    },
-    {
       "id": "cf87b50b06c40521",
       "title": "State-aligned ARTEX operator targets chipmakers and newsmakers",
       "url": "https://sec.okta.com/articles/state-aligned-artex-operator-targets-chipmakers-media/",
@@ -1944,6 +2064,27 @@
         "OpenAI"
       ],
       "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "bd2cf1ccb86c69ad",
+      "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+      "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+      "sourceId": "azure-blog",
+      "source": "Azure Blog",
+      "sourceHome": "https://azure.microsoft.com/en-us/blog/",
+      "category": "azure",
+      "publishedAt": "2026-12-21T14:00:00+00:00",
+      "excerpt": "OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers. The post GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust appeared first on Microsoft Azure Blog.",
+      "cves": [],
+      "vendors": [
+        "Microsoft",
+        "OpenAI"
+      ],
+      "topics": [
+        "azure",
+        "cloud",
         "ai"
       ]
     },
@@ -2010,38 +2151,6 @@
       "topics": [
         "security",
         "identity"
-      ]
-    },
-    {
-      "id": "2e51e9f2cf86154e",
-      "title": "Theresa Lanowitz on AI-driven offensive security and cyber resilience",
-      "url": "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
-      "sourceId": "darkreading",
-      "source": "Dark Reading",
-      "sourceHome": "https://www.darkreading.com/",
-      "category": "security",
-      "publishedAt": "2026-12-21T11:14:11+00:00",
-      "excerpt": "Theresa Lanowitz of Omdia explains how AI accelerates vulnerability exploitation, why traditional pen testing falls short and how continuous, outcome-driven security builds true cyber resilience.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "4621c7d9967cfd82",
-      "title": "Rik Turner on AI's double-edged impact on cybersecurity and 2027 risks",
-      "url": "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
-      "sourceId": "darkreading",
-      "source": "Dark Reading",
-      "sourceHome": "https://www.darkreading.com/",
-      "category": "security",
-      "publishedAt": "2026-12-21T11:05:15+00:00",
-      "excerpt": "Rik Turner, Chief Analyst at Omdia, examines AI's dual role as both a cybersecurity force multiplier and threat, plus digital sovereignty and quantum risks CISOs must prepare for in 2027.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security"
       ]
     },
     {
@@ -2112,6 +2221,22 @@
       ]
     },
     {
+      "id": "f122897a9edfe320",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "sourceId": "openai",
+      "source": "OpenAI News",
+      "sourceHome": "https://openai.com/news/",
+      "category": "ai",
+      "publishedAt": "2026-12-21T00:00:00+00:00",
+      "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
       "id": "bc0cc209e070e4bc",
       "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
@@ -2125,22 +2250,6 @@
       "vendors": [
         "OpenAI"
       ],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "f122897a9edfe320",
-      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "sourceId": "openai",
-      "source": "OpenAI News",
-      "sourceHome": "https://openai.com/news/",
-      "category": "ai",
-      "publishedAt": "2026-12-21T00:00:00+00:00",
-      "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
-      "cves": [],
-      "vendors": [],
       "topics": [
         "ai"
       ]
@@ -2566,24 +2675,6 @@
       ]
     },
     {
-      "id": "b418e9e7664912ab",
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "sourceId": "openai",
-      "source": "OpenAI News",
-      "sourceHome": "https://openai.com/news/",
-      "category": "ai",
-      "publishedAt": "2026-12-18T11:30:00+00:00",
-      "excerpt": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "cves": [],
-      "vendors": [
-        "OpenAI"
-      ],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
       "id": "9b1956e65824647f",
       "title": "Concurrency in the Linux IP stack using RSS and IP fragmentation",
       "url": "https://projectzero.google/2026/12/linux-ip-concurrency.html",
@@ -2874,27 +2965,6 @@
       ]
     },
     {
-      "id": "570de26936cf471d",
-      "title": "How AWS and OpenAI created a more secure training environment for frontier models",
-      "url": "https://aws.amazon.com/blogs/security/how-aws-and-openai-created-a-more-secure-training-environment-for-frontier-models/",
-      "sourceId": "aws-sec",
-      "source": "AWS Security Blog",
-      "sourceHome": "https://aws.amazon.com/blogs/security/",
-      "category": "cloud",
-      "publishedAt": "2026-12-17T17:00:02+00:00",
-      "excerpt": "As AI models grow more capable, they get better at finding gaps in the environments built to contain them. OpenAI has described how a model can exploit a software flaw or misconfiguration to bypass security controls, and in one case gained limited access to the live internet…",
-      "cves": [],
-      "vendors": [
-        "Amazon Web Services",
-        "OpenAI"
-      ],
-      "topics": [
-        "cloud",
-        "vuln",
-        "ai"
-      ]
-    },
-    {
       "id": "c9292a3869a63387",
       "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
       "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
@@ -3179,23 +3249,6 @@
         "vuln",
         "security",
         "identity"
-      ]
-    },
-    {
-      "id": "7ce6c602ad8ebe21",
-      "title": "Tozed Kangwei ZLT X300 5G CPE Router",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
-      "sourceId": "cisa",
-      "source": "CISA Advisories",
-      "sourceHome": "https://www.cisa.gov/news-events/cybersecurity-advisories",
-      "category": "vuln",
-      "publishedAt": "2026-12-17T12:00:00+00:00",
-      "excerpt": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router <=V7.0.0.0…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "vuln",
-        "security"
       ]
     },
     {
@@ -4733,23 +4786,6 @@
       ]
     },
     {
-      "id": "b011e6fe3a500219",
-      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
-      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
-      "sourceId": "cloudflare-sec",
-      "source": "Cloudflare Security",
-      "sourceHome": "https://blog.cloudflare.com/tag/security/",
-      "category": "cloud",
-      "publishedAt": "2026-12-09T20:27:24+00:00",
-      "excerpt": "Our open source security-audit skill has a new version. It finds bugs that other open source tools miss, runs on any modern frontier model, and is built from everything we’ve learned finding bugs at scale.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "cloud",
-        "ai"
-      ]
-    },
-    {
       "id": "56077eade8b8dab0",
       "title": "Data centers can produce pollution that is detectable from space, MIT study finds",
       "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208",
@@ -4802,22 +4838,6 @@
       "topics": [
         "security",
         "endpoint"
-      ]
-    },
-    {
-      "id": "96be882c743d4595",
-      "title": "An AI sensor can tell from thin air when someone is taking an antidepressant",
-      "url": "https://news.mit.edu/2026/ai-sensor-can-tell-when-someone-takes-an-antidepressant-1209",
-      "sourceId": "mit-ai",
-      "source": "MIT News — AI",
-      "sourceHome": "https://news.mit.edu/topic/artificial-intelligence2",
-      "category": "ai",
-      "publishedAt": "2026-12-09T16:25:00+00:00",
-      "excerpt": "An AI model from MIT CSAIL detects signs of antidepressant use from breathing during sleep, which could help clinicians spot a lapse in treatment before symptoms return.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
       ]
     },
     {
@@ -4916,26 +4936,6 @@
         "security",
         "vuln",
         "endpoint"
-      ]
-    },
-    {
-      "id": "32411f1cecd07874",
-      "title": "Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference",
-      "url": "https://unit42.paloaltonetworks.com/neurips-conference-ai-security-research/",
-      "sourceId": "unit42",
-      "source": "Palo Alto Unit 42",
-      "sourceHome": "https://unit42.paloaltonetworks.com/",
-      "category": "security",
-      "publishedAt": "2026-12-07T23:00:42+00:00",
-      "excerpt": "Palo Alto Networks brings two original AI security papers to NeurIPS 2026, introducing new ways to test model alignment and safeguard AI evaluators. The post Palo Alto Networks AI Security Research Accepted to the NeurIPS 2026 Main Conference appeared first on Unit 42.",
-      "cves": [],
-      "vendors": [
-        "Palo Alto Networks"
-      ],
-      "topics": [
-        "security",
-        "endpoint",
-        "ai"
       ]
     },
     {
