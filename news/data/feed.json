@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T10:40:48.491259+00:00",
-  "itemCount": 264,
+  "generatedAt": "2026-12-25T18:45:01.024552+00:00",
+  "itemCount": 272,
   "sources": [
     {
       "id": "krebs",
@@ -350,9 +350,9 @@
       "id": "deepmind",
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": false,
-      "count": 0,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 1"
+      "ok": true,
+      "count": 8,
+      "error": null
     },
     {
       "id": "project-zero",
@@ -565,6 +565,148 @@
       ]
     },
     {
+      "id": "97fb4dc606f4733a",
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2026-12-25T18:28:52+00:00",
+      "excerpt": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "0f71f7c3815e0ba4",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2026-12-25T17:19:21+00:00",
+      "excerpt": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts,…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln"
+      ]
+    },
+    {
+      "id": "9242bf25c73ae927",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2026-12-25T15:53:47+00:00",
+      "excerpt": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln"
+      ]
+    },
+    {
+      "id": "fd1808a5756ddc03",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "category": "security",
+      "publishedAt": "2026-12-25T15:21:32+00:00",
+      "excerpt": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+      "cves": [],
+      "vendors": [
+        "Linux"
+      ],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "b1b240f3d286278e",
+      "title": "The Best, the Worst and the Ugliest in Cybersecurity | 2026 Edition",
+      "url": "https://www.sentinelone.com/blog/the-best-the-worst-and-the-ugliest-in-cybersecurity-2026-edition/",
+      "sourceId": "sentinelone",
+      "source": "SentinelOne Blog",
+      "sourceHome": "https://www.sentinelone.com/blog/",
+      "category": "endpoint",
+      "publishedAt": "2026-12-25T14:00:00+00:00",
+      "excerpt": "In advance of the new year, SentinelOne reflects on some of the most formative cyber news stories that happened in 2026.",
+      "cves": [],
+      "vendors": [
+        "SentinelOne"
+      ],
+      "topics": [
+        "endpoint",
+        "detection"
+      ]
+    },
+    {
+      "id": "b1ed3624d5d4e41d",
+      "title": "In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw",
+      "url": "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/",
+      "sourceId": "securityweek",
+      "source": "SecurityWeek",
+      "sourceHome": "https://www.securityweek.com/",
+      "category": "security",
+      "publishedAt": "2026-12-25T12:33:46+00:00",
+      "excerpt": "Other noteworthy stories that might have slipped under the radar: USPS cyber incident, Chinese espionage targets The Intercept, MOTT.ADB botnet targets Android devices. The post In Other News: RSA Quantum Research, Polish Energy Firms Hacked, Unpatched Windows SMB Flaw…",
+      "cves": [],
+      "vendors": [
+        "Microsoft",
+        "Google"
+      ],
+      "topics": [
+        "security",
+        "vuln"
+      ]
+    },
+    {
+      "id": "7bab6e0a62bfeb88",
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2026-12-25T10:01:01+00:00",
+      "excerpt": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "8c4c47a49737cc9f",
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
+      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2026-12-25T09:15:38+00:00",
+      "excerpt": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security"
+      ]
+    },
+    {
       "id": "6f6d671cfd499541",
       "title": "CVE-2026-159651: Frequently asked questions about the anacron supply chain backdoor",
       "url": "https://www.tenable.com/blog/cve-2026-159651-frequently-asked-questions-about-the-anacron-supply-chain-backdoor",
@@ -694,23 +836,6 @@
       ]
     },
     {
-      "id": "a2ef61714ac71b60",
-      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-      "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-24T16:02:30+00:00",
-      "excerpt": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln"
-      ]
-    },
-    {
       "id": "5482c3783b9eb554",
       "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
       "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
@@ -724,39 +849,6 @@
       "vendors": [],
       "topics": [
         "security"
-      ]
-    },
-    {
-      "id": "45ee7fda9cc3e859",
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-24T14:09:37+00:00",
-      "excerpt": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "223611d0a97c581b",
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-      "url": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-24T14:06:20+00:00",
-      "excerpt": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "ai"
       ]
     },
     {
@@ -971,42 +1063,6 @@
       ]
     },
     {
-      "id": "b9b155e4cd823e69",
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-      "url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-24T09:24:19+00:00",
-      "excerpt": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "ai"
-      ]
-    },
-    {
-      "id": "0d718c55ff5f86a7",
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-      "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-24T09:24:16+00:00",
-      "excerpt": "Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via…",
-      "cves": [
-        "CVE-2026-107101"
-      ],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln"
-      ]
-    },
-    {
       "id": "099d8714b06a9ef4",
       "title": "Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026",
       "url": "https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-top-certification-in-all-6-mrg-effitas-tests-of-2026",
@@ -1199,24 +1255,6 @@
       ]
     },
     {
-      "id": "e86090e513b9b0b1",
-      "title": "W3C resets all account passwords after hackers breach its systems",
-      "url": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
-      "sourceId": "bleeping",
-      "source": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "category": "security",
-      "publishedAt": "2026-12-23T18:33:14+00:00",
-      "excerpt": "The World Wide Web Consortium (W3C) disclosed a security breach that exposed account credentials, internal databases, emails, confidential documents, and source code. [...]",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln",
-        "endpoint"
-      ]
-    },
-    {
       "id": "655f83992ba8c03a",
       "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
       "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
@@ -1379,6 +1417,24 @@
       ]
     },
     {
+      "id": "d140bbe5d34789ca",
+      "title": "CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix",
+      "url": "https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/",
+      "sourceId": "infosecmag",
+      "source": "Infosecurity Magazine",
+      "sourceHome": "https://www.infosecurity-magazine.com/",
+      "category": "security",
+      "publishedAt": "2026-12-23T14:00:00+00:00",
+      "excerpt": "Agencies must fix the critical flaw by December 25 and check whether attackers got in first",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "finance",
+        "vuln"
+      ]
+    },
+    {
       "id": "2979e31903178bf8",
       "title": "Oh SnApigee! How a vulnerability chain left customer data exposed in Google Cloud’s API gateway",
       "url": "https://www.tenable.com/blog/oh-snapigee-how-a-vulnerability-chain-left-customer-data-exposed-in-google-clouds-api-gateway",
@@ -1395,24 +1451,6 @@
       "topics": [
         "vuln",
         "cloud"
-      ]
-    },
-    {
-      "id": "d140bbe5d34789ca",
-      "title": "CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix",
-      "url": "https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/",
-      "sourceId": "infosecmag",
-      "source": "Infosecurity Magazine",
-      "sourceHome": "https://www.infosecurity-magazine.com/",
-      "category": "security",
-      "publishedAt": "2026-12-23T14:00:00+00:00",
-      "excerpt": "Agencies must fix the critical flaw by December 25 and check whether attackers got in first",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "finance",
-        "vuln"
       ]
     },
     {
@@ -1542,23 +1580,6 @@
       ]
     },
     {
-      "id": "2cf35c37c59562f4",
-      "title": "CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day",
-      "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/",
-      "sourceId": "securityweek",
-      "source": "SecurityWeek",
-      "sourceHome": "https://www.securityweek.com/",
-      "category": "security",
-      "publishedAt": "2026-12-23T09:22:29+00:00",
-      "excerpt": "The sandbox escape could allow remote, unauthenticated attackers to execute arbitrary code on affected instances. The post CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day appeared first on SecurityWeek.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln"
-      ]
-    },
-    {
       "id": "1ae3f8845ae02562",
       "title": "Duke University and CMU Restrict Online Access After AI Attacks",
       "url": "https://www.infosecurity-magazine.com/news/duke-university-cmu-restrict/",
@@ -1637,6 +1658,23 @@
       ]
     },
     {
+      "id": "848e179f1ef5a0f4",
+      "title": "Shrinking your attack surface for the agentic era",
+      "url": "https://sec.okta.com/articles/2026/12/shrinking-your-attack-surface-for-the-agentic-era/",
+      "sourceId": "okta-sec",
+      "source": "Okta Security",
+      "sourceHome": "https://sec.okta.com/",
+      "category": "cloud",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "excerpt": "Agentic Offensive Frameworks (AOFs) such as ARTEX and Cairn pose a fundamentally different challenge to security teams. Agent swarms provide attackers the ability to act upon the discovery of a stolen secret or a vulnerable component at unprecedented speed and scale.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "cloud",
+        "identity"
+      ]
+    },
+    {
       "id": "fb8bfe445164e848",
       "title": "Animating worlds",
       "url": "https://openai.com/index/animating-worlds",
@@ -1668,23 +1706,6 @@
       ],
       "topics": [
         "ai"
-      ]
-    },
-    {
-      "id": "848e179f1ef5a0f4",
-      "title": "Shrinking your attack surface for the agentic era",
-      "url": "https://sec.okta.com/articles/2026/12/shrinking-your-attack-surface-for-the-agentic-era/",
-      "sourceId": "okta-sec",
-      "source": "Okta Security",
-      "sourceHome": "https://sec.okta.com/",
-      "category": "cloud",
-      "publishedAt": "2026-12-23T00:00:00+00:00",
-      "excerpt": "Agentic Offensive Frameworks (AOFs) such as ARTEX and Cairn pose a fundamentally different challenge to security teams. Agent swarms provide attackers the ability to act upon the discovery of a stolen secret or a vulnerable component at unprecedented speed and scale.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "cloud",
-        "identity"
       ]
     },
     {
@@ -1934,6 +1955,22 @@
       "topics": [
         "security",
         "finance"
+      ]
+    },
+    {
+      "id": "b347c67dc68311f7",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-22T14:02:46+00:00",
+      "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
       ]
     },
     {
@@ -2462,6 +2499,25 @@
       ]
     },
     {
+      "id": "cf87b50b06c40521",
+      "title": "State-aligned ARTEX operator targets chipmakers and newsmakers",
+      "url": "https://sec.okta.com/articles/state-aligned-artex-operator-targets-chipmakers-media/",
+      "sourceId": "okta-sec",
+      "source": "Okta Security",
+      "sourceHome": "https://sec.okta.com/",
+      "category": "cloud",
+      "publishedAt": "2026-12-21T14:00:00+00:00",
+      "excerpt": "Okta Threat Intelligence is tracking an active threat cluster we identify as O-UNC-103 that is using agentic offensive frameworks (AOFs), including ARTEX, to attack a large number of organizations concentrated in the US semiconductor and media industries. We assess that this…",
+      "cves": [],
+      "vendors": [
+        "Okta"
+      ],
+      "topics": [
+        "cloud",
+        "identity"
+      ]
+    },
+    {
       "id": "bd2cf1ccb86c69ad",
       "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
       "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
@@ -2498,25 +2554,6 @@
       ],
       "topics": [
         "ai"
-      ]
-    },
-    {
-      "id": "cf87b50b06c40521",
-      "title": "State-aligned ARTEX operator targets chipmakers and newsmakers",
-      "url": "https://sec.okta.com/articles/state-aligned-artex-operator-targets-chipmakers-media/",
-      "sourceId": "okta-sec",
-      "source": "Okta Security",
-      "sourceHome": "https://sec.okta.com/",
-      "category": "cloud",
-      "publishedAt": "2026-12-21T14:00:00+00:00",
-      "excerpt": "Okta Threat Intelligence is tracking an active threat cluster we identify as O-UNC-103 that is using agentic offensive frameworks (AOFs), including ARTEX, to attack a large number of organizations concentrated in the US semiconductor and media industries. We assess that this…",
-      "cves": [],
-      "vendors": [
-        "Okta"
-      ],
-      "topics": [
-        "cloud",
-        "identity"
       ]
     },
     {
@@ -3639,38 +3676,6 @@
       ]
     },
     {
-      "id": "da0e8753c820d998",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "sourceId": "huggingface",
-      "source": "Hugging Face Blog",
-      "sourceHome": "https://huggingface.co/blog",
-      "category": "ai",
-      "publishedAt": "2026-12-17T00:00:00+00:00",
-      "excerpt": "",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "3705b769468a1ba7",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "sourceId": "huggingface",
-      "source": "Hugging Face Blog",
-      "sourceHome": "https://huggingface.co/blog",
-      "category": "ai",
-      "publishedAt": "2026-12-17T00:00:00+00:00",
-      "excerpt": "",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
       "id": "3673acad9de1fdee",
       "title": "Node.js 26.x Security Update (CVE-2026-143945)",
       "url": "https://sec.okta.com/articles/2026/12/nodejs-26-x-security-update-cve-2026-143945/",
@@ -3733,6 +3738,38 @@
       ]
     },
     {
+      "id": "da0e8753c820d998",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "sourceHome": "https://huggingface.co/blog",
+      "category": "ai",
+      "publishedAt": "2026-12-17T00:00:00+00:00",
+      "excerpt": "",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "3705b769468a1ba7",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "sourceHome": "https://huggingface.co/blog",
+      "category": "ai",
+      "publishedAt": "2026-12-17T00:00:00+00:00",
+      "excerpt": "",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
       "id": "a38283cb5c30a77f",
       "title": "The Future of OAuth Threats",
       "url": "https://unit42.paloaltonetworks.com/future-of-oauth-threats/",
@@ -3771,6 +3808,22 @@
       ]
     },
     {
+      "id": "17236f9fa9deaac6",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-16T20:03:38+00:00",
+      "excerpt": "",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
       "id": "d5dbe6ee5c1d1422",
       "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
       "url": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd",
@@ -3788,6 +3841,22 @@
       ],
       "topics": [
         "vuln"
+      ]
+    },
+    {
+      "id": "c217b2b1defe8c69",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-16T16:00:35+00:00",
+      "excerpt": "",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
       ]
     },
     {
@@ -3885,22 +3954,6 @@
       ]
     },
     {
-      "id": "9cfea67d0b1b05c2",
-      "title": "Tenable One achieves FedRAMP High “In Process” designation, with final authorization expected in 2027’s first half",
-      "url": "https://www.tenable.com/blog/tenable-one-fedramp-high-in-process",
-      "sourceId": "tenable",
-      "source": "Tenable Blog",
-      "sourceHome": "https://www.tenable.com/blog",
-      "category": "vuln",
-      "publishedAt": "2026-12-16T14:00:00+00:00",
-      "excerpt": "Tenable One’s path towards FedRAMP High authorization hit the important “In Process” milestone, which gives us confidence it will get authorized in the first half of 2027. Here is what it means for your federal agency and how to plan accordingly.Key takeawaysTenable One is…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "vuln"
-      ]
-    },
-    {
       "id": "cd1d3ebf23cfe263",
       "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
       "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
@@ -3919,6 +3972,22 @@
       "topics": [
         "cloud",
         "ai"
+      ]
+    },
+    {
+      "id": "9cfea67d0b1b05c2",
+      "title": "Tenable One achieves FedRAMP High “In Process” designation, with final authorization expected in 2027’s first half",
+      "url": "https://www.tenable.com/blog/tenable-one-fedramp-high-in-process",
+      "sourceId": "tenable",
+      "source": "Tenable Blog",
+      "sourceHome": "https://www.tenable.com/blog",
+      "category": "vuln",
+      "publishedAt": "2026-12-16T14:00:00+00:00",
+      "excerpt": "Tenable One’s path towards FedRAMP High authorization hit the important “In Process” milestone, which gives us confidence it will get authorized in the first half of 2027. Here is what it means for your federal agency and how to plan accordingly.Key takeawaysTenable One is…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "vuln"
       ]
     },
     {
@@ -4086,6 +4155,22 @@
       ]
     },
     {
+      "id": "3c39c195b21f8d29",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-15T18:01:30+00:00",
+      "excerpt": "",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
       "id": "9dd94d81d7b3a64a",
       "title": "A more helpful creative agent in Google Flow",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
@@ -4095,6 +4180,22 @@
       "category": "ai",
       "publishedAt": "2026-12-15T18:00:00+00:00",
       "excerpt": "a video showing the flow launch film",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "ed717960e7412fe9",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-15T17:53:30+00:00",
+      "excerpt": "",
       "cves": [],
       "vendors": [],
       "topics": [
@@ -4150,6 +4251,22 @@
       "vendors": [],
       "topics": [
         "security"
+      ]
+    },
+    {
+      "id": "f1776a04b221f7d6",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-15T09:55:26+00:00",
+      "excerpt": "",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
       ]
     },
     {
@@ -4429,6 +4546,22 @@
       ]
     },
     {
+      "id": "d1b59b7c84f81dac",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-11T14:59:34+00:00",
+      "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
       "id": "b07f85f929de6d00",
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
       "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
@@ -4546,6 +4679,22 @@
         "security",
         "vuln",
         "endpoint"
+      ]
+    },
+    {
+      "id": "f7bde98e056c0bd8",
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-10T17:06:40+00:00",
+      "excerpt": "",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
       ]
     },
     {
@@ -4813,23 +4962,6 @@
         "cloud",
         "detection",
         "azure"
-      ]
-    },
-    {
-      "id": "3a2150876a78f644",
-      "title": "The Good, the Bad and the Ugly in Cybersecurity - Week 49 (2026)",
-      "url": "https://www.sentinelone.com/blog/the-good-the-bad-and-the-ugly-in-cybersecurity-week-49-8/",
-      "sourceId": "sentinelone",
-      "source": "SentinelOne Blog",
-      "sourceHome": "https://www.sentinelone.com/blog/",
-      "category": "endpoint",
-      "publishedAt": "2026-12-04T18:30:09+00:00",
-      "excerpt": "FBI launches Countershift against AI-speed attacks, agentic attack frameworks hit federal agencies, and NSA urges immediate post-quantum migration.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "endpoint",
-        "detection"
       ]
     },
     {
