@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-24T18:49:16.925954+00:00",
-  "itemCount": 264,
+  "generatedAt": "2026-12-25T01:22:50.484147+00:00",
+  "itemCount": 272,
   "sources": [
     {
       "id": "krebs",
@@ -350,9 +350,9 @@
       "id": "deepmind",
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": false,
-      "count": 0,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 1"
+      "ok": true,
+      "count": 8,
+      "error": null
     },
     {
       "id": "project-zero",
@@ -565,6 +565,24 @@
       ]
     },
     {
+      "id": "6eb3d38d5617859b",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "category": "security",
+      "publishedAt": "2026-12-24T20:35:45+00:00",
+      "excerpt": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint"
+      ]
+    },
+    {
       "id": "a16bbde6b300847c",
       "title": "MIT at COP31: Progress beyond the negotiating table",
       "url": "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
@@ -582,18 +600,19 @@
     },
     {
       "id": "a2ef61714ac71b60",
-      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "sourceId": "thn",
       "source": "The Hacker News",
       "sourceHome": "https://thehackernews.com/",
       "category": "security",
       "publishedAt": "2026-12-24T16:02:30+00:00",
-      "excerpt": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step…",
+      "excerpt": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-step attacks. The software company…",
       "cves": [],
       "vendors": [],
       "topics": [
-        "security"
+        "security",
+        "vuln"
       ]
     },
     {
@@ -1167,25 +1186,6 @@
       "vendors": [],
       "topics": [
         "ai"
-      ]
-    },
-    {
-      "id": "f87fb0014eac7780",
-      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-      "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-      "sourceId": "bleeping",
-      "source": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "category": "security",
-      "publishedAt": "2026-12-23T17:40:49+00:00",
-      "excerpt": "Hackers compromised third-party scripts used by companies including DigiCert and Barnes & Noble, planting malicious code that stole payment card data from DigiCert's checkout page. [...]",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln",
-        "endpoint",
-        "finance"
       ]
     },
     {
@@ -1893,6 +1893,22 @@
       ]
     },
     {
+      "id": "b347c67dc68311f7",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-22T14:02:46+00:00",
+      "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
       "id": "ca1aae6e82b2ca2e",
       "title": "Coinbase customers’ stolen ID details could fuel identity fraud",
       "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
@@ -2437,6 +2453,24 @@
       ]
     },
     {
+      "id": "86e984a97a2b7701",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "sourceId": "openai",
+      "source": "OpenAI News",
+      "sourceHome": "https://openai.com/news/",
+      "category": "ai",
+      "publishedAt": "2026-12-21T14:00:00+00:00",
+      "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "cves": [],
+      "vendors": [
+        "OpenAI"
+      ],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
       "id": "bd2cf1ccb86c69ad",
       "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
       "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
@@ -2454,24 +2488,6 @@
       "topics": [
         "azure",
         "cloud",
-        "ai"
-      ]
-    },
-    {
-      "id": "86e984a97a2b7701",
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "sourceId": "openai",
-      "source": "OpenAI News",
-      "sourceHome": "https://openai.com/news/",
-      "category": "ai",
-      "publishedAt": "2026-12-21T14:00:00+00:00",
-      "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "cves": [],
-      "vendors": [
-        "OpenAI"
-      ],
-      "topics": [
         "ai"
       ]
     },
@@ -3727,6 +3743,22 @@
       ]
     },
     {
+      "id": "17236f9fa9deaac6",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-16T20:03:38+00:00",
+      "excerpt": "",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
       "id": "d5dbe6ee5c1d1422",
       "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
       "url": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd",
@@ -3744,6 +3776,22 @@
       ],
       "topics": [
         "vuln"
+      ]
+    },
+    {
+      "id": "c217b2b1defe8c69",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-16T16:00:35+00:00",
+      "excerpt": "",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
       ]
     },
     {
@@ -4076,6 +4124,22 @@
       ]
     },
     {
+      "id": "3c39c195b21f8d29",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-15T18:01:30+00:00",
+      "excerpt": "",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
       "id": "9dd94d81d7b3a64a",
       "title": "A more helpful creative agent in Google Flow",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
@@ -4085,6 +4149,22 @@
       "category": "ai",
       "publishedAt": "2026-12-15T18:00:00+00:00",
       "excerpt": "a video showing the flow launch film",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "ed717960e7412fe9",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-15T17:53:30+00:00",
+      "excerpt": "",
       "cves": [],
       "vendors": [],
       "topics": [
@@ -4140,6 +4220,22 @@
       "vendors": [],
       "topics": [
         "security"
+      ]
+    },
+    {
+      "id": "f1776a04b221f7d6",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-15T09:55:26+00:00",
+      "excerpt": "",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
       ]
     },
     {
@@ -4419,6 +4515,22 @@
       ]
     },
     {
+      "id": "d1b59b7c84f81dac",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-11T14:59:34+00:00",
+      "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
       "id": "b07f85f929de6d00",
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
       "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
@@ -4536,6 +4648,22 @@
         "security",
         "vuln",
         "endpoint"
+      ]
+    },
+    {
+      "id": "f7bde98e056c0bd8",
+      "title": "Accurate, robust transcription for real-world audio",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-10T17:06:40+00:00",
+      "excerpt": "",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
       ]
     },
     {
