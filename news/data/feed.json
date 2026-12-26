@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T10:08:25.722971+00:00",
+  "generatedAt": "2026-12-26T17:42:26.549703+00:00",
   "itemCount": 272,
   "sources": [
     {
@@ -565,6 +565,62 @@
       ]
     },
     {
+      "id": "30db0b3a0b487765",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "category": "security",
+      "publishedAt": "2026-12-26T16:49:38+00:00",
+      "excerpt": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "57c74ced46cd5b14",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "category": "security",
+      "publishedAt": "2026-12-26T15:32:34+00:00",
+      "excerpt": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "928842ca3868b260",
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "category": "security",
+      "publishedAt": "2026-12-26T14:31:40+00:00",
+      "excerpt": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+      "cves": [],
+      "vendors": [
+        "Linux"
+      ],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint"
+      ]
+    },
+    {
       "id": "1c16d3c266bbfbff",
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
       "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
@@ -1051,24 +1107,6 @@
       ]
     },
     {
-      "id": "3c97ca687e9478e2",
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "sourceId": "bleeping",
-      "source": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "category": "security",
-      "publishedAt": "2026-12-24T09:49:51+00:00",
-      "excerpt": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln",
-        "endpoint"
-      ]
-    },
-    {
       "id": "099d8714b06a9ef4",
       "title": "Malwarebytes earns top certification in all 6 MRG Effitas tests of 2026",
       "url": "https://www.malwarebytes.com/blog/product/2026/12/malwarebytes-earns-top-certification-in-all-6-mrg-effitas-tests-of-2026",
@@ -1190,42 +1228,6 @@
         "azure",
         "endpoint",
         "cloud"
-      ]
-    },
-    {
-      "id": "d34d12f756e9f3da",
-      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
-      "url": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
-      "sourceId": "bleeping",
-      "source": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "category": "security",
-      "publishedAt": "2026-12-23T20:56:29+00:00",
-      "excerpt": "Casio confirmed that a data breach at its third-party service provider Yotpo exposed information belonging to its customers. [...]",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln",
-        "endpoint"
-      ]
-    },
-    {
-      "id": "b0dd84680650c829",
-      "title": "Australian agencies pause online services over holidays to thwart hackers",
-      "url": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "sourceId": "bleeping",
-      "source": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "category": "security",
-      "publishedAt": "2026-12-23T20:19:22+00:00",
-      "excerpt": "Several Australian federal agencies are taking some online services offline over the Christmas and New Year holidays as a cybersecurity precaution. [...]",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln",
-        "endpoint"
       ]
     },
     {
@@ -1423,24 +1425,6 @@
       ]
     },
     {
-      "id": "d140bbe5d34789ca",
-      "title": "CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix",
-      "url": "https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/",
-      "sourceId": "infosecmag",
-      "source": "Infosecurity Magazine",
-      "sourceHome": "https://www.infosecurity-magazine.com/",
-      "category": "security",
-      "publishedAt": "2026-12-23T14:00:00+00:00",
-      "excerpt": "Agencies must fix the critical flaw by December 25 and check whether attackers got in first",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "finance",
-        "vuln"
-      ]
-    },
-    {
       "id": "2979e31903178bf8",
       "title": "Oh SnApigee! How a vulnerability chain left customer data exposed in Google Cloud’s API gateway",
       "url": "https://www.tenable.com/blog/oh-snapigee-how-a-vulnerability-chain-left-customer-data-exposed-in-google-clouds-api-gateway",
@@ -1457,6 +1441,24 @@
       "topics": [
         "vuln",
         "cloud"
+      ]
+    },
+    {
+      "id": "d140bbe5d34789ca",
+      "title": "CISA Sets Christmas Day Deadline For ServiceNow Zero-Day Fix",
+      "url": "https://www.infosecurity-magazine.com/news/cisa-christmas-deadline-servicenow/",
+      "sourceId": "infosecmag",
+      "source": "Infosecurity Magazine",
+      "sourceHome": "https://www.infosecurity-magazine.com/",
+      "category": "security",
+      "publishedAt": "2026-12-23T14:00:00+00:00",
+      "excerpt": "Agencies must fix the critical flaw by December 25 and check whether attackers got in first",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "finance",
+        "vuln"
       ]
     },
     {
@@ -2524,6 +2526,24 @@
       ]
     },
     {
+      "id": "86e984a97a2b7701",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "sourceId": "openai",
+      "source": "OpenAI News",
+      "sourceHome": "https://openai.com/news/",
+      "category": "ai",
+      "publishedAt": "2026-12-21T14:00:00+00:00",
+      "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "cves": [],
+      "vendors": [
+        "OpenAI"
+      ],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
       "id": "bd2cf1ccb86c69ad",
       "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
       "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
@@ -2541,24 +2561,6 @@
       "topics": [
         "azure",
         "cloud",
-        "ai"
-      ]
-    },
-    {
-      "id": "86e984a97a2b7701",
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "sourceId": "openai",
-      "source": "OpenAI News",
-      "sourceHome": "https://openai.com/news/",
-      "category": "ai",
-      "publishedAt": "2026-12-21T14:00:00+00:00",
-      "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "cves": [],
-      "vendors": [
-        "OpenAI"
-      ],
-      "topics": [
         "ai"
       ]
     },
@@ -3942,6 +3944,22 @@
       ]
     },
     {
+      "id": "9cfea67d0b1b05c2",
+      "title": "Tenable One achieves FedRAMP High “In Process” designation, with final authorization expected in 2027’s first half",
+      "url": "https://www.tenable.com/blog/tenable-one-fedramp-high-in-process",
+      "sourceId": "tenable",
+      "source": "Tenable Blog",
+      "sourceHome": "https://www.tenable.com/blog",
+      "category": "vuln",
+      "publishedAt": "2026-12-16T14:00:00+00:00",
+      "excerpt": "Tenable One’s path towards FedRAMP High authorization hit the important “In Process” milestone, which gives us confidence it will get authorized in the first half of 2027. Here is what it means for your federal agency and how to plan accordingly.Key takeawaysTenable One is…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "vuln"
+      ]
+    },
+    {
       "id": "786ab900d7a8ac2d",
       "title": "Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak",
       "url": "https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak",
@@ -3957,22 +3975,6 @@
         "vuln",
         "endpoint",
         "ai"
-      ]
-    },
-    {
-      "id": "9cfea67d0b1b05c2",
-      "title": "Tenable One achieves FedRAMP High “In Process” designation, with final authorization expected in 2027’s first half",
-      "url": "https://www.tenable.com/blog/tenable-one-fedramp-high-in-process",
-      "sourceId": "tenable",
-      "source": "Tenable Blog",
-      "sourceHome": "https://www.tenable.com/blog",
-      "category": "vuln",
-      "publishedAt": "2026-12-16T14:00:00+00:00",
-      "excerpt": "Tenable One’s path towards FedRAMP High authorization hit the important “In Process” milestone, which gives us confidence it will get authorized in the first half of 2027. Here is what it means for your federal agency and how to plan accordingly.Key takeawaysTenable One is…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "vuln"
       ]
     },
     {
