@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T01:13:57.683078+00:00",
-  "itemCount": 264,
+  "generatedAt": "2026-12-28T11:39:48.857402+00:00",
+  "itemCount": 272,
   "sources": [
     {
       "id": "krebs",
@@ -350,9 +350,9 @@
       "id": "deepmind",
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": false,
-      "count": 0,
-      "error": "ParseError: not well-formed (invalid token): line 1, column 1"
+      "ok": true,
+      "count": 8,
+      "error": null
     },
     {
       "id": "project-zero",
@@ -565,6 +565,192 @@
       ]
     },
     {
+      "id": "9b7ba93f1ff9a184",
+      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
+      "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
+      "sourceId": "securityweek",
+      "source": "SecurityWeek",
+      "sourceHome": "https://www.securityweek.com/",
+      "category": "security",
+      "publishedAt": "2026-12-28T09:57:23+00:00",
+      "excerpt": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln"
+      ]
+    },
+    {
+      "id": "a0411f8d5b850892",
+      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
+      "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
+      "sourceId": "securityweek",
+      "source": "SecurityWeek",
+      "sourceHome": "https://www.securityweek.com/",
+      "category": "security",
+      "publishedAt": "2026-12-28T09:04:53+00:00",
+      "excerpt": "The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company’s US government cloud. The post Blackboard Breach Triggers Global Learning Platform Outage appeared first on SecurityWeek.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln",
+        "cloud"
+      ]
+    },
+    {
+      "id": "f3b900534e6d698a",
+      "title": "A week in security (December 21 – December 27)",
+      "url": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-21-december-27-2",
+      "sourceId": "malwarebytes",
+      "source": "Malwarebytes Labs",
+      "sourceHome": "https://www.malwarebytes.com/blog/",
+      "category": "endpoint",
+      "publishedAt": "2026-12-28T08:01:00+00:00",
+      "excerpt": "Last week on Malwarebytes Labs: Stay safe!",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "endpoint"
+      ]
+    },
+    {
+      "id": "c61136ae91d0593f",
+      "title": "Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns",
+      "url": "https://www.securityweek.com/dutch-court-bans-sales-of-meta-glasses-in-the-netherlands-over-privacy-concerns/",
+      "sourceId": "securityweek",
+      "source": "SecurityWeek",
+      "sourceHome": "https://www.securityweek.com/",
+      "category": "security",
+      "publishedAt": "2026-12-28T07:50:08+00:00",
+      "excerpt": "The court said the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches. The post Dutch Court Bans Sales of Meta Glasses in the Netherlands Over Privacy Concerns appeared first on SecurityWeek.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln"
+      ]
+    },
+    {
+      "id": "6b1655362bdb651f",
+      "title": "PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks",
+      "url": "https://www.securityweek.com/papercut-ng-mf-zero-days-exploited-in-ai-assisted-attacks/",
+      "sourceId": "securityweek",
+      "source": "SecurityWeek",
+      "sourceHome": "https://www.securityweek.com/",
+      "category": "security",
+      "publishedAt": "2026-12-28T07:27:09+00:00",
+      "excerpt": "PaperCut recommends disconnecting servers from the internet until patches are released on December 28. The post PaperCut NG/MF Zero-Days Exploited in AI-Assisted Attacks appeared first on SecurityWeek.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln"
+      ]
+    },
+    {
+      "id": "467a85b0e46fb13d",
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+      "url": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2026-12-28T05:46:55+00:00",
+      "excerpt": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory,…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln"
+      ]
+    },
+    {
+      "id": "92e032d003c4090b",
+      "title": "Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026",
+      "url": "https://www.securityweek.com/canadian-telecom-giant-rogers-discloses-second-data-breach-of-2026/",
+      "sourceId": "securityweek",
+      "source": "SecurityWeek",
+      "sourceHome": "https://www.securityweek.com/",
+      "category": "security",
+      "publishedAt": "2026-12-28T05:41:08+00:00",
+      "excerpt": "Hackers gained access to an internal Rogers system that stores data on some internet and TV customers in three Canadian provinces. The post Canadian Telecom Giant Rogers Discloses Second Data Breach of 2026 appeared first on SecurityWeek.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln"
+      ]
+    },
+    {
+      "id": "ce1cce571f91d6a8",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+      "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2026-12-28T04:34:56+00:00",
+      "excerpt": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "cloud"
+      ]
+    },
+    {
+      "id": "80dbcb5d7750dd2d",
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+      "url": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2026-12-28T04:16:20+00:00",
+      "excerpt": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln"
+      ]
+    },
+    {
+      "id": "ff0acdf64f245aea",
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+      "url": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2026-12-28T03:49:24+00:00",
+      "excerpt": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln"
+      ]
+    },
+    {
+      "id": "83d1588e6e8442f7",
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+      "url": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2026-12-28T03:04:29+00:00",
+      "excerpt": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security"
+      ]
+    },
+    {
       "id": "ab5fad895c05131f",
       "title": "Vodafone data breach exposes banking details of some UK customers",
       "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
@@ -599,6 +785,22 @@
         "security",
         "vuln",
         "endpoint"
+      ]
+    },
+    {
+      "id": "b34fbef1a343f87f",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-27T14:50:31+00:00",
+      "excerpt": "",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
       ]
     },
     {
@@ -722,56 +924,6 @@
       ]
     },
     {
-      "id": "97fb4dc606f4733a",
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
-      "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-25T18:28:52+00:00",
-      "excerpt": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "0f71f7c3815e0ba4",
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
-      "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-25T17:19:21+00:00",
-      "excerpt": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts,…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln"
-      ]
-    },
-    {
-      "id": "9242bf25c73ae927",
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
-      "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-25T15:53:47+00:00",
-      "excerpt": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln"
-      ]
-    },
-    {
       "id": "fd1808a5756ddc03",
       "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
       "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
@@ -828,39 +980,6 @@
       "topics": [
         "security",
         "vuln"
-      ]
-    },
-    {
-      "id": "7bab6e0a62bfeb88",
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
-      "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-25T10:01:01+00:00",
-      "excerpt": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "endpoint"
-      ]
-    },
-    {
-      "id": "8c4c47a49737cc9f",
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
-      "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-25T09:15:38+00:00",
-      "excerpt": "An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal, is one of three…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security"
       ]
     },
     {
@@ -1020,24 +1139,6 @@
       ]
     },
     {
-      "id": "ce34c7ba73b5dfd2",
-      "title": "ScyllaDB Cloud Breach Exposes Customer Data and Source Code",
-      "url": "https://www.securityweek.com/scylladb-cloud-breach-exposes-customer-data-and-source-code/",
-      "sourceId": "securityweek",
-      "source": "SecurityWeek",
-      "sourceHome": "https://www.securityweek.com/",
-      "category": "security",
-      "publishedAt": "2026-12-24T12:19:04+00:00",
-      "excerpt": "A threat actor exploited a zero-day vulnerability and gained access to ScyllaDB’s development, CI/CD, and production environments. The post ScyllaDB Cloud Breach Exposes Customer Data and Source Code appeared first on SecurityWeek.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln",
-        "cloud"
-      ]
-    },
-    {
       "id": "015b57ccccc5dc0a",
       "title": "Anthropic’s 222 Cryptography Research Results",
       "url": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
@@ -1138,42 +1239,6 @@
       "topics": [
         "security",
         "finance"
-      ]
-    },
-    {
-      "id": "ede197305c5ec41b",
-      "title": "Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal",
-      "url": "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
-      "sourceId": "securityweek",
-      "source": "SecurityWeek",
-      "sourceHome": "https://www.securityweek.com/",
-      "category": "security",
-      "publishedAt": "2026-12-24T08:59:53+00:00",
-      "excerpt": "The acquisition will bring Terra’s AI-powered penetration testing and red teaming capabilities to the Cortex platform. The post Palo Alto Networks to Acquire Terra Security in Reported $500 Million Deal appeared first on SecurityWeek.",
-      "cves": [],
-      "vendors": [
-        "Palo Alto Networks"
-      ],
-      "topics": [
-        "security",
-        "vuln"
-      ]
-    },
-    {
-      "id": "fe22ce8c51eaa27a",
-      "title": "Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner",
-      "url": "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
-      "sourceId": "securityweek",
-      "source": "SecurityWeek",
-      "sourceHome": "https://www.securityweek.com/",
-      "category": "security",
-      "publishedAt": "2026-12-24T06:29:15+00:00",
-      "excerpt": "Open source maintainers have patched roughly a quarter of the 85,000-plus reports sent by Anthropic’s OSS Scanner since October. The post Open Source Projects Fix 21,000 Issues Reported by Anthropic’s AI Scanner appeared first on SecurityWeek.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln"
       ]
     },
     {
@@ -1461,23 +1526,6 @@
       ]
     },
     {
-      "id": "593d1e4eea409ef9",
-      "title": "AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe",
-      "url": "https://www.securityweek.com/ai-assisted-campaign-targets-aerospace-and-defense-firms-in-us-europe/",
-      "sourceId": "securityweek",
-      "source": "SecurityWeek",
-      "sourceHome": "https://www.securityweek.com/",
-      "category": "security",
-      "publishedAt": "2026-12-23T13:49:52+00:00",
-      "excerpt": "The attackers targeted more than 130 organizations, including component suppliers, weapons manufacturers, and policy institutions. The post AI-Assisted Campaign Targets Aerospace and Defense Firms in US, Europe appeared first on SecurityWeek.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln"
-      ]
-    },
-    {
       "id": "6f7e006e4337a433",
       "title": "Santa’s Second List: Which AI Agents Are Naughty or Nice?",
       "url": "https://www.wiz.io/blog/naughty-nice-list-ai-agents",
@@ -1548,23 +1596,6 @@
       "topics": [
         "vuln",
         "security"
-      ]
-    },
-    {
-      "id": "29463a9140647892",
-      "title": "Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk",
-      "url": "https://www.securityweek.com/vendor-breach-puts-up-to-27-57-million-sompo-records-at-risk/",
-      "sourceId": "securityweek",
-      "source": "SecurityWeek",
-      "sourceHome": "https://www.securityweek.com/",
-      "category": "security",
-      "publishedAt": "2026-12-23T11:49:58+00:00",
-      "excerpt": "Hackers breached i-entry, a customer survey system operated by third-party service provider Scala Communications. The post Vendor Breach Puts Up to 27.57 Million Sompo Records at Risk appeared first on SecurityWeek.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln"
       ]
     },
     {
@@ -1962,6 +1993,22 @@
       "topics": [
         "security",
         "finance"
+      ]
+    },
+    {
+      "id": "b347c67dc68311f7",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-22T14:02:46+00:00",
+      "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
       ]
     },
     {
@@ -2364,24 +2411,6 @@
       ]
     },
     {
-      "id": "873daaf226359862",
-      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
-      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
-      "sourceId": "gcp-blog",
-      "source": "Google Cloud Blog",
-      "sourceHome": "https://cloud.google.com/blog/",
-      "category": "cloud",
-      "publishedAt": "2026-12-21T17:00:00+00:00",
-      "excerpt": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog.…",
-      "cves": [],
-      "vendors": [
-        "Google"
-      ],
-      "topics": [
-        "cloud"
-      ]
-    },
-    {
       "id": "19090c886fb36a42",
       "title": "What’s new in AI infrastructure and orchestration in December",
       "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
@@ -2391,6 +2420,24 @@
       "category": "cloud",
       "publishedAt": "2026-12-21T17:00:00+00:00",
       "excerpt": "In the final weeks of the year, the pace of Google Cloud’s AI infrastructure and orchestration news didn’t slow down one bit. Whether it was launching a million reinforcement learning sandboxes in under 28 seconds, scaling GKE clusters to 5,000 nodes on demand, or tightening…",
+      "cves": [],
+      "vendors": [
+        "Google"
+      ],
+      "topics": [
+        "cloud"
+      ]
+    },
+    {
+      "id": "873daaf226359862",
+      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+      "sourceId": "gcp-blog",
+      "source": "Google Cloud Blog",
+      "sourceHome": "https://cloud.google.com/blog/",
+      "category": "cloud",
+      "publishedAt": "2026-12-21T17:00:00+00:00",
+      "excerpt": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog.…",
       "cves": [],
       "vendors": [
         "Google"
@@ -2490,6 +2537,27 @@
       ]
     },
     {
+      "id": "bd2cf1ccb86c69ad",
+      "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+      "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+      "sourceId": "azure-blog",
+      "source": "Azure Blog",
+      "sourceHome": "https://azure.microsoft.com/en-us/blog/",
+      "category": "azure",
+      "publishedAt": "2026-12-21T14:00:00+00:00",
+      "excerpt": "OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers. The post GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust appeared first on Microsoft Azure Blog.",
+      "cves": [],
+      "vendors": [
+        "Microsoft",
+        "OpenAI"
+      ],
+      "topics": [
+        "azure",
+        "cloud",
+        "ai"
+      ]
+    },
+    {
       "id": "cf87b50b06c40521",
       "title": "State-aligned ARTEX operator targets chipmakers and newsmakers",
       "url": "https://sec.okta.com/articles/state-aligned-artex-operator-targets-chipmakers-media/",
@@ -2527,27 +2595,6 @@
       ]
     },
     {
-      "id": "bd2cf1ccb86c69ad",
-      "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
-      "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
-      "sourceId": "azure-blog",
-      "source": "Azure Blog",
-      "sourceHome": "https://azure.microsoft.com/en-us/blog/",
-      "category": "azure",
-      "publishedAt": "2026-12-21T14:00:00+00:00",
-      "excerpt": "OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers. The post GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust appeared first on Microsoft Azure Blog.",
-      "cves": [],
-      "vendors": [
-        "Microsoft",
-        "OpenAI"
-      ],
-      "topics": [
-        "azure",
-        "cloud",
-        "ai"
-      ]
-    },
-    {
       "id": "1e7460af339aedf4",
       "title": "Meta Spies on Muse Conversations",
       "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
@@ -2577,22 +2624,6 @@
       "vendors": [],
       "topics": [
         "ai"
-      ]
-    },
-    {
-      "id": "a57e10d88aedc825",
-      "title": "Quest Diagnostics breach: 2.45 million patients notified",
-      "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/quest-diagnostics-reveals-scale-of-breach-as-2-45-million-patients-are-notified",
-      "sourceId": "malwarebytes",
-      "source": "Malwarebytes Labs",
-      "sourceHome": "https://www.malwarebytes.com/blog/",
-      "category": "endpoint",
-      "publishedAt": "2026-12-21T11:59:00+00:00",
-      "excerpt": "Exposed patient data may include lab results, Social Security numbers, and health insurance details.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "endpoint"
       ]
     },
     {
@@ -2827,19 +2858,17 @@
       ]
     },
     {
-      "id": "eb9b6a410b23ebed",
-      "title": "What’s new with Google Cloud",
-      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "id": "455524ed6e6311ce",
+      "title": "88+ top gen AI how-to guides for enterprise",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
       "sourceId": "gcp-blog",
       "source": "Google Cloud Blog",
       "sourceHome": "https://cloud.google.com/blog/",
       "category": "cloud",
       "publishedAt": "2026-12-18T17:00:00+00:00",
-      "excerpt": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip: Not sure where to find what you’re looking for on the Google Cloud blog? Start…",
+      "excerpt": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+…",
       "cves": [],
-      "vendors": [
-        "Google"
-      ],
+      "vendors": [],
       "topics": [
         "cloud"
       ]
@@ -3259,6 +3288,25 @@
       ]
     },
     {
+      "id": "c9292a3869a63387",
+      "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+      "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+      "sourceId": "azure-blog",
+      "source": "Azure Blog",
+      "sourceHome": "https://azure.microsoft.com/en-us/blog/",
+      "category": "azure",
+      "publishedAt": "2026-12-17T17:00:00+00:00",
+      "excerpt": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design. The post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azure Blog.",
+      "cves": [],
+      "vendors": [
+        "Microsoft"
+      ],
+      "topics": [
+        "azure",
+        "cloud"
+      ]
+    },
+    {
       "id": "8ca7e6a2c9c2b075",
       "title": "Introducing EmbeddingGemma for Biomedicine",
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
@@ -3290,25 +3338,6 @@
       ],
       "topics": [
         "ai"
-      ]
-    },
-    {
-      "id": "c9292a3869a63387",
-      "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
-      "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
-      "sourceId": "azure-blog",
-      "source": "Azure Blog",
-      "sourceHome": "https://azure.microsoft.com/en-us/blog/",
-      "category": "azure",
-      "publishedAt": "2026-12-17T17:00:00+00:00",
-      "excerpt": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design. The post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azure Blog.",
-      "cves": [],
-      "vendors": [
-        "Microsoft"
-      ],
-      "topics": [
-        "azure",
-        "cloud"
       ]
     },
     {
@@ -3799,6 +3828,22 @@
       ]
     },
     {
+      "id": "17236f9fa9deaac6",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-16T20:03:38+00:00",
+      "excerpt": "",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
       "id": "d5dbe6ee5c1d1422",
       "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
       "url": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd",
@@ -3816,6 +3861,22 @@
       ],
       "topics": [
         "vuln"
+      ]
+    },
+    {
+      "id": "c217b2b1defe8c69",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-16T16:00:35+00:00",
+      "excerpt": "",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
       ]
     },
     {
@@ -4114,6 +4175,22 @@
       ]
     },
     {
+      "id": "3c39c195b21f8d29",
+      "title": "Lyria 4: Evolving music generation into co-production",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-15T18:01:30+00:00",
+      "excerpt": "",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
       "id": "9dd94d81d7b3a64a",
       "title": "A more helpful creative agent in Google Flow",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
@@ -4123,6 +4200,22 @@
       "category": "ai",
       "publishedAt": "2026-12-15T18:00:00+00:00",
       "excerpt": "a video showing the flow launch film",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "ed717960e7412fe9",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-15T17:53:30+00:00",
+      "excerpt": "",
       "cves": [],
       "vendors": [],
       "topics": [
@@ -4162,6 +4255,22 @@
       "topics": [
         "security",
         "endpoint"
+      ]
+    },
+    {
+      "id": "f1776a04b221f7d6",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-15T09:55:26+00:00",
+      "excerpt": "",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
       ]
     },
     {
@@ -4438,6 +4547,22 @@
       ],
       "topics": [
         "cloud"
+      ]
+    },
+    {
+      "id": "d1b59b7c84f81dac",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "sourceId": "deepmind",
+      "source": "Google DeepMind",
+      "sourceHome": "https://deepmind.google/blog/",
+      "category": "ai",
+      "publishedAt": "2026-12-11T14:59:34+00:00",
+      "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
       ]
     },
     {
