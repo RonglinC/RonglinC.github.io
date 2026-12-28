@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:50:17.463984+00:00",
+  "generatedAt": "2026-12-28T01:13:57.683078+00:00",
   "itemCount": 264,
   "sources": [
     {
@@ -2364,24 +2364,6 @@
       ]
     },
     {
-      "id": "19090c886fb36a42",
-      "title": "What’s new in AI infrastructure and orchestration in December",
-      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
-      "sourceId": "gcp-blog",
-      "source": "Google Cloud Blog",
-      "sourceHome": "https://cloud.google.com/blog/",
-      "category": "cloud",
-      "publishedAt": "2026-12-21T17:00:00+00:00",
-      "excerpt": "In the final weeks of the year, the pace of Google Cloud’s AI infrastructure and orchestration news didn’t slow down one bit. Whether it was launching a million reinforcement learning sandboxes in under 28 seconds, scaling GKE clusters to 5,000 nodes on demand, or tightening…",
-      "cves": [],
-      "vendors": [
-        "Google"
-      ],
-      "topics": [
-        "cloud"
-      ]
-    },
-    {
       "id": "873daaf226359862",
       "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
       "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
@@ -2391,6 +2373,24 @@
       "category": "cloud",
       "publishedAt": "2026-12-21T17:00:00+00:00",
       "excerpt": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog.…",
+      "cves": [],
+      "vendors": [
+        "Google"
+      ],
+      "topics": [
+        "cloud"
+      ]
+    },
+    {
+      "id": "19090c886fb36a42",
+      "title": "What’s new in AI infrastructure and orchestration in December",
+      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
+      "sourceId": "gcp-blog",
+      "source": "Google Cloud Blog",
+      "sourceHome": "https://cloud.google.com/blog/",
+      "category": "cloud",
+      "publishedAt": "2026-12-21T17:00:00+00:00",
+      "excerpt": "In the final weeks of the year, the pace of Google Cloud’s AI infrastructure and orchestration news didn’t slow down one bit. Whether it was launching a million reinforcement learning sandboxes in under 28 seconds, scaling GKE clusters to 5,000 nodes on demand, or tightening…",
       "cves": [],
       "vendors": [
         "Google"
@@ -2827,17 +2827,19 @@
       ]
     },
     {
-      "id": "455524ed6e6311ce",
-      "title": "88+ top gen AI how-to guides for enterprise",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/top-gen-ai-how-to-guides-for-enterprise/",
+      "id": "eb9b6a410b23ebed",
+      "title": "What’s new with Google Cloud",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
       "sourceId": "gcp-blog",
       "source": "Google Cloud Blog",
       "sourceHome": "https://cloud.google.com/blog/",
       "category": "cloud",
       "publishedAt": "2026-12-18T17:00:00+00:00",
-      "excerpt": "The best way to learn AI is by building. From finding quick ways to deploy open models to building complex, multi-agentic systems, it’s easy to feel overwhelmed by the sheer volume of resources out there. To that end, we've compiled a living, curated collection of our 88+…",
+      "excerpt": "Want to know the latest from Google Cloud? Find it here in one handy location. Check back regularly for our newest updates, announcements, resources, events, learning opportunities, and more. Tip: Not sure where to find what you’re looking for on the Google Cloud blog? Start…",
       "cves": [],
-      "vendors": [],
+      "vendors": [
+        "Google"
+      ],
       "topics": [
         "cloud"
       ]
@@ -3257,25 +3259,6 @@
       ]
     },
     {
-      "id": "c9292a3869a63387",
-      "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
-      "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
-      "sourceId": "azure-blog",
-      "source": "Azure Blog",
-      "sourceHome": "https://azure.microsoft.com/en-us/blog/",
-      "category": "azure",
-      "publishedAt": "2026-12-17T17:00:00+00:00",
-      "excerpt": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design. The post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azure Blog.",
-      "cves": [],
-      "vendors": [
-        "Microsoft"
-      ],
-      "topics": [
-        "azure",
-        "cloud"
-      ]
-    },
-    {
       "id": "8ca7e6a2c9c2b075",
       "title": "Introducing EmbeddingGemma for Biomedicine",
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
@@ -3307,6 +3290,25 @@
       ],
       "topics": [
         "ai"
+      ]
+    },
+    {
+      "id": "c9292a3869a63387",
+      "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+      "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+      "sourceId": "azure-blog",
+      "source": "Azure Blog",
+      "sourceHome": "https://azure.microsoft.com/en-us/blog/",
+      "category": "azure",
+      "publishedAt": "2026-12-17T17:00:00+00:00",
+      "excerpt": "Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design. The post Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale appeared first on Microsoft Azure Blog.",
+      "cves": [],
+      "vendors": [
+        "Microsoft"
+      ],
+      "topics": [
+        "azure",
+        "cloud"
       ]
     },
     {
