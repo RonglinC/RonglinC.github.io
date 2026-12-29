@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-29T17:19:23.454070+00:00",
-  "itemCount": 272,
+  "generatedAt": "2026-12-29T23:43:02.838977+00:00",
+  "itemCount": 264,
   "sources": [
     {
       "id": "krebs",
@@ -350,9 +350,9 @@
       "id": "deepmind",
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": true,
-      "count": 8,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 1"
     },
     {
       "id": "project-zero",
@@ -549,6 +549,81 @@
       ]
     },
     {
+      "id": "2ec499052fb00c5d",
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "sourceId": "krebs",
+      "source": "Krebs on Security",
+      "sourceHome": "https://krebsonsecurity.com/",
+      "category": "security",
+      "publishedAt": "2026-12-29T23:17:21+00:00",
+      "excerpt": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "finance"
+      ]
+    },
+    {
+      "id": "e3aac1dcc2a09e52",
+      "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "category": "security",
+      "publishedAt": "2026-12-29T20:36:45+00:00",
+      "excerpt": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "51ce0636869b6d64",
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "category": "security",
+      "publishedAt": "2026-12-29T19:17:32+00:00",
+      "excerpt": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "cves": [
+        "CVE-2026-81735"
+      ],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "c062407ecc5ef0ec",
+      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
+      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
+      "sourceId": "securityweek",
+      "source": "SecurityWeek",
+      "sourceHome": "https://www.securityweek.com/",
+      "category": "security",
+      "publishedAt": "2026-12-29T17:58:28+00:00",
+      "excerpt": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek.",
+      "cves": [],
+      "vendors": [
+        "Google"
+      ],
+      "topics": [
+        "security",
+        "vuln",
+        "cloud"
+      ]
+    },
+    {
       "id": "b84a01ebeca1a148",
       "title": "Wyoming declares state of emergency after flood of cyberattacks",
       "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
@@ -619,6 +694,173 @@
       ]
     },
     {
+      "id": "4ae56755381ef5ef",
+      "title": "CVE-2026-122505 Windows EAP-TTLS Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122505",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-29T16:00:00+00:00",
+      "excerpt": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-122505"
+      ],
+      "vendors": [
+        "Microsoft"
+      ],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
+      "id": "2391120296401f97",
+      "title": "CVE-2026-122560 Windows Host Guardian Service Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122560",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-29T16:00:00+00:00",
+      "excerpt": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-122560"
+      ],
+      "vendors": [
+        "Microsoft"
+      ],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
+      "id": "e4c8178dd0840916",
+      "title": "CVE-2026-119856 Win32k Information Disclosure Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119856",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-29T16:00:00+00:00",
+      "excerpt": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-119856"
+      ],
+      "vendors": [],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
+      "id": "2f05b2b654f825df",
+      "title": "CVE-2026-119872 Windows USB Driver Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-119872",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-29T16:00:00+00:00",
+      "excerpt": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-119872"
+      ],
+      "vendors": [
+        "Microsoft"
+      ],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
+      "id": "8ff3ab334e14cd5a",
+      "title": "CVE-2026-69898 Windows Kernel Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69898",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-29T16:00:00+00:00",
+      "excerpt": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-69898"
+      ],
+      "vendors": [
+        "Microsoft",
+        "Linux"
+      ],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
+      "id": "dfbd9f411cbda53e",
+      "title": "CVE-2026-83830 Windows COM+ Event System Service Elevation of Privilege Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83830",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-29T16:00:00+00:00",
+      "excerpt": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-83830"
+      ],
+      "vendors": [
+        "Microsoft"
+      ],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
+      "id": "9f9a505bbf82fbe9",
+      "title": "CVE-2026-87709 Windows Host Guardian Service Tampering Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-87709",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-29T16:00:00+00:00",
+      "excerpt": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-87709"
+      ],
+      "vendors": [
+        "Microsoft"
+      ],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
+      "id": "82380400ffa88c65",
+      "title": "CVE-2026-69386 Microsoft Windows Media Foundation Remote Code Execution Vulnerability",
+      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69386",
+      "sourceId": "msrc",
+      "source": "Microsoft Update Guide",
+      "sourceHome": "https://msrc.microsoft.com/update-guide/",
+      "category": "vuln",
+      "publishedAt": "2026-12-29T16:00:00+00:00",
+      "excerpt": "Updated an acknowledgement. This is an informational change only.",
+      "cves": [
+        "CVE-2026-69386"
+      ],
+      "vendors": [
+        "Microsoft"
+      ],
+      "topics": [
+        "vuln",
+        "azure"
+      ]
+    },
+    {
       "id": "d7ccb98b04392e4b",
       "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
       "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
@@ -635,6 +877,38 @@
         "vuln",
         "endpoint",
         "cloud",
+        "ai"
+      ]
+    },
+    {
+      "id": "ccfee485b6901da1",
+      "title": "60 of our biggest announcements in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "sourceId": "google-ai",
+      "source": "Google AI Blog",
+      "sourceHome": "https://blog.google/technology/ai/",
+      "category": "ai",
+      "publishedAt": "2026-12-29T15:00:00+00:00",
+      "excerpt": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "72045da3e64a6915",
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "sourceId": "google-ai",
+      "source": "Google AI Blog",
+      "sourceHome": "https://blog.google/technology/ai/",
+      "category": "ai",
+      "publishedAt": "2026-12-29T15:00:00+00:00",
+      "excerpt": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
         "ai"
       ]
     },
@@ -831,6 +1105,26 @@
       ]
     },
     {
+      "id": "7821c4698059f48d",
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "sourceId": "cisa",
+      "source": "CISA Advisories",
+      "sourceHome": "https://www.cisa.gov/news-events/cybersecurity-advisories",
+      "category": "vuln",
+      "publishedAt": "2026-12-29T12:00:00+00:00",
+      "excerpt": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject…",
+      "cves": [
+        "CVE-2020-15175",
+        "CVE-2026-52728"
+      ],
+      "vendors": [],
+      "topics": [
+        "vuln",
+        "security"
+      ]
+    },
+    {
       "id": "867c2f2fe713088a",
       "title": "If your phone is lost or stolen, do these 5 things first",
       "url": "https://www.malwarebytes.com/blog/mobile/2026/12/if-your-phone-is-lost-or-stolen-do-these-5-things-first",
@@ -959,27 +1253,6 @@
       ]
     },
     {
-      "id": "bd2a57df9768ac1e",
-      "title": "Citrix discloses breach, urges customers to rotate credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-      "sourceId": "bleeping",
-      "source": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "category": "security",
-      "publishedAt": "2026-12-29T08:14:58+00:00",
-      "excerpt": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
-      "cves": [],
-      "vendors": [
-        "Citrix"
-      ],
-      "topics": [
-        "security",
-        "vuln",
-        "endpoint",
-        "cloud"
-      ]
-    },
-    {
       "id": "5246513c7b8ff2f9",
       "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
       "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
@@ -1018,24 +1291,6 @@
       ]
     },
     {
-      "id": "6279f75e3557c801",
-      "title": "Japan suspends some online services after My Number Portal breach",
-      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-      "sourceId": "bleeping",
-      "source": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "category": "security",
-      "publishedAt": "2026-12-28T22:51:08+00:00",
-      "excerpt": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln",
-        "endpoint"
-      ]
-    },
-    {
       "id": "c17a7cf2ec32ecf6",
       "title": "6 ways to stick to your 2027 resolutions with Search",
       "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
@@ -1049,171 +1304,6 @@
       "vendors": [],
       "topics": [
         "ai"
-      ]
-    },
-    {
-      "id": "2ff2c3c14c08b479",
-      "title": "CVE-2026-122920 Windows Kernel Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122920",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-28T16:00:00+00:00",
-      "excerpt": "Updated an acknowledgement. This is an informational change only.",
-      "cves": [
-        "CVE-2026-122920"
-      ],
-      "vendors": [
-        "Microsoft",
-        "Linux"
-      ],
-      "topics": [
-        "vuln",
-        "azure"
-      ]
-    },
-    {
-      "id": "672849458ea9cd2b",
-      "title": "CVE-2026-69918 Windows Core Messaging Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-69918",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-28T16:00:00+00:00",
-      "excerpt": "Updated an acknowledgement. This is an informational change only.",
-      "cves": [
-        "CVE-2026-69918"
-      ],
-      "vendors": [
-        "Microsoft"
-      ],
-      "topics": [
-        "vuln",
-        "azure"
-      ]
-    },
-    {
-      "id": "1d99a33453a9bf3c",
-      "title": "CVE-2026-70127 Windows Domain Name Service Remote Code Execution Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70127",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-28T16:00:00+00:00",
-      "excerpt": "Updated an acknowledgement. This is an informational change only.",
-      "cves": [
-        "CVE-2026-70127"
-      ],
-      "vendors": [
-        "Microsoft"
-      ],
-      "topics": [
-        "vuln",
-        "azure"
-      ]
-    },
-    {
-      "id": "c0a5c2cc35f5afc5",
-      "title": "CVE-2026-70252 Virtual Hard Disk (VHD) Miniport Driver Elevation of Privilege Vulernability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-70252",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-28T16:00:00+00:00",
-      "excerpt": "Updated an acknowledgement. This is an informational change only.",
-      "cves": [
-        "CVE-2026-70252"
-      ],
-      "vendors": [],
-      "topics": [
-        "vuln",
-        "azure"
-      ]
-    },
-    {
-      "id": "696d243a68597b65",
-      "title": "CVE-2026-72934 Windows Program Compatibility Assistant Service Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-72934",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-28T16:00:00+00:00",
-      "excerpt": "Updated an acknowledgement. This is an informational change only.",
-      "cves": [
-        "CVE-2026-72934"
-      ],
-      "vendors": [
-        "Microsoft"
-      ],
-      "topics": [
-        "vuln",
-        "azure"
-      ]
-    },
-    {
-      "id": "33e91e2780393c96",
-      "title": "CVE-2026-83650 Windows Media Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-83650",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-28T16:00:00+00:00",
-      "excerpt": "Updated an acknowledgement. This is an informational change only.",
-      "cves": [
-        "CVE-2026-83650"
-      ],
-      "vendors": [
-        "Microsoft"
-      ],
-      "topics": [
-        "vuln",
-        "azure"
-      ]
-    },
-    {
-      "id": "9c232b3f94eec3ad",
-      "title": "CVE-2026-84018 Windows Print Spooler Components Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-84018",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-28T16:00:00+00:00",
-      "excerpt": "Updated an acknowledgement. This is an informational change only.",
-      "cves": [
-        "CVE-2026-84018"
-      ],
-      "vendors": [
-        "Microsoft"
-      ],
-      "topics": [
-        "vuln",
-        "azure"
-      ]
-    },
-    {
-      "id": "438c5b018bb58b46",
-      "title": "CVE-2026-85318 Servicing Stack Updates Elevation of Privilege Vulnerability",
-      "url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-85318",
-      "sourceId": "msrc",
-      "source": "Microsoft Update Guide",
-      "sourceHome": "https://msrc.microsoft.com/update-guide/",
-      "category": "vuln",
-      "publishedAt": "2026-12-28T16:00:00+00:00",
-      "excerpt": "Updated an acknowledgement. This is an informational change only.",
-      "cves": [
-        "CVE-2026-85318"
-      ],
-      "vendors": [],
-      "topics": [
-        "vuln",
-        "azure"
       ]
     },
     {
@@ -1359,23 +1449,6 @@
       ]
     },
     {
-      "id": "9b7ba93f1ff9a184",
-      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-      "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-      "sourceId": "securityweek",
-      "source": "SecurityWeek",
-      "sourceHome": "https://www.securityweek.com/",
-      "category": "security",
-      "publishedAt": "2026-12-28T09:57:23+00:00",
-      "excerpt": "The company said “limited information” about some customers was accessed and that affected users were told by email. The post UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack appeared first on SecurityWeek.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln"
-      ]
-    },
-    {
       "id": "f3b900534e6d698a",
       "title": "A week in security (December 21 – December 27)",
       "url": "https://www.malwarebytes.com/blog/news/2026/12/a-week-in-security-december-21-december-27-2",
@@ -1424,22 +1497,6 @@
       "topics": [
         "endpoint",
         "detection"
-      ]
-    },
-    {
-      "id": "b34fbef1a343f87f",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "sourceId": "deepmind",
-      "source": "Google DeepMind",
-      "sourceHome": "https://deepmind.google/blog/",
-      "category": "ai",
-      "publishedAt": "2026-12-27T14:50:31+00:00",
-      "excerpt": "",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
       ]
     },
     {
@@ -2290,22 +2347,6 @@
       ]
     },
     {
-      "id": "b347c67dc68311f7",
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "sourceId": "deepmind",
-      "source": "Google DeepMind",
-      "sourceHome": "https://deepmind.google/blog/",
-      "category": "ai",
-      "publishedAt": "2026-12-22T14:02:46+00:00",
-      "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
       "id": "ca1aae6e82b2ca2e",
       "title": "Coinbase customers’ stolen ID details could fuel identity fraud",
       "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
@@ -2711,25 +2752,6 @@
       ]
     },
     {
-      "id": "cf87b50b06c40521",
-      "title": "State-aligned ARTEX operator targets chipmakers and newsmakers",
-      "url": "https://sec.okta.com/articles/state-aligned-artex-operator-targets-chipmakers-media/",
-      "sourceId": "okta-sec",
-      "source": "Okta Security",
-      "sourceHome": "https://sec.okta.com/",
-      "category": "cloud",
-      "publishedAt": "2026-12-21T14:00:00+00:00",
-      "excerpt": "Okta Threat Intelligence is tracking an active threat cluster we identify as O-UNC-103 that is using agentic offensive frameworks (AOFs), including ARTEX, to attack a large number of organizations concentrated in the US semiconductor and media industries. We assess that this…",
-      "cves": [],
-      "vendors": [
-        "Okta"
-      ],
-      "topics": [
-        "cloud",
-        "identity"
-      ]
-    },
-    {
       "id": "bd2cf1ccb86c69ad",
       "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
       "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
@@ -2748,6 +2770,25 @@
         "azure",
         "cloud",
         "ai"
+      ]
+    },
+    {
+      "id": "cf87b50b06c40521",
+      "title": "State-aligned ARTEX operator targets chipmakers and newsmakers",
+      "url": "https://sec.okta.com/articles/state-aligned-artex-operator-targets-chipmakers-media/",
+      "sourceId": "okta-sec",
+      "source": "Okta Security",
+      "sourceHome": "https://sec.okta.com/",
+      "category": "cloud",
+      "publishedAt": "2026-12-21T14:00:00+00:00",
+      "excerpt": "Okta Threat Intelligence is tracking an active threat cluster we identify as O-UNC-103 that is using agentic offensive frameworks (AOFs), including ARTEX, to attack a large number of organizations concentrated in the US semiconductor and media industries. We assess that this…",
+      "cves": [],
+      "vendors": [
+        "Okta"
+      ],
+      "topics": [
+        "cloud",
+        "identity"
       ]
     },
     {
@@ -3644,25 +3685,6 @@
       ]
     },
     {
-      "id": "75a15b6247a7acb8",
-      "title": "Crebri Technologies ERP",
-      "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
-      "sourceId": "cisa",
-      "source": "CISA Advisories",
-      "sourceHome": "https://www.cisa.gov/news-events/cybersecurity-advisories",
-      "category": "vuln",
-      "publishedAt": "2026-12-17T12:00:00+00:00",
-      "excerpt": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri…",
-      "cves": [
-        "CVE-2026-147536"
-      ],
-      "vendors": [],
-      "topics": [
-        "vuln",
-        "security"
-      ]
-    },
-    {
       "id": "205b1741d93cccc4",
       "title": "Four Roads to Root: Local Privilege Escalation in Zimbra (Part 4)",
       "url": "https://www.rapid7.com/blog/post/ve-zimbra-privilege-escalation-and-email-to-root-part-4",
@@ -3937,22 +3959,6 @@
       ]
     },
     {
-      "id": "17236f9fa9deaac6",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "sourceId": "deepmind",
-      "source": "Google DeepMind",
-      "sourceHome": "https://deepmind.google/blog/",
-      "category": "ai",
-      "publishedAt": "2026-12-16T20:03:38+00:00",
-      "excerpt": "",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
       "id": "d5dbe6ee5c1d1422",
       "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
       "url": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd",
@@ -3973,22 +3979,6 @@
       ]
     },
     {
-      "id": "c217b2b1defe8c69",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "sourceId": "deepmind",
-      "source": "Google DeepMind",
-      "sourceHome": "https://deepmind.google/blog/",
-      "category": "ai",
-      "publishedAt": "2026-12-16T16:00:35+00:00",
-      "excerpt": "",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
       "id": "790902037b6d21e5",
       "title": "Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity model",
       "url": "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz",
@@ -4005,22 +3995,6 @@
       "topics": [
         "cloud",
         "vuln",
-        "ai"
-      ]
-    },
-    {
-      "id": "3fc93cc4e51051b3",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "sourceId": "google-ai",
-      "source": "Google AI Blog",
-      "sourceHome": "https://blog.google/technology/ai/",
-      "category": "ai",
-      "publishedAt": "2026-12-16T16:00:00+00:00",
-      "excerpt": "Gemini Titanium logo on a metallic blue background",
-      "cves": [],
-      "vendors": [],
-      "topics": [
         "ai"
       ]
     },
@@ -4268,54 +4242,6 @@
       ]
     },
     {
-      "id": "3c39c195b21f8d29",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "sourceId": "deepmind",
-      "source": "Google DeepMind",
-      "sourceHome": "https://deepmind.google/blog/",
-      "category": "ai",
-      "publishedAt": "2026-12-15T18:01:30+00:00",
-      "excerpt": "",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "9dd94d81d7b3a64a",
-      "title": "A more helpful creative agent in Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "sourceId": "google-ai",
-      "source": "Google AI Blog",
-      "sourceHome": "https://blog.google/technology/ai/",
-      "category": "ai",
-      "publishedAt": "2026-12-15T18:00:00+00:00",
-      "excerpt": "a video showing the flow launch film",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "ed717960e7412fe9",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "sourceId": "deepmind",
-      "source": "Google DeepMind",
-      "sourceHome": "https://deepmind.google/blog/",
-      "category": "ai",
-      "publishedAt": "2026-12-15T17:53:30+00:00",
-      "excerpt": "",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
       "id": "f11588c19fb30c59",
       "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
       "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
@@ -4332,22 +4258,6 @@
       "topics": [
         "security",
         "endpoint"
-      ]
-    },
-    {
-      "id": "f1776a04b221f7d6",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "sourceId": "deepmind",
-      "source": "Google DeepMind",
-      "sourceHome": "https://deepmind.google/blog/",
-      "category": "ai",
-      "publishedAt": "2026-12-15T09:55:26+00:00",
-      "excerpt": "",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
       ]
     },
     {
@@ -4507,6 +4417,25 @@
       ]
     },
     {
+      "id": "e1478d506bf9e941",
+      "title": "Introducing Kangal: Open source macOS forensics for incident response and threat hunting",
+      "url": "https://securitylabs.datadoghq.com/articles/introducing-kangal-open-source-macos-forensics/",
+      "sourceId": "datadog-sec",
+      "source": "Datadog Security Labs",
+      "sourceHome": "https://securitylabs.datadoghq.com/",
+      "category": "cloud",
+      "publishedAt": "2026-12-14T00:00:00+00:00",
+      "excerpt": "We're open-sourcing Kangal, a complete macOS forensics collector that gets documented triage evidence to investigators in under a minute.",
+      "cves": [],
+      "vendors": [
+        "Apple"
+      ],
+      "topics": [
+        "cloud",
+        "detection"
+      ]
+    },
+    {
       "id": "680221fc5aed99cc",
       "title": "HashiCorp CI Compromise (HCSEC-2026-64)",
       "url": "https://sec.okta.com/articles/2026/12/hashicorp-ci-compromise-hcsec-2026-64/",
@@ -4524,25 +4453,6 @@
         "cloud",
         "identity",
         "vuln"
-      ]
-    },
-    {
-      "id": "e1478d506bf9e941",
-      "title": "Introducing Kangal: Open source macOS forensics for incident response and threat hunting",
-      "url": "https://securitylabs.datadoghq.com/articles/introducing-kangal-open-source-macos-forensics/",
-      "sourceId": "datadog-sec",
-      "source": "Datadog Security Labs",
-      "sourceHome": "https://securitylabs.datadoghq.com/",
-      "category": "cloud",
-      "publishedAt": "2026-12-14T00:00:00+00:00",
-      "excerpt": "We're open-sourcing Kangal, a complete macOS forensics collector that gets documented triage evidence to investigators in under a minute.",
-      "cves": [],
-      "vendors": [
-        "Apple"
-      ],
-      "topics": [
-        "cloud",
-        "detection"
       ]
     },
     {
@@ -4600,22 +4510,6 @@
       ],
       "topics": [
         "cloud"
-      ]
-    },
-    {
-      "id": "d1b59b7c84f81dac",
-      "title": "Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "sourceId": "deepmind",
-      "source": "Google DeepMind",
-      "sourceHome": "https://deepmind.google/blog/",
-      "category": "ai",
-      "publishedAt": "2026-12-11T14:59:34+00:00",
-      "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
       ]
     },
     {
@@ -5208,24 +5102,6 @@
       "topics": [
         "vuln",
         "security"
-      ]
-    },
-    {
-      "id": "7a771abb0b904e24",
-      "title": "Who Runs the Ransomware Group Qilin?",
-      "url": "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
-      "sourceId": "krebs",
-      "source": "Krebs on Security",
-      "sourceHome": "https://krebsonsecurity.com/",
-      "category": "security",
-      "publishedAt": "2026-11-11T18:06:01+00:00",
-      "excerpt": "The cybercrime group Qilin has emerged as the world's most active ransomware affiliate program, claiming at least 365 victim organizations in the past three months alone. But even top Russian hackers make operational security mistakes, and the administrator of Qilin has made…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "finance",
-        "ransomware"
       ]
     },
     {
