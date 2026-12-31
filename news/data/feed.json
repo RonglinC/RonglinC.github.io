@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T06:32:37.778353+00:00",
-  "itemCount": 272,
+  "generatedAt": "2026-12-31T17:16:02.229369+00:00",
+  "itemCount": 264,
   "sources": [
     {
       "id": "krebs",
@@ -350,9 +350,9 @@
       "id": "deepmind",
       "name": "Google DeepMind",
       "category": "ai",
-      "ok": true,
-      "count": 8,
-      "error": null
+      "ok": false,
+      "count": 0,
+      "error": "ParseError: not well-formed (invalid token): line 1, column 1"
     },
     {
       "id": "project-zero",
@@ -546,6 +546,343 @@
       "vendors": [],
       "topics": [
         "cloud"
+      ]
+    },
+    {
+      "id": "137c1aed13e4428e",
+      "title": "Dutch Court Bans Meta Smart Glasses",
+      "url": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
+      "sourceId": "schneier",
+      "source": "Schneier on Security",
+      "sourceHome": "https://www.schneier.com/",
+      "category": "security",
+      "publishedAt": "2026-12-31T17:03:09+00:00",
+      "excerpt": "A Dutch court banned Meta’s smart glasses in Netherlands on privacy grounds.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "06491d4abce0154f",
+      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "category": "security",
+      "publishedAt": "2026-12-31T16:14:11+00:00",
+      "excerpt": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "d49dac7c21ff5414",
+      "title": "AI-powered approach could unlock more powerful magnets for fusion energy",
+      "url": "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
+      "sourceId": "mit-ai",
+      "source": "MIT News — AI",
+      "sourceHome": "https://news.mit.edu/topic/artificial-intelligence2",
+      "category": "ai",
+      "publishedAt": "2026-12-31T16:00:00+00:00",
+      "excerpt": "MIT researchers developed a way to simulate the effect of microstructural defects in the superconducting magnets that enable smaller fusion reactors.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "4e164e4501a629d1",
+      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+      "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "category": "security",
+      "publishedAt": "2026-12-31T15:49:47+00:00",
+      "excerpt": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint",
+        "ransomware"
+      ]
+    },
+    {
+      "id": "8af9103cfc45b9fb",
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2026-12-31T15:17:26+00:00",
+      "excerpt": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln"
+      ]
+    },
+    {
+      "id": "796c939d79d936e5",
+      "title": "Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
+      "url": "https://unit42.paloaltonetworks.com/etherhiding-blockchain-c2-threat-hunting/",
+      "sourceId": "unit42",
+      "source": "Palo Alto Unit 42",
+      "sourceHome": "https://unit42.paloaltonetworks.com/",
+      "category": "security",
+      "publishedAt": "2026-12-31T15:00:31+00:00",
+      "excerpt": "Learn how to track, decompile, and map EtherHiding blockchain C2 smart contracts across networks to trace operator wallets and live payloads at scale. The post Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns appeared first on Unit 42.",
+      "cves": [],
+      "vendors": [
+        "Palo Alto Networks"
+      ],
+      "topics": [
+        "security",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "21a59c8d9de8f745",
+      "title": "Zoho confirms data breach after hackers compromise employee accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "category": "security",
+      "publishedAt": "2026-12-31T14:45:30+00:00",
+      "excerpt": "Zoho has disclosed a data breach after hackers compromised the work accounts of two employees through a social engineering attack. [...]",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "1d99ce44e8e07138",
+      "title": "Your Quote-to-Cash System Is the Worst Place to Learn Agentic AI Security",
+      "url": "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+      "sourceId": "darkreading",
+      "source": "Dark Reading",
+      "sourceHome": "https://www.darkreading.com/",
+      "category": "security",
+      "publishedAt": "2026-12-31T14:30:54+00:00",
+      "excerpt": "analytics-andreypopov-getty-2264719422.jpg",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "fbab9c9c4b7472ed",
+      "title": "The Good News: Cybersecurity's Bright Spots in 2026",
+      "url": "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
+      "sourceId": "darkreading",
+      "source": "Dark Reading",
+      "sourceHome": "https://www.darkreading.com/",
+      "category": "security",
+      "publishedAt": "2026-12-31T14:00:00+00:00",
+      "excerpt": "Industry leaders highlight AI-driven patching gains, communitywide collaboration, and a heightened public security conversation as silver linings in a rocky year.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "f9895689c17b7950",
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2026-12-31T11:54:01+00:00",
+      "excerpt": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to…",
+      "cves": [],
+      "vendors": [
+        "GitHub"
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "5bc130db12dbd14c",
+      "title": "In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor",
+      "url": "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+      "sourceId": "securityweek",
+      "source": "SecurityWeek",
+      "sourceHome": "https://www.securityweek.com/",
+      "category": "security",
+      "publishedAt": "2026-12-31T10:47:21+00:00",
+      "excerpt": "Other noteworthy stories that might have slipped under the radar: Pentagon unveils new cyber strategy, ZeroTier hacked via suspected zero-day, Google adds cryptanalysis safeguards. The post In Other News: Anthropic Foils Cyberattacks, $100K Starlink Hack, Linux Backdoor…",
+      "cves": [],
+      "vendors": [
+        "Linux"
+      ],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "7b7e85cda4d75bb7",
+      "title": "Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+      "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+      "sourceId": "securityweek",
+      "source": "SecurityWeek",
+      "sourceHome": "https://www.securityweek.com/",
+      "category": "security",
+      "publishedAt": "2026-12-31T10:30:44+00:00",
+      "excerpt": "CVE-2026-149566 is a high-severity authenticated command injection in sendmail workflow that leads to arbitrary command execution. The post Third VMware vCenter Flaw Flagged as Exploited in Two Months appeared first on SecurityWeek.",
+      "cves": [
+        "CVE-2026-149566"
+      ],
+      "vendors": [
+        "VMware"
+      ],
+      "topics": [
+        "security",
+        "vuln"
+      ]
+    },
+    {
+      "id": "5655828fee60035a",
+      "title": "Zoho Customer Data Exfiltrated in Social Engineering Attack",
+      "url": "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+      "sourceId": "securityweek",
+      "source": "SecurityWeek",
+      "sourceHome": "https://www.securityweek.com/",
+      "category": "security",
+      "publishedAt": "2026-12-31T10:11:07+00:00",
+      "excerpt": "Hackers compromised two employee accounts and used them to copy customer information from Zoho’s systems. The post Zoho Customer Data Exfiltrated in Social Engineering Attack appeared first on SecurityWeek.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln"
+      ]
+    },
+    {
+      "id": "c7fd8d76901de27d",
+      "title": "Encryption in 2027: How safe is your data?",
+      "url": "https://www.malwarebytes.com/blog/ai/2026/12/encryption-in-2027-how-safe-is-your-data",
+      "sourceId": "malwarebytes",
+      "source": "Malwarebytes Labs",
+      "sourceHome": "https://www.malwarebytes.com/blog/",
+      "category": "endpoint",
+      "publishedAt": "2026-12-31T09:50:20+00:00",
+      "excerpt": "AI discoveries and advances in quantum computing are speeding up encryption upgrades. Here's what you can expect in 2027.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "endpoint"
+      ]
+    },
+    {
+      "id": "6fd197d8e5339752",
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "url": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2026-12-31T08:51:31+00:00",
+      "excerpt": "Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported, citing a person…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "d65bedc1f3099189",
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2026-12-31T08:48:35+00:00",
+      "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.…",
+      "cves": [],
+      "vendors": [
+        "VMware"
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "1dddccc865fbea4e",
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2026-12-31T08:34:19+00:00",
+      "excerpt": "Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs…",
+      "cves": [],
+      "vendors": [
+        "Google"
+      ],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "8625ff4e14b9a448",
+      "title": "US Government Names Crypto Algorithms at Risk From AI Discoveries",
+      "url": "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+      "sourceId": "securityweek",
+      "source": "SecurityWeek",
+      "sourceHome": "https://www.securityweek.com/",
+      "category": "security",
+      "publishedAt": "2026-12-31T08:33:19+00:00",
+      "excerpt": "Agencies say DSA, old Diffie-Hellman groups and pairing-based cryptography need immediate attention, with P-256 and Ed25519 next. The post US Government Names Crypto Algorithms at Risk From AI Discoveries appeared first on SecurityWeek.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln"
+      ]
+    },
+    {
+      "id": "7a6ace40bc2356b9",
+      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+      "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "category": "security",
+      "publishedAt": "2026-12-31T08:15:23+00:00",
+      "excerpt": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+      "cves": [],
+      "vendors": [
+        "Apple",
+        "Linux"
+      ],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint"
       ]
     },
     {
@@ -768,43 +1105,6 @@
       ]
     },
     {
-      "id": "cd7d869fc641d710",
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-30T15:18:58+00:00",
-      "excerpt": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints…",
-      "cves": [],
-      "vendors": [
-        "Citrix"
-      ],
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "632f2ed0180fabd6",
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-30T15:07:26+00:00",
-      "excerpt": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6)…",
-      "cves": [
-        "CVE-2026-162355"
-      ],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln"
-      ]
-    },
-    {
       "id": "6c25585f6c5fd47b",
       "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
       "url": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
@@ -855,44 +1155,6 @@
       ]
     },
     {
-      "id": "c1b3e4be44a2160d",
-      "title": "Webinar: Why protecting passwords is no longer enough",
-      "url": "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
-      "sourceId": "bleeping",
-      "source": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "category": "security",
-      "publishedAt": "2026-12-30T13:10:18+00:00",
-      "excerpt": "Attackers don't always need to steal passwords to compromise corporate accounts. Join BleepingComputer and Nord Security for a live webinar exploring browser-based attacks and the security blind spots they expose. [...]",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln",
-        "endpoint"
-      ]
-    },
-    {
-      "id": "23b1440b06b7f202",
-      "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
-      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
-      "sourceId": "bleeping",
-      "source": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "category": "security",
-      "publishedAt": "2026-12-30T12:51:52+00:00",
-      "excerpt": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
-      "cves": [],
-      "vendors": [
-        "Linux"
-      ],
-      "topics": [
-        "security",
-        "vuln",
-        "endpoint"
-      ]
-    },
-    {
       "id": "c6a0ec0ff65de53f",
       "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
@@ -910,44 +1172,6 @@
       "topics": [
         "vuln",
         "security"
-      ]
-    },
-    {
-      "id": "055510bcef56b1b0",
-      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-30T11:42:48+00:00",
-      "excerpt": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware can steal browser passwords,…",
-      "cves": [],
-      "vendors": [
-        "Google",
-        "Apple"
-      ],
-      "topics": [
-        "security",
-        "endpoint"
-      ]
-    },
-    {
-      "id": "306228e68cf60a0d",
-      "title": "Coinbase says Christmas Day hack didn't affect customer funds",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
-      "sourceId": "bleeping",
-      "source": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "category": "security",
-      "publishedAt": "2026-12-30T09:16:32+00:00",
-      "excerpt": "Coinbase, one of the world's largest cryptocurrency exchanges, says that attackers behind a crypto theft incident on Christmas Day didn't steal any customer funds. [...]",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln",
-        "endpoint"
       ]
     },
     {
@@ -1002,26 +1226,6 @@
       ]
     },
     {
-      "id": "c5115be3dbcb72d2",
-      "title": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
-      "url": "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
-      "sourceId": "bleeping",
-      "source": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "category": "security",
-      "publishedAt": "2026-12-30T08:14:11+00:00",
-      "excerpt": "A 12-year-old Linux kernel security flaw (dubbed BunkerBuster) can let remote attackers bypass host-based IPv6 firewall rules and reach internal or restricted network services like SSH, even when the firewall explicitly blocks external access. [...]",
-      "cves": [],
-      "vendors": [
-        "Linux"
-      ],
-      "topics": [
-        "security",
-        "vuln",
-        "endpoint"
-      ]
-    },
-    {
       "id": "cb58534dd71bf840",
       "title": "Defend Against Agentic Offensive Frameworks with the Falcon Platform",
       "url": "https://www.crowdstrike.com/en-us/blog/stop-agentic-offensive-frameworks-falcon-platform/",
@@ -1038,56 +1242,6 @@
       "topics": [
         "endpoint",
         "detection"
-      ]
-    },
-    {
-      "id": "29cee955c622cd82",
-      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-30T07:57:59+00:00",
-      "excerpt": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7,…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "endpoint"
-      ]
-    },
-    {
-      "id": "b3dba7c476d3efcc",
-      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
-      "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
-      "sourceId": "securityweek",
-      "source": "SecurityWeek",
-      "sourceHome": "https://www.securityweek.com/",
-      "category": "security",
-      "publishedAt": "2026-12-30T07:23:20+00:00",
-      "excerpt": "ezTaxReturn provides online services for preparing and filing federal and state tax returns. The post ezTaxReturn Data Breach Impacts 2.6 Million People appeared first on SecurityWeek.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln"
-      ]
-    },
-    {
-      "id": "4c8dbab57e1f603b",
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-30T05:18:45+00:00",
-      "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security"
       ]
     },
     {
@@ -1121,26 +1275,6 @@
       "topics": [
         "security",
         "finance"
-      ]
-    },
-    {
-      "id": "c062407ecc5ef0ec",
-      "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
-      "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
-      "sourceId": "securityweek",
-      "source": "SecurityWeek",
-      "sourceHome": "https://www.securityweek.com/",
-      "category": "security",
-      "publishedAt": "2026-12-29T17:58:28+00:00",
-      "excerpt": "A hacker broke into a Google cloud testing environment and took code from two widely available Gemini 4 models. The post Google Working to Identify Hacker Who Stole Gemini AI Code appeared first on SecurityWeek.",
-      "cves": [],
-      "vendors": [
-        "Google"
-      ],
-      "topics": [
-        "security",
-        "vuln",
-        "cloud"
       ]
     },
     {
@@ -1330,42 +1464,6 @@
       "vendors": [],
       "topics": [
         "security"
-      ]
-    },
-    {
-      "id": "467d86831631032a",
-      "title": "CISO Conversations: James Blake, CISO of CISOs",
-      "url": "https://www.securityweek.com/ciso-conversations-james-blake-ciso-of-cisos/",
-      "sourceId": "securityweek",
-      "source": "SecurityWeek",
-      "sourceHome": "https://www.securityweek.com/",
-      "category": "security",
-      "publishedAt": "2026-12-29T13:02:30+00:00",
-      "excerpt": "James Blake is a British – one could say ‘very British’ – cybersecurity expert. The post CISO Conversations: James Blake, CISO of CISOs appeared first on SecurityWeek.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln"
-      ]
-    },
-    {
-      "id": "21335a43a67965a5",
-      "title": "Red Hat Investigating Ansible Galaxy Hack",
-      "url": "https://www.securityweek.com/red-hat-investigating-ansible-galaxy-hack/",
-      "sourceId": "securityweek",
-      "source": "SecurityWeek",
-      "sourceHome": "https://www.securityweek.com/",
-      "category": "security",
-      "publishedAt": "2026-12-29T13:00:19+00:00",
-      "excerpt": "A zero-day flaw let an attacker run code during collection imports and expose API tokens, GitHub tokens, and admin credentials in public logs. The post Red Hat Investigating Ansible Galaxy Hack appeared first on SecurityWeek.",
-      "cves": [],
-      "vendors": [
-        "GitHub"
-      ],
-      "topics": [
-        "security",
-        "vuln"
       ]
     },
     {
@@ -1632,22 +1730,6 @@
       ]
     },
     {
-      "id": "b34fbef1a343f87f",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "sourceId": "deepmind",
-      "source": "Google DeepMind",
-      "sourceHome": "https://deepmind.google/blog/",
-      "category": "ai",
-      "publishedAt": "2026-12-27T14:50:31+00:00",
-      "excerpt": "",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
       "id": "312599d5d7ee1397",
       "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
       "url": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
@@ -1733,38 +1815,6 @@
       "vendors": [],
       "topics": [
         "ai"
-      ]
-    },
-    {
-      "id": "5482c3783b9eb554",
-      "title": "The Case for Boring Cybersecurity: Why the Basics Still Do the Heavy Lifting",
-      "url": "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
-      "sourceId": "darkreading",
-      "source": "Dark Reading",
-      "sourceHome": "https://www.darkreading.com/",
-      "category": "security",
-      "publishedAt": "2026-12-24T14:30:00+00:00",
-      "excerpt": "Security culture works best when the dull, essential routines become the easiest thing for people to do.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "2a33331ae0942359",
-      "title": "As AI Finds More Flaws, Insurers Debate the Breach Risk",
-      "url": "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
-      "sourceId": "darkreading",
-      "source": "Dark Reading",
-      "sourceHome": "https://www.darkreading.com/",
-      "category": "security",
-      "publishedAt": "2026-12-24T14:00:33+00:00",
-      "excerpt": "The consensus is in: Artificial intelligence has driven up the number of reported vulnerabilities. But whether that will lead to more breaches is up for debate.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security"
       ]
     },
     {
@@ -2463,39 +2513,6 @@
       ]
     },
     {
-      "id": "b347c67dc68311f7",
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "sourceId": "deepmind",
-      "source": "Google DeepMind",
-      "sourceHome": "https://deepmind.google/blog/",
-      "category": "ai",
-      "publishedAt": "2026-12-22T14:02:46+00:00",
-      "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "ca1aae6e82b2ca2e",
-      "title": "Coinbase customers’ stolen ID details could fuel identity fraud",
-      "url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/coinbase-customers-stolen-id-details-could-fuel-identity-fraud",
-      "sourceId": "malwarebytes",
-      "source": "Malwarebytes Labs",
-      "sourceHome": "https://www.malwarebytes.com/blog/",
-      "category": "endpoint",
-      "publishedAt": "2026-12-22T13:57:23+00:00",
-      "excerpt": "A breach at identity verification provider AU10TIX exposed sensitive ID data belonging to Coinbase customers.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "endpoint",
-        "identity"
-      ]
-    },
-    {
       "id": "685701ef231aa63b",
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
       "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
@@ -2760,24 +2777,6 @@
       ]
     },
     {
-      "id": "873daaf226359862",
-      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
-      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
-      "sourceId": "gcp-blog",
-      "source": "Google Cloud Blog",
-      "sourceHome": "https://cloud.google.com/blog/",
-      "category": "cloud",
-      "publishedAt": "2026-12-21T17:00:00+00:00",
-      "excerpt": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog.…",
-      "cves": [],
-      "vendors": [
-        "Google"
-      ],
-      "topics": [
-        "cloud"
-      ]
-    },
-    {
       "id": "19090c886fb36a42",
       "title": "What’s new in AI infrastructure and orchestration in December",
       "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
@@ -2787,6 +2786,24 @@
       "category": "cloud",
       "publishedAt": "2026-12-21T17:00:00+00:00",
       "excerpt": "In the final weeks of the year, the pace of Google Cloud’s AI infrastructure and orchestration news didn’t slow down one bit. Whether it was launching a million reinforcement learning sandboxes in under 28 seconds, scaling GKE clusters to 5,000 nodes on demand, or tightening…",
+      "cves": [],
+      "vendors": [
+        "Google"
+      ],
+      "topics": [
+        "cloud"
+      ]
+    },
+    {
+      "id": "873daaf226359862",
+      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+      "sourceId": "gcp-blog",
+      "source": "Google Cloud Blog",
+      "sourceHome": "https://cloud.google.com/blog/",
+      "category": "cloud",
+      "publishedAt": "2026-12-21T17:00:00+00:00",
+      "excerpt": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog.…",
       "cves": [],
       "vendors": [
         "Google"
@@ -2868,25 +2885,6 @@
       ]
     },
     {
-      "id": "cf87b50b06c40521",
-      "title": "State-aligned ARTEX operator targets chipmakers and newsmakers",
-      "url": "https://sec.okta.com/articles/state-aligned-artex-operator-targets-chipmakers-media/",
-      "sourceId": "okta-sec",
-      "source": "Okta Security",
-      "sourceHome": "https://sec.okta.com/",
-      "category": "cloud",
-      "publishedAt": "2026-12-21T14:00:00+00:00",
-      "excerpt": "Okta Threat Intelligence is tracking an active threat cluster we identify as O-UNC-103 that is using agentic offensive frameworks (AOFs), including ARTEX, to attack a large number of organizations concentrated in the US semiconductor and media industries. We assess that this…",
-      "cves": [],
-      "vendors": [
-        "Okta"
-      ],
-      "topics": [
-        "cloud",
-        "identity"
-      ]
-    },
-    {
       "id": "bd2cf1ccb86c69ad",
       "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
       "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
@@ -2905,6 +2903,25 @@
         "azure",
         "cloud",
         "ai"
+      ]
+    },
+    {
+      "id": "cf87b50b06c40521",
+      "title": "State-aligned ARTEX operator targets chipmakers and newsmakers",
+      "url": "https://sec.okta.com/articles/state-aligned-artex-operator-targets-chipmakers-media/",
+      "sourceId": "okta-sec",
+      "source": "Okta Security",
+      "sourceHome": "https://sec.okta.com/",
+      "category": "cloud",
+      "publishedAt": "2026-12-21T14:00:00+00:00",
+      "excerpt": "Okta Threat Intelligence is tracking an active threat cluster we identify as O-UNC-103 that is using agentic offensive frameworks (AOFs), including ARTEX, to attack a large number of organizations concentrated in the US semiconductor and media industries. We assess that this…",
+      "cves": [],
+      "vendors": [
+        "Okta"
+      ],
+      "topics": [
+        "cloud",
+        "identity"
       ]
     },
     {
@@ -3257,22 +3274,6 @@
       "vendors": [],
       "topics": [
         "vuln"
-      ]
-    },
-    {
-      "id": "49a723183589b70c",
-      "title": "AI Used to Recover Shredded Documents",
-      "url": "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-      "sourceId": "schneier",
-      "source": "Schneier on Security",
-      "sourceHome": "https://www.schneier.com/",
-      "category": "security",
-      "publishedAt": "2026-12-18T12:02:07+00:00",
-      "excerpt": "This technology isn’t new, but now it’s commonly available: 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security"
       ]
     },
     {
@@ -4034,22 +4035,6 @@
       ]
     },
     {
-      "id": "17236f9fa9deaac6",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "sourceId": "deepmind",
-      "source": "Google DeepMind",
-      "sourceHome": "https://deepmind.google/blog/",
-      "category": "ai",
-      "publishedAt": "2026-12-16T20:03:38+00:00",
-      "excerpt": "",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
       "id": "d5dbe6ee5c1d1422",
       "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD",
       "url": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd",
@@ -4067,22 +4052,6 @@
       ],
       "topics": [
         "vuln"
-      ]
-    },
-    {
-      "id": "c217b2b1defe8c69",
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "sourceId": "deepmind",
-      "source": "Google DeepMind",
-      "sourceHome": "https://deepmind.google/blog/",
-      "category": "ai",
-      "publishedAt": "2026-12-16T16:00:35+00:00",
-      "excerpt": "",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
       ]
     },
     {
@@ -4333,73 +4302,6 @@
       ]
     },
     {
-      "id": "3c39c195b21f8d29",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "sourceId": "deepmind",
-      "source": "Google DeepMind",
-      "sourceHome": "https://deepmind.google/blog/",
-      "category": "ai",
-      "publishedAt": "2026-12-15T18:01:30+00:00",
-      "excerpt": "",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "ed717960e7412fe9",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "sourceId": "deepmind",
-      "source": "Google DeepMind",
-      "sourceHome": "https://deepmind.google/blog/",
-      "category": "ai",
-      "publishedAt": "2026-12-15T17:53:30+00:00",
-      "excerpt": "",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "f11588c19fb30c59",
-      "title": "Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2",
-      "url": "https://unit42.paloaltonetworks.com/open-vsx-solidity-malware-ethereum/",
-      "sourceId": "unit42",
-      "source": "Palo Alto Unit 42",
-      "sourceHome": "https://unit42.paloaltonetworks.com/",
-      "category": "security",
-      "publishedAt": "2026-12-15T15:00:08+00:00",
-      "excerpt": "Our analysis of 16 malicious Open VSX Solidity extensions using Ethereum smart contracts for C2 and JPEG-embedded Trojans loaded directly into memory. The post Blockchain-Powered Malware: How 16 Open VSX Extensions Turned Ethereum into C2 appeared first on Unit 42.",
-      "cves": [],
-      "vendors": [
-        "Palo Alto Networks"
-      ],
-      "topics": [
-        "security",
-        "endpoint"
-      ]
-    },
-    {
-      "id": "f1776a04b221f7d6",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "sourceId": "deepmind",
-      "source": "Google DeepMind",
-      "sourceHome": "https://deepmind.google/blog/",
-      "category": "ai",
-      "publishedAt": "2026-12-15T09:55:26+00:00",
-      "excerpt": "",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
       "id": "422b0ae0bbe52beb",
       "title": "CrowdStrike Capabilities Aligned to the CISA Logging Reference Architecture",
       "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-cisa-logging-reference-architecture/",
@@ -4632,22 +4534,6 @@
       ]
     },
     {
-      "id": "d1b59b7c84f81dac",
-      "title": "Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "sourceId": "deepmind",
-      "source": "Google DeepMind",
-      "sourceHome": "https://deepmind.google/blog/",
-      "category": "ai",
-      "publishedAt": "2026-12-11T14:59:34+00:00",
-      "excerpt": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
       "id": "b07f85f929de6d00",
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
       "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
@@ -4831,22 +4717,6 @@
       "topics": [
         "endpoint",
         "detection",
-        "ai"
-      ]
-    },
-    {
-      "id": "0722d8129d262124",
-      "title": "Reasoning system guides LLMs to choose the best problem-solving strategy",
-      "url": "https://news.mit.edu/2026/reasoning-system-guides-llms-choose-best-problem-solving-strategy-1210",
-      "sourceId": "mit-ai",
-      "source": "MIT News — AI",
-      "sourceHome": "https://news.mit.edu/topic/artificial-intelligence2",
-      "category": "ai",
-      "publishedAt": "2026-12-10T05:00:00+00:00",
-      "excerpt": "A new technique called AlgoPilot would help LLMs tackle multifaceted tasks like robot task planning or supply chain optimization.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
         "ai"
       ]
     },
