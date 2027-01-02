@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T06:31:34.751968+00:00",
+  "generatedAt": "2027-01-02T16:20:25.795267+00:00",
   "itemCount": 264,
   "sources": [
     {
@@ -549,6 +549,112 @@
       ]
     },
     {
+      "id": "1f7f2715829c7188",
+      "title": "Roblox warns of malicious games that can hack players' Windows PCs",
+      "url": "https://www.bleepingcomputer.com/news/security/roblox-warns-of-malicious-games-that-can-hack-players-windows-pcs/",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "category": "security",
+      "publishedAt": "2027-01-02T16:04:44+00:00",
+      "excerpt": "Roblox is warning players that attackers exploited remote code execution (RCE) vulnerabilities in malicious games to execute code on Windows computers, potentially stealing login credentials and installing malware. [...]",
+      "cves": [],
+      "vendors": [
+        "Microsoft"
+      ],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "4ad5eea2a48f7911",
+      "title": "I Was on Lex Fridman’s Podcast",
+      "url": "https://www.schneier.com/blog/archives/2027/01/i-was-on-lex-fridmans-podcast.html",
+      "sourceId": "schneier",
+      "source": "Schneier on Security",
+      "sourceHome": "https://www.schneier.com/",
+      "category": "security",
+      "publishedAt": "2027-01-02T15:56:14+00:00",
+      "excerpt": "Late last year I sat down with Lex Fridman for a 3+ hour interview. It’s been published (transcript here). We talked about cryptography, AI, hacking…many of the topics I have written about over the decades. I enjoyed the interview. I was worried that it would be way too long,…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "f30d888dcfe4cceb",
+      "title": "The biggest cybersecurity and cyberattack stories of 2026",
+      "url": "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
+      "sourceId": "bleeping",
+      "source": "BleepingComputer",
+      "sourceHome": "https://www.bleepingcomputer.com/",
+      "category": "security",
+      "publishedAt": "2027-01-02T15:11:21+00:00",
+      "excerpt": "2026 marked a transformation in cybersecurity, with the emergence of autonomous AI-powered cyberattacks, widespread software supply-chain attacks, data breaches, and an unprecedented increase in discovered security vulnerabilities. This article covers 15 of what…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "vuln",
+        "endpoint"
+      ]
+    },
+    {
+      "id": "094279b0c6a26ec8",
+      "title": "Alby Confirms Bitcoin Theft From Cloud Wallets, Tells Linked Self-Hosted Hubs to Shut Down",
+      "url": "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2027-01-02T12:30:52+00:00",
+      "excerpt": "Attackers have broken into the systems of Alby, the company behind the self-custodial Alby Hub bitcoin Lightning wallet, and \"funds have been drained\" from some customers of its Alby Cloud hosting service, it said today. As a precaution, it also urged anyone who runs Alby Hub…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security",
+        "cloud"
+      ]
+    },
+    {
+      "id": "49dbde810740a40c",
+      "title": "Hackers Harvest 23,900+ WhatsApp Business Tokens to Text Customers as Real Businesses",
+      "url": "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2027-01-02T12:25:16+00:00",
+      "excerpt": "Attackers could send WhatsApp messages from the real numbers of banks, stores, and government agencies, using credentials collected in an ongoing campaign against the providers that send messages for businesses, cybersecurity company CloudSEK said today. A message sent with a…",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "security"
+      ]
+    },
+    {
+      "id": "a46ccdda617f4348",
+      "title": "Hackers Breach AlmaLinux Bug Tracker via Suspected Zero-Day in MantisBT Software",
+      "url": "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2027-01-02T12:00:38+00:00",
+      "excerpt": "AlmaLinux has reset the passwords of every account that has ever signed in to its public bug tracker, after attackers compromised the site by exploiting a flaw in MantisBT, the software the tracker runs on, the community-run enterprise Linux distribution said yesterday. Those…",
+      "cves": [],
+      "vendors": [
+        "Linux"
+      ],
+      "topics": [
+        "security",
+        "vuln"
+      ]
+    },
+    {
       "id": "d0ffb15280d6ff9d",
       "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
       "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
@@ -557,7 +663,7 @@
       "sourceHome": "https://thehackernews.com/",
       "category": "security",
       "publishedAt": "2027-01-02T01:52:58+00:00",
-      "excerpt": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit…",
+      "excerpt": "The first known exploit chain targeting iOS 27 has emerged, and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code ree separate iOS 27 clustehas been codenamed d0wnp0ur,…",
       "cves": [],
       "vendors": [
         "Apple"
@@ -712,7 +818,7 @@
       "sourceHome": "https://thehackernews.com/",
       "category": "security",
       "publishedAt": "2027-01-01T07:02:29+00:00",
-      "excerpt": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in…",
+      "excerpt": "Foxit has disclosed that it has been the target of a coordinated cyber attack aimed at its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in…",
       "cves": [],
       "vendors": [
         "Microsoft"
@@ -721,58 +827,6 @@
         "security",
         "azure",
         "identity"
-      ]
-    },
-    {
-      "id": "1a57498933c26aaf",
-      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
-      "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2027-01-01T06:54:38+00:00",
-      "excerpt": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security"
-      ]
-    },
-    {
-      "id": "15724cf976048fc3",
-      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-      "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2027-01-01T05:47:13+00:00",
-      "excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to…",
-      "cves": [
-        "CVE-2026-160777"
-      ],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln"
-      ]
-    },
-    {
-      "id": "459974d433d036a0",
-      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
-      "url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2027-01-01T02:03:26+00:00",
-      "excerpt": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "ransomware"
       ]
     },
     {
@@ -1118,24 +1172,6 @@
       ]
     },
     {
-      "id": "1754bd02f8bfcc8f",
-      "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-      "sourceId": "bleeping",
-      "source": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "category": "security",
-      "publishedAt": "2026-12-30T22:47:28+00:00",
-      "excerpt": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln",
-        "endpoint"
-      ]
-    },
-    {
       "id": "2ee8baeecc1b5009",
       "title": "Clear Rules, Creative Excuses: What Using ARTEX Teaches Us About Guardrails",
       "url": "https://unit42.paloaltonetworks.com/what-using-artex-teaches-us-about-guardrails/",
@@ -1190,25 +1226,6 @@
       "topics": [
         "security",
         "vuln"
-      ]
-    },
-    {
-      "id": "d8d2f4aa00a984a8",
-      "title": "Princess Cruises phishing emails use real customer booking data",
-      "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
-      "sourceId": "bleeping",
-      "source": "BleepingComputer",
-      "sourceHome": "https://www.bleepingcomputer.com/",
-      "category": "security",
-      "publishedAt": "2026-12-30T16:31:42+00:00",
-      "excerpt": "Princess Cruises customers are being targeted in a phishing campaign that uses legitimate reservation information and company emails to trick recipients into sharing their credit card information. [...]",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln",
-        "endpoint",
-        "phishing"
       ]
     },
     {
@@ -2395,6 +2412,23 @@
       ]
     },
     {
+      "id": "848e179f1ef5a0f4",
+      "title": "Shrinking your attack surface for the agentic era",
+      "url": "https://sec.okta.com/articles/2026/12/shrinking-your-attack-surface-for-the-agentic-era/",
+      "sourceId": "okta-sec",
+      "source": "Okta Security",
+      "sourceHome": "https://sec.okta.com/",
+      "category": "cloud",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "excerpt": "Agentic Offensive Frameworks (AOFs) such as ARTEX and Cairn pose a fundamentally different challenge to security teams. Agent swarms provide attackers the ability to act upon the discovery of a stolen secret or a vulnerable component at unprecedented speed and scale.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "cloud",
+        "identity"
+      ]
+    },
+    {
       "id": "fb8bfe445164e848",
       "title": "Animating worlds",
       "url": "https://openai.com/index/animating-worlds",
@@ -2426,23 +2460,6 @@
       ],
       "topics": [
         "ai"
-      ]
-    },
-    {
-      "id": "848e179f1ef5a0f4",
-      "title": "Shrinking your attack surface for the agentic era",
-      "url": "https://sec.okta.com/articles/2026/12/shrinking-your-attack-surface-for-the-agentic-era/",
-      "sourceId": "okta-sec",
-      "source": "Okta Security",
-      "sourceHome": "https://sec.okta.com/",
-      "category": "cloud",
-      "publishedAt": "2026-12-23T00:00:00+00:00",
-      "excerpt": "Agentic Offensive Frameworks (AOFs) such as ARTEX and Cairn pose a fundamentally different challenge to security teams. Agent swarms provide attackers the ability to act upon the discovery of a stolen secret or a vulnerable component at unprecedented speed and scale.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "cloud",
-        "identity"
       ]
     },
     {
@@ -2904,24 +2921,6 @@
       ]
     },
     {
-      "id": "19090c886fb36a42",
-      "title": "What’s new in AI infrastructure and orchestration in December",
-      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
-      "sourceId": "gcp-blog",
-      "source": "Google Cloud Blog",
-      "sourceHome": "https://cloud.google.com/blog/",
-      "category": "cloud",
-      "publishedAt": "2026-12-21T17:00:00+00:00",
-      "excerpt": "In the final weeks of the year, the pace of Google Cloud’s AI infrastructure and orchestration news didn’t slow down one bit. Whether it was launching a million reinforcement learning sandboxes in under 28 seconds, scaling GKE clusters to 5,000 nodes on demand, or tightening…",
-      "cves": [],
-      "vendors": [
-        "Google"
-      ],
-      "topics": [
-        "cloud"
-      ]
-    },
-    {
       "id": "873daaf226359862",
       "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
       "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
@@ -2931,6 +2930,24 @@
       "category": "cloud",
       "publishedAt": "2026-12-21T17:00:00+00:00",
       "excerpt": "Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead. As with all Cloud CISO Perspectives, the contents of this newsletter are posted to the Google Cloud blog.…",
+      "cves": [],
+      "vendors": [
+        "Google"
+      ],
+      "topics": [
+        "cloud"
+      ]
+    },
+    {
+      "id": "19090c886fb36a42",
+      "title": "What’s new in AI infrastructure and orchestration in December",
+      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
+      "sourceId": "gcp-blog",
+      "source": "Google Cloud Blog",
+      "sourceHome": "https://cloud.google.com/blog/",
+      "category": "cloud",
+      "publishedAt": "2026-12-21T17:00:00+00:00",
+      "excerpt": "In the final weeks of the year, the pace of Google Cloud’s AI infrastructure and orchestration news didn’t slow down one bit. Whether it was launching a million reinforcement learning sandboxes in under 28 seconds, scaling GKE clusters to 5,000 nodes on demand, or tightening…",
       "cves": [],
       "vendors": [
         "Google"
@@ -3033,24 +3050,6 @@
       ]
     },
     {
-      "id": "86e984a97a2b7701",
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "sourceId": "openai",
-      "source": "OpenAI News",
-      "sourceHome": "https://openai.com/news/",
-      "category": "ai",
-      "publishedAt": "2026-12-21T14:00:00+00:00",
-      "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "cves": [],
-      "vendors": [
-        "OpenAI"
-      ],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
       "id": "cf87b50b06c40521",
       "title": "State-aligned ARTEX operator targets chipmakers and newsmakers",
       "url": "https://sec.okta.com/articles/state-aligned-artex-operator-targets-chipmakers-media/",
@@ -3070,19 +3069,21 @@
       ]
     },
     {
-      "id": "1e7460af339aedf4",
-      "title": "Meta Spies on Muse Conversations",
-      "url": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "sourceId": "schneier",
-      "source": "Schneier on Security",
-      "sourceHome": "https://www.schneier.com/",
-      "category": "security",
-      "publishedAt": "2026-12-21T12:02:15+00:00",
-      "excerpt": "Of course Meta is spying on your conversations with its AI models—how could they resist? Now they’ve made it official, with something called “interests“: We are introducing Interests, an optional new connector that enables Muse to share your interests with Meta’s other apps,…",
+      "id": "86e984a97a2b7701",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "sourceId": "openai",
+      "source": "OpenAI News",
+      "sourceHome": "https://openai.com/news/",
+      "category": "ai",
+      "publishedAt": "2026-12-21T14:00:00+00:00",
+      "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "cves": [],
-      "vendors": [],
+      "vendors": [
+        "OpenAI"
+      ],
       "topics": [
-        "security"
+        "ai"
       ]
     },
     {
@@ -3832,38 +3833,6 @@
       ]
     },
     {
-      "id": "da0e8753c820d998",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "sourceId": "huggingface",
-      "source": "Hugging Face Blog",
-      "sourceHome": "https://huggingface.co/blog",
-      "category": "ai",
-      "publishedAt": "2026-12-17T00:00:00+00:00",
-      "excerpt": "",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "3705b769468a1ba7",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "sourceId": "huggingface",
-      "source": "Hugging Face Blog",
-      "sourceHome": "https://huggingface.co/blog",
-      "category": "ai",
-      "publishedAt": "2026-12-17T00:00:00+00:00",
-      "excerpt": "",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
       "id": "3673acad9de1fdee",
       "title": "Node.js 26.x Security Update (CVE-2026-143945)",
       "url": "https://sec.okta.com/articles/2026/12/nodejs-26-x-security-update-cve-2026-143945/",
@@ -3923,6 +3892,38 @@
       "topics": [
         "cloud",
         "identity"
+      ]
+    },
+    {
+      "id": "da0e8753c820d998",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "sourceHome": "https://huggingface.co/blog",
+      "category": "ai",
+      "publishedAt": "2026-12-17T00:00:00+00:00",
+      "excerpt": "",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "3705b769468a1ba7",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "sourceHome": "https://huggingface.co/blog",
+      "category": "ai",
+      "publishedAt": "2026-12-17T00:00:00+00:00",
+      "excerpt": "",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
       ]
     },
     {
