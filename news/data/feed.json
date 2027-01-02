@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T23:45:03.103538+00:00",
+  "generatedAt": "2027-01-02T06:31:34.751968+00:00",
   "itemCount": 264,
   "sources": [
     {
@@ -549,6 +549,25 @@
       ]
     },
     {
+      "id": "d0ffb15280d6ff9d",
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "sourceId": "thn",
+      "source": "The Hacker News",
+      "sourceHome": "https://thehackernews.com/",
+      "category": "security",
+      "publishedAt": "2027-01-02T01:52:58+00:00",
+      "excerpt": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit…",
+      "cves": [],
+      "vendors": [
+        "Apple"
+      ],
+      "topics": [
+        "security",
+        "vuln"
+      ]
+    },
+    {
       "id": "6f2306aa65a44394",
       "title": "Friday Squid Blogging: New Information on Prehistoric Squid Ancestors",
       "url": "https://www.schneier.com/blog/archives/2027/01/friday-squid-blogging-new-information-on-prehistoric-squid-ancestors.html",
@@ -862,23 +881,6 @@
         "vuln",
         "endpoint",
         "ransomware"
-      ]
-    },
-    {
-      "id": "8af9103cfc45b9fb",
-      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-      "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-      "sourceId": "thn",
-      "source": "The Hacker News",
-      "sourceHome": "https://thehackernews.com/",
-      "category": "security",
-      "publishedAt": "2026-12-31T15:17:26+00:00",
-      "excerpt": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and…",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "security",
-        "vuln"
       ]
     },
     {
@@ -2393,23 +2395,6 @@
       ]
     },
     {
-      "id": "848e179f1ef5a0f4",
-      "title": "Shrinking your attack surface for the agentic era",
-      "url": "https://sec.okta.com/articles/2026/12/shrinking-your-attack-surface-for-the-agentic-era/",
-      "sourceId": "okta-sec",
-      "source": "Okta Security",
-      "sourceHome": "https://sec.okta.com/",
-      "category": "cloud",
-      "publishedAt": "2026-12-23T00:00:00+00:00",
-      "excerpt": "Agentic Offensive Frameworks (AOFs) such as ARTEX and Cairn pose a fundamentally different challenge to security teams. Agent swarms provide attackers the ability to act upon the discovery of a stolen secret or a vulnerable component at unprecedented speed and scale.",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "cloud",
-        "identity"
-      ]
-    },
-    {
       "id": "fb8bfe445164e848",
       "title": "Animating worlds",
       "url": "https://openai.com/index/animating-worlds",
@@ -2441,6 +2426,23 @@
       ],
       "topics": [
         "ai"
+      ]
+    },
+    {
+      "id": "848e179f1ef5a0f4",
+      "title": "Shrinking your attack surface for the agentic era",
+      "url": "https://sec.okta.com/articles/2026/12/shrinking-your-attack-surface-for-the-agentic-era/",
+      "sourceId": "okta-sec",
+      "source": "Okta Security",
+      "sourceHome": "https://sec.okta.com/",
+      "category": "cloud",
+      "publishedAt": "2026-12-23T00:00:00+00:00",
+      "excerpt": "Agentic Offensive Frameworks (AOFs) such as ARTEX and Cairn pose a fundamentally different challenge to security teams. Agent swarms provide attackers the ability to act upon the discovery of a stolen secret or a vulnerable component at unprecedented speed and scale.",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "cloud",
+        "identity"
       ]
     },
     {
@@ -3010,25 +3012,6 @@
       ]
     },
     {
-      "id": "cf87b50b06c40521",
-      "title": "State-aligned ARTEX operator targets chipmakers and newsmakers",
-      "url": "https://sec.okta.com/articles/state-aligned-artex-operator-targets-chipmakers-media/",
-      "sourceId": "okta-sec",
-      "source": "Okta Security",
-      "sourceHome": "https://sec.okta.com/",
-      "category": "cloud",
-      "publishedAt": "2026-12-21T14:00:00+00:00",
-      "excerpt": "Okta Threat Intelligence is tracking an active threat cluster we identify as O-UNC-103 that is using agentic offensive frameworks (AOFs), including ARTEX, to attack a large number of organizations concentrated in the US semiconductor and media industries. We assess that this…",
-      "cves": [],
-      "vendors": [
-        "Okta"
-      ],
-      "topics": [
-        "cloud",
-        "identity"
-      ]
-    },
-    {
       "id": "bd2cf1ccb86c69ad",
       "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
       "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
@@ -3065,6 +3048,25 @@
       ],
       "topics": [
         "ai"
+      ]
+    },
+    {
+      "id": "cf87b50b06c40521",
+      "title": "State-aligned ARTEX operator targets chipmakers and newsmakers",
+      "url": "https://sec.okta.com/articles/state-aligned-artex-operator-targets-chipmakers-media/",
+      "sourceId": "okta-sec",
+      "source": "Okta Security",
+      "sourceHome": "https://sec.okta.com/",
+      "category": "cloud",
+      "publishedAt": "2026-12-21T14:00:00+00:00",
+      "excerpt": "Okta Threat Intelligence is tracking an active threat cluster we identify as O-UNC-103 that is using agentic offensive frameworks (AOFs), including ARTEX, to attack a large number of organizations concentrated in the US semiconductor and media industries. We assess that this…",
+      "cves": [],
+      "vendors": [
+        "Okta"
+      ],
+      "topics": [
+        "cloud",
+        "identity"
       ]
     },
     {
@@ -3830,6 +3832,38 @@
       ]
     },
     {
+      "id": "da0e8753c820d998",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "sourceHome": "https://huggingface.co/blog",
+      "category": "ai",
+      "publishedAt": "2026-12-17T00:00:00+00:00",
+      "excerpt": "",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
+      "id": "3705b769468a1ba7",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "sourceId": "huggingface",
+      "source": "Hugging Face Blog",
+      "sourceHome": "https://huggingface.co/blog",
+      "category": "ai",
+      "publishedAt": "2026-12-17T00:00:00+00:00",
+      "excerpt": "",
+      "cves": [],
+      "vendors": [],
+      "topics": [
+        "ai"
+      ]
+    },
+    {
       "id": "3673acad9de1fdee",
       "title": "Node.js 26.x Security Update (CVE-2026-143945)",
       "url": "https://sec.okta.com/articles/2026/12/nodejs-26-x-security-update-cve-2026-143945/",
@@ -3889,38 +3923,6 @@
       "topics": [
         "cloud",
         "identity"
-      ]
-    },
-    {
-      "id": "da0e8753c820d998",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "sourceId": "huggingface",
-      "source": "Hugging Face Blog",
-      "sourceHome": "https://huggingface.co/blog",
-      "category": "ai",
-      "publishedAt": "2026-12-17T00:00:00+00:00",
-      "excerpt": "",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
-      ]
-    },
-    {
-      "id": "3705b769468a1ba7",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "sourceId": "huggingface",
-      "source": "Hugging Face Blog",
-      "sourceHome": "https://huggingface.co/blog",
-      "category": "ai",
-      "publishedAt": "2026-12-17T00:00:00+00:00",
-      "excerpt": "",
-      "cves": [],
-      "vendors": [],
-      "topics": [
-        "ai"
       ]
     },
     {
